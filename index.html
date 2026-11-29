@@ -1243,6 +1243,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 .map-place-art{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;margin-bottom:13px}
 #panel-map .map-side h3{font-size:20px}#panel-map .map-side p,#panel-map .map-side .people span{font-size:14px}
 @media(max-width:720px){#panel-map .map-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#panel-map .map-tab{padding:9px 4px;font-size:12px}#panel-map .map-layout{gap:12px}.atlas-pin{font-size:clamp(9px,2.7vw,12px);padding:4px 4px}#panel-map .map-side{padding:14px}.map-place-art{max-height:230px}}
+</style><style>
+.world-chronicle{margin-top:34px}.world-chronicle h2,.mail-guide h2{font-size:clamp(22px,3vw,29px);color:#6e1f33;margin-bottom:9px}.world-summary,.mail-guide p{font-size:15px;line-height:1.7;color:var(--ink-2);margin-bottom:14px}.world-chronicle .tl-panel{margin-top:12px}.world-chronicle .tl-stage p{font-size:15px}.principle-label{min-width:4em;color:#6e1f33;font-size:14px}.mail-guide{border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:720px){.world-chronicle{margin-top:23px}.world-chronicle .tl-stage p,.world-summary,.mail-guide p{font-size:14px}.world-chronicle .tl-panel{min-height:0}.world-chronicle .tl-track{gap:5px}.world-chronicle .tl-node small{font-size:10px}}
 </style></head>
 <body class="gate-locked">
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
@@ -1297,9 +1300,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     </a>
     <nav class="nav-tabs" aria-label="주요 메뉴">
       <button class="navlink is-active" type="button" data-tab="home" aria-current="page"><small>HOME</small><span>메인</span></button>
-      <button class="navlink" type="button" data-tab="world"><small>WORLD</small><span>세계관</span></button>
+      <button class="navlink" type="button" data-tab="world"><small>WORLD</small><span>세계관·연대기</span></button>
       <button class="navlink" type="button" data-tab="characters"><small>CHARACTERS</small><span>등장인물</span></button>
-      <button class="navlink" type="button" data-tab="chronicle"><small>CHRONICLE</small><span>연대기</span></button>
+      
       <button class="navlink" type="button" data-tab="map"><small>MAP</small><span>제국 지도</span></button>
       <button class="navlink" type="button" data-tab="guide"><small>GUIDE</small><span>플레이 가이드</span></button>
     </nav>
@@ -1313,9 +1316,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   <div class="mobile-menu" id="mobileMenu">
     <div class="shell">
       <button type="button" data-tab="home" class="is-active"><small>HOME</small><span>메인</span></button>
-      <button type="button" data-tab="world"><small>WORLD</small><span>세계관</span></button>
+      <button type="button" data-tab="world"><small>WORLD</small><span>세계관·연대기</span></button>
       <button type="button" data-tab="characters"><small>CHARACTERS</small><span>등장인물</span></button>
-      <button type="button" data-tab="chronicle"><small>CHRONICLE</small><span>열두 달의 검증</span></button>
+      
       <button type="button" data-tab="map"><small>MAP</small><span>제국 지도</span></button>
       <button type="button" data-tab="guide"><small>GUIDE</small><span>플레이 가이드</span></button>
     </div>
@@ -1400,8 +1403,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       <div class="record-index reveal">
         <button class="record-card" type="button" data-tab="world">
           <span class="r-top"><span class="r-num">WORLD</span></span>
-          <h3>세계관</h3>
-          <p>황실의 역사와 계승법</p>
+          <h3>세계관과 연대기</h3>
+          <p>황실의 역사 · 열두 달의 검증</p>
           
         </button>
         <button class="record-card" type="button" data-tab="characters">
@@ -1410,12 +1413,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           <p>인물별 초상과 관계</p>
           
         </button>
-        <button class="record-card" type="button" data-tab="chronicle">
-          <span class="r-top"><span class="r-num">CHRONICLE</span></span>
-          <h3>열두 달의 검증</h3>
-          <p>계절별 일정과 주요 행사</p>
-          
-        </button>
+        
         <button class="record-card" type="button" data-tab="map">
           <span class="r-top"><span class="r-num">MAP</span></span>
           <h3>제국 지도</h3>
@@ -1434,11 +1432,94 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   </div>
 </section>
 <section class="panel" id="panel-world"><div class="section"><div class="shell">
-<div class="section-head"><div><h2>아스테리온 제국</h2><p>두 명의 적법한 후보. 단 하나의 왕관.</p></div></div>
+<div class="section-head"><div><h2>아스테리온 제국</h2></div></div>
 <div class="world-facts"><div class="wfact"><small>황제</small><b>아우렐리안 4세 · 73세</b><span>건강한 재위 · 최종 지명권</span></div><div class="wfact"><small>당신</small><b>직계 황손녀</b><span>유일한 직계 계승 후보</span></div><div class="wfact"><small>바스티안</small><b>방계 황족 · 36세</b><span>당신의 육촌 · 동등한 후보</span></div><div class="wfact"><small>검증</small><b>열두 달</b><span>정무 · 지방·민생 · 외교·군</span></div></div>
 <div class="events3 compact-world"><article class="evcard"><span class="year">300년 전</span><h3>계승 내전</h3><p>황제의 전속 후계 지명권 확립.</p></article><article class="evcard"><span class="year">70년 전</span><h3>한시법</h3><p>특정 방계의 후보 자격 행사만 70년간 제한. 현재 자연 만료.</p></article><article class="evcard"><span class="year">12년 전</span><h3>유리궁의 밤</h3><p>황제의 자녀와 당신의 부친이 사망한 사고. 조사 종결.</p></article></div>
 <div class="law-box compact-world"><h3>바스티안의 자격</h3><p>한시법 만료와 국정 공적으로 적법한 후보가 되었습니다. 3년 전 접경 수송로 분쟁과 홍수 피해를 조정했지만, 일부 주민의 의견을 충분히 반영하지 못해 손실을 남겼습니다.</p></div>
-<details class="world-fold compact-world"><summary>황위 계승법과 주요 기관</summary><div class="table-wrap">
+<section class="world-chronicle compact-world" id="worldChronicle" aria-label="열두 달의 검증"><h2>열두 달의 검증</h2><p class="world-summary">정무 · 지방·민생 · 외교·군을 중심으로 실제 판단과 행적을 살핍니다.</p><div class="timeline">
+        <div class="tl-track" role="tablist" aria-label="검증 5단계">
+          <button class="tl-node is-active" type="button" role="tab" aria-selected="true" data-stage="1">
+            <span class="tl-dot">一</span><b>개시</b><small>봄 첫째–둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="2">
+            <span class="tl-dot">二</span><b>탐색</b><small>봄 셋째–여름 둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="3">
+            <span class="tl-dot">三</span><b>입장 표명</b><small>여름 셋째–가을 둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="4">
+            <span class="tl-dot">四</span><b>균열</b><small>가을 셋째–겨울 첫째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="5">
+            <span class="tl-dot">五</span><b>심의와 지명</b><small>겨울 둘째–셋째달</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="tl-panel" id="tlPanel">
+        <div class="tl-main">
+          <div class="tl-stage" data-stage="1">
+            
+            <h3>개시 — 경쟁의 시작</h3>
+            <span class="period">봄 첫째달 – 둘째달</span><p>검증 선포 직후부터 시작합니다. 사흘 뒤 오전 재상부 안내, 안내 후 7~10일 사이 개막 무도회가 열립니다.</p></div>
+          <div class="tl-stage hidden" data-stage="2">
+            
+            <h3>탐색 — 관계와 판단의 축적</h3>
+            <span class="period">봄 셋째달 – 여름 둘째달</span><p>정무 현안에 참여하거나 황실 별장과 수렵제에서 자유롭게 교류할 수 있습니다.</p></div>
+          <div class="tl-stage hidden" data-stage="3">
+            
+            <h3>입장 표명 — 드러나는 자리</h3>
+            <span class="period">여름 셋째달 – 가을 둘째달</span><p>지방과 민생 문제를 살피는 시기. 귀족들의 정치적 입장이 점차 드러납니다.</p></div>
+          <div class="tl-stage hidden" data-stage="4">
+            
+            <h3>균열 — 드러나는 이해</h3>
+            <span class="period">가을 셋째달 – 겨울 첫째달</span><p>외교·군 문제와 정책 갈등이 깊어집니다. 새로운 정보를 발견할 기회가 생길 수 있습니다.</p></div>
+          <div class="tl-stage hidden" data-stage="5">
+            
+            <h3>심의와 지명 — 단 하나의 이름</h3>
+            <span class="period">겨울 둘째달 – 셋째달</span><p>예산과 정책을 종합 심의합니다. 정상 일정은 겨울 셋째달 지명이며, 합당한 법적·절차적 사유가 있을 때 보류될 수 있습니다.</p></div>
+        </div>
+        <aside class="tl-side">
+          <h4>이 단계의 주요 행사</h4>
+          <div class="chip-row" id="tlChips">
+            <span class="chip wine">검증 선포</span>
+            <span class="chip">재상부 공식 안내</span>
+            <span class="chip">봄 사교계 개막 무도회</span>
+            <span class="chip">초도 알현</span>
+          </div>
+          
+        </aside>
+      </div>
+
+<div style="margin-top:24px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">계절이 바뀌는 순간</h2>
+          </div>
+        </div>
+        <p class="season-hint">계절을 선택해 연출을 미리 보세요.</p>
+        <div class="seasons reveal">
+          <article class="season" data-season="spring" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art spring-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="3.2"/><path d="M16 8c2.5 0 3.5 2 3.5 4M16 24c-2.5 0-3.5-2-3.5-4M8 16c0-2.5 2-3.5 4-3.5M24 16c0 2.5-2 3.5-4 3.5"/></svg></span></div>
+            <div class="season-body"><small>SPRING</small><h3>봄</h3></div>
+          </article>
+          <article class="season" data-season="summer" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art summer-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2"/></svg></span></div>
+            <div class="season-body"><small>SUMMER</small><h3>여름</h3></div>
+          </article>
+          <article class="season" data-season="autumn" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art autumn-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 27V14"/><path d="M16 14c-6 0-8-5-8-9 5 0 8 3 8 9Z"/><path d="M16 18c6 0 8-5 8-9-5 0-8 3-8 9Z"/></svg></span></div>
+            <div class="season-body"><small>AUTUMN</small><h3>가을</h3></div>
+          </article>
+          <article class="season" data-season="winter" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art winter-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 5v22M6.5 10.5l19 11M25.5 10.5l-19 11"/><path d="M16 9l-2.5-2.5M16 9l2.5-2.5M16 23l-2.5 2.5M16 23l2.5 2.5"/></svg></span></div>
+            <div class="season-body"><small>WINTER</small><h3>겨울</h3></div>
+          </article>
+        </div>
+      </div>
+
+      </section><details class="world-fold compact-world"><summary>황위 계승법과 주요 기관</summary><div class="table-wrap">
           <table class="gov">
             <thead><tr><th style="width:24%">기관</th><th>역할</th></tr></thead>
             <tbody>
@@ -1455,7 +1536,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
             </tbody>
           </table>
         </div><p>귀족원의 추대는 권고입니다. 황제의 지명으로 후계자가 되며, 즉위와 대관은 별개입니다. 성별에 따른 결격은 없고, 혼인은 후보 자격이나 황권을 이전하지 않습니다.</p></details>
-<h3 class="compact-world">당신의 선택</h3><div class="paths"><article class="path"><h3>독자 즉위</h3><p>황제로 즉위해 직접 통치.</p></article><article class="path"><h3>혼인과 통치</h3><p>국혼 약정으로 권한을 자발적으로 위임.</p></article><article class="path"><h3>계승 포기</h3><p>후보직에서 물러나 황족 생활.</p></article><article class="path"><h3>자유로운 생활</h3><p>여행, 일상, 사교, 연애.</p></article></div></div></div></section><section class="panel" id="panel-characters">
+<h3 class="compact-world">가능한 삶</h3><div class="paths"><article class="path"><h3>독자 즉위</h3><p>황제로 즉위해 직접 통치.</p></article><article class="path"><h3>혼인과 통치</h3><p>국혼 약정으로 권한을 자발적으로 위임.</p></article><article class="path"><h3>계승 포기</h3><p>후보직에서 물러나 황족 생활.</p></article><article class="path"><h3>자유로운 생활</h3><p>여행, 일상, 사교, 연애.</p></article></div></div></div></section><section class="panel" id="panel-characters">
   <div class="section">
     <div class="shell">
       <div class="chapter"><span class="ch-num">CHARACTERS</span><span class="ch-line"></span><span class="ch-en">Characters · 인물 도감</span></div>
@@ -1484,161 +1565,6 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     </div>
   </div>
 </section>
-<section class="panel" id="panel-chronicle">
-  <div class="section">
-    <div class="shell">
-      <div class="chapter"><span class="ch-num">CHRONICLE</span><span class="ch-line"></span><span class="ch-en">Chronicle · 열두 달의 검증</span></div>
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">The Twelve Months <span class="dot"></span> 계승 검증 연대기</p>
-          <h2>열두 달의 검증</h2>
-          <p>봄부터 겨울까지. 황제와 각 기관은 후보의 실제 판단과 행적을 살핍니다.</p>
-        </div>
-        <p class="aside">봄 첫째달 — 겨울 셋째달</p>
-      </div>
-
-      <div class="timeline">
-        <div class="tl-track" role="tablist" aria-label="검증 5단계">
-          <button class="tl-node is-active" type="button" role="tab" aria-selected="true" data-stage="1">
-            <span class="tl-dot">一</span><b>개시</b><small>봄 첫째–둘째달</small>
-          </button>
-          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="2">
-            <span class="tl-dot">二</span><b>탐색</b><small>봄 셋째–여름 둘째달</small>
-          </button>
-          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="3">
-            <span class="tl-dot">三</span><b>입장 표명</b><small>여름 셋째–가을 둘째달</small>
-          </button>
-          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="4">
-            <span class="tl-dot">四</span><b>균열</b><small>가을 셋째–겨울 첫째달</small>
-          </button>
-          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="5">
-            <span class="tl-dot">五</span><b>심의와 지명</b><small>겨울 둘째–셋째달</small>
-          </button>
-        </div>
-      </div>
-
-      <div class="tl-panel" id="tlPanel">
-        <div class="tl-main">
-          <div class="tl-stage" data-stage="1">
-            <span class="stage-kicker">STAGE 01 · THE OPENING</span>
-            <h3>개시 — 경쟁의 시작</h3>
-            <span class="period">봄 첫째달 – 둘째달</span>
-            <p>황제의 검증 선포 직후, 귀족원 본회의장 앞 대기실에서 이야기가 시작됩니다. 바스티안은 사적인 저녁 식사를 제안하고, 라이제르는 사흘 뒤 오전에 열리는 재상부의 정식 안내를 예고합니다. 초대와 안내에 어떻게 응할지는 당신의 선택입니다.</p>
-            <p>정식 안내 이후 7~10일 사이에 봄 사교계 개막 무도회가 열리고, 봄 둘째달에는 초도 알현이 이어집니다. 귀족들은 두 후보를 살피기 시작하지만, 공개적인 지지보다 관망과 탐색이 중심입니다.</p>
-          </div>
-          <div class="tl-stage hidden" data-stage="2">
-            <span class="stage-kicker">STAGE 02 · THE SEARCH</span>
-            <h3>탐색 — 관계와 판단의 축적</h3>
-            <span class="period">봄 셋째달 – 여름 둘째달</span>
-            <p>귀족원의 정무 현안이 본격화되며, 여름 수렵제와 황실 별장 관련 일정이 이어집니다. 정치적인 협력뿐 아니라 사적인 관계를 발전시킬 수 있는 시기입니다.</p>
-            <p>이전의 말이나 거절이 다음 행동에 반영됩니다. 카르덴은 실제 배정 때만 수렵제 호위를 맡고, 별장에서 루시엔과 마주쳤다면 용건이 끝난 뒤의 시간도 장면이 됩니다.</p>
-          </div>
-          <div class="tl-stage hidden" data-stage="3">
-            <span class="stage-kicker">STAGE 03 · THE DECLARATION</span>
-            <h3>입장 표명 — 드러나는 자리</h3>
-            <span class="period">여름 셋째달 – 가을 둘째달</span>
-            <p>지방 순방과 민생 현안이 주요하게 다뤄집니다. 가을 첫째달 수확제와 둘째달 귀족원 정기 회기 개막 연회를 지나며, 관망하던 세력들이 정치적 입장을 드러내기 시작합니다.</p>
-            <p>가까운 사람과 공개적으로 협력하거나 반대할 수 있습니다. 순방의 목적지가 북부와 무관하다면 군터를 억지로 합류시키지 않습니다.</p>
-          </div>
-          <div class="tl-stage hidden" data-stage="4">
-            <span class="stage-kicker">STAGE 04 · THE FRACTURE</span>
-            <h3>균열 — 드러나는 이해</h3>
-            <span class="period">가을 셋째달 – 겨울 첫째달</span>
-            <p>외교·군사·국경 문제가 주요 현안으로 등장하고, 예산 갈등이 수면 위로 올라옵니다. 국경과 외국 사절 문제, 정책 충돌이 겹치며 실제 이견이 쌓입니다.</p>
-            <p>바스티안의 사전 준비나 루시엔·테레즈의 접촉은 발견 경로가 생겼을 때만 드러납니다. 강제로 공개되지 않으며, 단서와 기회가 천천히 수면 위로 오릅니다. 겨울 첫째달에는 동지제가 열립니다.</p>
-          </div>
-          <div class="tl-stage hidden" data-stage="5">
-            <span class="stage-kicker">STAGE 05 · THE NAMING</span>
-            <h3>심의와 지명 — 단 하나의 이름</h3>
-            <span class="period">겨울 둘째달 – 셋째달</span>
-            <p>겨울 둘째달의 예산·정책 종합 심의를 지나, 셋째달에 귀족원의 최종 심의와 추대가 이루어집니다. 추대 결의는 황제에 대한 권고이며, 후보 추천이 없거나 의견이 나뉠 수도 있습니다.</p>
-            <p>정상적인 일정에서는 겨울 셋째달에 황제가 독립적으로 후계자를 지명합니다. 다만 실제 후보 자격이나 절차에 영향을 미치는 합당한 사유가 있으면 지명을 보류할 수 있고, 그 뒤에도 달력과 이야기는 계속됩니다.</p>
-          </div>
-        </div>
-        <aside class="tl-side">
-          <h4>이 단계의 주요 행사</h4>
-          <div class="chip-row" id="tlChips">
-            <span class="chip wine">검증 선포</span>
-            <span class="chip">재상부 공식 안내</span>
-            <span class="chip">봄 사교계 개막 무도회</span>
-            <span class="chip">초도 알현</span>
-          </div>
-          <h4>관계의 기회</h4>
-          <p id="tlRelation" style="font-size:12.5px;color:var(--ink-2);line-height:1.8">한 사람과 대화를 더 나눌 이유를 만듭니다. 초대에 답하거나, 다른 화제로 옮기거나, 자리를 떠날 수 있습니다. 여섯 주연을 차례로 소개할 의무는 없습니다.</p>
-        </aside>
-      </div>
-
-      <div style="margin-top:26px" class="reveal">
-        <div class="month-bar" aria-label="검증 12개월 배분">
-          <div class="month" data-st="1"><b>봄 1</b>개시</div>
-          <div class="month" data-st="1"><b>봄 2</b>개시</div>
-          <div class="month" data-st="2"><b>봄 3</b>탐색</div>
-          <div class="month" data-st="2"><b>여름 1</b>탐색</div>
-          <div class="month" data-st="2"><b>여름 2</b>탐색</div>
-          <div class="month" data-st="3"><b>여름 3</b>입장 표명</div>
-          <div class="month" data-st="3"><b>가을 1</b>입장 표명</div>
-          <div class="month" data-st="3"><b>가을 2</b>입장 표명</div>
-          <div class="month" data-st="4"><b>가을 3</b>균열</div>
-          <div class="month" data-st="4"><b>겨울 1</b>균열</div>
-          <div class="month" data-st="5"><b>겨울 2</b>심의</div>
-          <div class="month" data-st="5"><b>겨울 3</b>지명</div>
-        </div>
-        <div class="month-legend">
-          <span><i style="border-top-color:#A85A6E"></i>1 개시</span>
-          <span><i style="border-top-color:#B08A4E"></i>2 탐색</span>
-          <span><i style="border-top-color:#8C3A50"></i>3 입장 표명</span>
-          <span><i style="border-top-color:#7C4A3A"></i>4 균열</span>
-          <span><i style="border-top-color:#5C4453"></i>5 심의와 지명</span>
-        </div>
-      </div>
-
-      <div style="margin-top:56px">
-        <div class="section-head" style="margin-bottom:22px">
-          <div>
-            <p class="eyebrow">Seasonal Direction <span class="dot"></span> 계절 연출 4종</p>
-            <h2 style="font-size:clamp(23px,2.8vw,29px)">계절이 바뀌는 순간</h2>
-          </div>
-        </div>
-        <p class="season-hint">계절을 선택해 연출을 미리 보세요.</p>
-        <div class="seasons reveal">
-          <article class="season" data-season="spring" tabindex="0" role="button" aria-pressed="false">
-            <div class="season-art spring-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="3.2"/><path d="M16 8c2.5 0 3.5 2 3.5 4M16 24c-2.5 0-3.5-2-3.5-4M8 16c0-2.5 2-3.5 4-3.5M24 16c0 2.5-2 3.5-4 3.5"/></svg></span></div>
-            <div class="season-body"><small>SPRING</small><h3>봄 — 경쟁의 시작</h3></div>
-          </article>
-          <article class="season" data-season="summer" tabindex="0" role="button" aria-pressed="false">
-            <div class="season-art summer-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2"/></svg></span></div>
-            <div class="season-body"><small>SUMMER</small><h3>여름 — 관계의 축적</h3></div>
-          </article>
-          <article class="season" data-season="autumn" tabindex="0" role="button" aria-pressed="false">
-            <div class="season-art autumn-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 27V14"/><path d="M16 14c-6 0-8-5-8-9 5 0 8 3 8 9Z"/><path d="M16 18c6 0 8-5 8-9-5 0-8 3-8 9Z"/></svg></span></div>
-            <div class="season-body"><small>AUTUMN</small><h3>가을 — 드러나는 입장</h3></div>
-          </article>
-          <article class="season" data-season="winter" tabindex="0" role="button" aria-pressed="false">
-            <div class="season-art winter-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 5v22M6.5 10.5l19 11M25.5 10.5l-19 11"/><path d="M16 9l-2.5-2.5M16 9l2.5-2.5M16 23l-2.5 2.5M16 23l2.5 2.5"/></svg></span></div>
-            <div class="season-body"><small>WINTER</small><h3>겨울 — 심의와 지명</h3></div>
-          </article>
-        </div>
-      </div>
-
-      <div style="margin-top:56px">
-        <div class="section-head" style="margin-bottom:22px">
-          <div>
-            <p class="eyebrow">Principles of Play <span class="dot"></span> 진행 원칙</p>
-            <h2 style="font-size:clamp(23px,2.8vw,29px)">검증은 당신을 재촉하지 않습니다</h2>
-          </div>
-        </div>
-        <div class="principles reveal">
-          
-          <div class="principle"><span class="pn">二</span><p>세계의 일정과 NPC의 행동은 당신의 참여 여부와 별개로 진행될 수 있습니다.</p></div>
-          <div class="principle"><span class="pn">三</span><p>시간 경과와 장기간 시간 이동이 가능하지만, 생략된 기간에 당신이 무엇을 했는지 임의로 확정하지 않습니다.</p></div>
-          <div class="principle"><span class="pn">四</span><p>확인된 사건과 행동을 근거로 평가하며, 부재나 거절만으로 관계 또는 자격이 자동 하락하지 않습니다.</p></div>
-          
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="panel" id="panel-map">
   <div class="section">
     <div class="shell">
@@ -1861,34 +1787,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <aside class="guide-aside reveal"><h3>황실 기록첩</h3><ul class="mini-list"><li><b>인연</b><span>관계 확인 · 새 서신 작성</span></li><li><b>약속</b><span>미이행 약속과 초대</span></li><li><b>서신</b><span>수신함 · 발신함 · 답신</span></li><li><b>궁정</b><span>계승 현황 · 소식 · 풍문 · 사건</span></li></ul></aside>
       </div>
 
-      <div style="margin-top:56px">
-        <div class="section-head" style="margin-bottom:22px">
-          <div>
-            <p class="eyebrow">The Correspondence <span class="dot"></span> 서신 시스템</p>
-            <h2 style="font-size:clamp(23px,2.8vw,29px)">직접 만나지 않아도, 곁에 있습니다</h2>
-          </div>
-          <p class="aside">작성 — 발송 — 도착 — 개봉 — 회신</p>
-        </div>
-        <p class="flow-note">인물은 먼저 편지를 보낼 수 있습니다. 발송·도착·회신은 별도로 진행되며 거리에 따라 시간이 걸립니다.</p><div class="mail-three reveal">
-          <div class="mail-card">
-            <h3>새 서신 작성</h3>
-            <p>인연 탭에서 교류한 인물을 골라 서신을 작성합니다.</p>
-            <small>인연 탭 → 인물 기록 → ✉ 서신 보내기</small>
-          </div>
-          <div class="mail-card">
-            <h3>수신함 · 받은 편지</h3>
-            <p>받은 편지를 펼쳐 답신할 수 있습니다. 열람만으로 초대를 수락하지 않습니다.</p>
-            <small>도착 알림은 황실 기록첩에 표시됩니다.</small>
-          </div>
-          <div class="mail-card">
-            <h3>발신함 · 보낸 편지</h3>
-            <p>발송·전달·회신 상태를 확인합니다.</p>
-            
-          </div>
-        </div>
-      </div>
-
-      <div style="margin-top:56px">
+      <section class="mail-guide compact-world"><h2>서신</h2><p>인연 탭에서 새 편지를 쓰고, 서신 탭에서 수신·답신과 발송 상태를 확인합니다. 인물도 먼저 편지를 보낼 수 있으며, 전달에는 시간이 걸립니다. 편지를 읽는 것만으로 초대를 수락하지 않습니다.</p></section>
+<div style="margin-top:56px">
         <div class="section-head" style="margin-bottom:22px">
           <div>
             <p class="eyebrow">Commands <span class="dot"></span> 부가 명령어</p>
@@ -1906,21 +1806,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
             <h2 style="font-size:clamp(23px,2.8vw,29px)">이 이야기의 주인은 당신입니다</h2>
           </div>
         </div>
-        <div class="principles reveal">
-          <div class="principle"><span class="pn">一</span><p>당신의 행동과 대사, 감정, 선택은 당신이 결정합니다.</p></div>
-          <div class="principle"><span class="pn">二</span><p>정치 참여, 업무 위임, 거절, 여행, 사교, 연애 등 다양한 선택이 가능합니다.</p></div>
-          <div class="principle"><span class="pn">三</span><p>정해진 과제나 점수로 성공과 실패를 판정하지 않습니다.</p></div>
-          <div class="principle"><span class="pn">四</span><p>인물은 자신의 일정과 이해관계에 따라 행동하며, 연애 관계가 정치적 지지를 보장하지 않습니다.</p></div>
-          <div class="principle"><span class="pn">五</span><p>확인된 행동과 실제 결과, 접근 가능한 정보가 이야기의 변화를 결정합니다.</p></div>
-          <div class="principle"><span class="pn">六</span><p>후보 사퇴, 지명, 즉위, 혼인은 서로 별개의 선택과 절차입니다.</p></div>
-          <div class="principle"><span class="pn">七</span><p>후계 지명 이후에도 정치와 관계, 일상은 계속됩니다.</p></div>
-        </div>
-      </div>
-
-      <div class="guide-quote">
-        <p>왕관을 원할 권리와,<br />왕관을 원하지 않을 권리.<br />그 선택은 모두 당신에게 있습니다.</p>
-        <span>THE RIGHT TO COVET THE CROWN</span>
-      </div>
+        <div class="principles reveal"><div class="principle"><b class="principle-label">선택</b><p>행동·대사·감정은 당신이 결정합니다. 강제 과제나 점수는 없습니다.</p></div><div class="principle"><b class="principle-label">시간</b><p>세계의 일정과 인물의 행동은 독립적으로 진행됩니다. 시간 이동 중 당신의 행적은 임의로 확정되지 않습니다.</p></div><div class="principle"><b class="principle-label">관계</b><p>정치적 입장과 사적인 감정은 별개입니다. 부재나 거절만으로 관계나 자격이 하락하지 않습니다.</p></div><div class="principle"><b class="principle-label">정보</b><p>확인된 행동과 실제 결과, 접근 가능한 정보에 따라 이야기가 달라집니다.</p></div><div class="principle"><b class="principle-label">이후의 삶</b><p>후계 지명과 즉위 이후에도 정치·관계·일상을 이어 갈 수 있습니다.</p></div></div></div>
     </div>
   </div>
 </section>
@@ -1960,14 +1846,14 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       <div>
         <b>《왕관을 탐낼 권리》</b>
         <span>THE RIGHT TO COVET THE CROWN</span>
-        <p>아스테리온 제국 황실 기록국이 발행한 공식 연대기. 두 명의 적법한 후보와 단 하나의 왕관, 그리고 열두 달의 검증.</p>
+        
       </div>
     </div>
     <div class="foot-links">
       <button type="button" data-tab="home"><small>HOME</small>메인</button>
-      <button type="button" data-tab="world"><small>WORLD</small>세계관</button>
+      <button type="button" data-tab="world"><small>WORLD</small>세계관·연대기</button>
       <button type="button" data-tab="characters"><small>CHARACTERS</small>등장인물</button>
-      <button type="button" data-tab="chronicle"><small>CHRONICLE</small>열두 달의 검증</button>
+      
       <button type="button" data-tab="map"><small>MAP</small>제국 지도</button>
       <button type="button" data-tab="guide"><small>GUIDE</small>플레이 가이드</button>
     </div>
@@ -2059,7 +1945,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   $('#openSeal').addEventListener('click', enterPalace);
 
 
-  const initialTab = (location.hash || '').replace('#', '');
+  const initialTab = (location.hash || '').replace('#', '') === 'chronicle' ? 'world' : (location.hash || '').replace('#', '');
   if (initialTab && document.getElementById('panel-' + initialTab)) {
     gate.classList.add('opened');
     gate.setAttribute('aria-hidden', 'true');
@@ -2067,8 +1953,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   }
 
 
-  const TABS = ['home', 'world', 'characters', 'chronicle', 'map', 'guide'];
+  const TABS = ['home', 'world', 'characters', 'map', 'guide'];
   function goTab(name, updateHash) {
+    if (name === 'chronicle') name = 'world';
     if (TABS.indexOf(name) === -1) name = 'home';
     $$('.panel').forEach(p => p.classList.toggle('is-active', p.id === 'panel-' + name));
     $$('.navlink').forEach(b => {
@@ -2388,11 +2275,11 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 
 
   const tlStages = {
-    1: { chips: ['검증 선포', '재상부 공식 안내', '봄 사교계 개막 무도회', '초도 알현'], relation: '한 사람과 대화를 더 나눌 이유를 만듭니다. 초대에 답하거나, 다른 화제로 옮기거나, 자리를 떠날 수 있습니다. 여섯 주연을 차례로 소개할 의무는 없습니다.' },
-    2: { chips: ['귀족원 정무 현안', '귀족원 자문', '여름 수렵제', '황실 별장 체류'], relation: '이전의 말이나 거절이 다음 행동에 반영됩니다. 카르덴은 실제 배정 때만 수렵제 호위를 맡고, 별장에서의 시간도 장면이 됩니다.' },
-    3: { chips: ['지방 순방', '민생 현안', '가을 수확제', '귀족원 회기 개막 연회'], relation: '가까운 사람과 공개적으로 협력하거나 반대할 수 있습니다. 순방지가 북부와 무관하면 군터를 억지로 합류시키지 않습니다.' },
-    4: { chips: ['외교·군 현안', '국경·사절 문제', '예산 갈등', '겨울 동지제'], relation: '실제 이견이 쌓였다면 이를 다루는 방식이 관계를 드러냅니다. 바스티안의 준비나 루시엔·테레즈의 접촉은 발견 경로가 생겼을 때만 드러납니다.' },
-    5: { chips: ['예산·정책 종합 심의', '귀족원 최종 심의', '추대 결의', '황제의 후계 지명'], relation: '공적 결과와 사적인 약속을 각각 이어갑니다. 한 사람의 지명이 다른 관계의 단절이나 결혼을 자동 결정하지 않습니다.' }
+    1: { chips: ['검증 선포', '재상부 공식 안내', '봄 사교계 개막 무도회', '초도 알현'] },
+    2: { chips: ['귀족원 정무 현안', '귀족원 자문', '여름 수렵제', '황실 별장 체류'] },
+    3: { chips: ['지방 순방', '민생 현안', '가을 수확제', '귀족원 회기 개막 연회'] },
+    4: { chips: ['외교·군 현안', '국경·사절 문제', '예산 갈등', '겨울 동지제'] },
+    5: { chips: ['예산·정책 종합 심의', '귀족원 최종 심의', '추대 결의', '황제의 후계 지명'] }
   };
   $$('.tl-node').forEach(node => {
     node.addEventListener('click', function () {
@@ -2405,7 +2292,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       $$('.tl-stage').forEach(p => p.classList.toggle('hidden', p.dataset.stage !== stage));
       const data = tlStages[stage];
       $('#tlChips').innerHTML = data.chips.map((c, i) => '<span class="chip' + (i === 0 ? ' wine' : '') + '">' + c + '</span>').join('');
-      $('#tlRelation').textContent = data.relation;
+
     });
   });
 
