@@ -1112,7 +1112,7 @@ body.gate-locked{overflow:hidden}
   .back-top{bottom:82px;right:16px;width:38px;height:38px}
 }
 
-:root{--gate-art:url('https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/gate.webp');}
+:root{--gate-art:url('./assets/website/gate.webp');}
 .gate{padding:clamp(20px,4vw,64px);align-items:center;justify-content:flex-start;background:#f6e8db;isolation:isolate;overflow-x:hidden}
 .gate::before{opacity:1;background-image:linear-gradient(90deg,rgba(255,249,241,.97) 0%,rgba(255,249,241,.88) 26%,rgba(255,249,241,.55) 45%,rgba(255,249,241,0) 69%),var(--gate-art);background-size:cover;background-position:center;inset:0;z-index:-2}
 .gate::after{inset:clamp(10px,1.6vw,24px);border:1px solid rgba(158,110,56,.65);box-shadow:inset 0 0 0 4px rgba(255,250,238,.3);z-index:2}
@@ -1221,6 +1221,14 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 .compact-world{margin-top:24px}.world-fold{padding:14px;border:1px solid var(--line);border-radius:10px;background:#fffdfb}.world-fold summary{cursor:pointer;font-weight:700;color:#6e1f33}.world-fold p{margin-top:12px;font-size:14px}.world-fold .table-wrap{margin-top:12px}.law-box p{font-size:15px;line-height:1.65}.bd-head b,.bd-relation,.send-letter{color:#622b3b!important}.bond-detail{background:#fff9ef;border-color:#d7bb91}.send-letter{border-color:#c5a17c;background:#fffdf5;font-weight:700;font-size:13px}.send-letter:hover{background:#f3dfc9;color:#622b3b!important}.letter-portrait{width:46px;height:46px;background:#f1e4d4;border:1px solid #d9c2a4;border-radius:7px;overflow:hidden}.letter-portrait img{width:100%;height:100%;object-fit:cover;display:block}.letter-open{cursor:pointer}.letter-preview{padding:12px;background:#fffdf6;border:1px solid #d9be9b;border-radius:6px;margin:4px 0 10px}.letter-preview p{font-size:14px;color:#402a31}.letter-preview img{width:60px;height:60px;display:block;margin-left:auto;object-fit:contain}.actual-seal{background:transparent!important;border:0!important;box-shadow:none!important}.actual-seal img{width:100%!important;height:100%!important;position:static!important;object-fit:contain}.command-tabs{display:flex;gap:7px;flex-wrap:wrap}.command-preview{margin:12px 0 0;padding:12px;border:1px solid var(--line);background:#fffdfb;border-radius:10px;text-align:center}.command-preview img{max-width:100%;width:auto;max-height:720px;display:block;margin:auto}.command-preview figcaption{font-weight:700;color:#6e1f33;margin-bottom:8px}.command-preview.hidden,.letter-preview.hidden{display:none}.season-body{padding:10px;text-align:center}.season-body h3{font-size:16px}
 @media(max-width:720px){.world-facts,.events3,.paths{grid-template-columns:1fr 1fr}.world-facts .wfact,.evcard,.path{padding:12px}.world-facts .wfact b,.evcard h3,.path h3{font-size:15px}.world-facts .wfact span,.evcard p,.path p{font-size:14px}.hud-body{padding:10px}.bond-row{gap:6px;flex-wrap:wrap}.bond-main{min-width:95px}.bond-main b,.letter-row b{font-size:14px}.bond-main span,.letter-row>div>span{font-size:13px;line-height:1.5}.bond-mail,.stage{font-size:11px}.letter-row{gap:8px}.letter-time{font-size:11px!important}.command-preview{padding:7px}.command-tabs .filter-btn{flex:1 1 40%;padding:9px 5px}.seasons{grid-template-columns:1fr 1fr}.season-art{height:90px}.section{padding:32px 0}.hud-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}.hud-tab{padding:10px 4px;font-size:13px}}
 @media(max-width:360px){.world-facts,.events3{grid-template-columns:1fr}.hud-body{padding:8px}.bond-mail{margin-left:auto}}
+</style><style>
+#panel-home .hero-side::before{display:none}
+#panel-home .main-visual{width:100%;max-width:none;aspect-ratio:900 / 507;height:auto;min-height:0;padding:0;margin:0;border-radius:14px;overflow:hidden;border:1px solid #c99969;background:#f5e7d1;display:block}
+#panel-home .main-visual .inner{position:absolute;inset:0;display:block;min-height:0;border:0;border-radius:inherit;background:none}
+#panel-home .main-visual .inner::before,#panel-home .main-visual .inner::after{display:none}
+#panel-home .main-visual .hero-art,#panel-home .main-visual .hero-media{position:absolute;inset:0;width:100%;height:100%;border-radius:0;object-fit:cover;display:block}
+#panel-home .home-visual-caption{margin:10px 0 0}
+.home-cast-card img{display:block;flex:none}
 </style></head>
 <body class="gate-locked">
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
@@ -1324,35 +1332,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         </div>
               </div>
       <div class="hero-side">
-        <figure class="main-visual frame" id="mainVisual" data-src="" data-video="">
-          <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
-          <div class="inner">
-            <svg class="crest-large" viewBox="0 0 200 240" fill="none" stroke="currentColor" aria-hidden="true">
-              <g fill="currentColor" stroke="none" opacity=".55">
-                <ellipse cx="32" cy="182" rx="7.5" ry="2.8" transform="rotate(-55 32 182)"/>
-                <ellipse cx="25" cy="160" rx="7.5" ry="2.8" transform="rotate(-65 25 160)"/>
-                <ellipse cx="22" cy="138" rx="7.5" ry="2.8" transform="rotate(-80 22 138)"/>
-                <ellipse cx="26" cy="116" rx="7.5" ry="2.8" transform="rotate(80 26 116)"/>
-                <ellipse cx="34" cy="96" rx="7.5" ry="2.8" transform="rotate(60 34 96)"/>
-                <ellipse cx="43" cy="80" rx="7.5" ry="2.8" transform="rotate(45 43 80)"/>
-                <ellipse cx="168" cy="182" rx="7.5" ry="2.8" transform="rotate(55 168 182)"/>
-                <ellipse cx="175" cy="160" rx="7.5" ry="2.8" transform="rotate(65 175 160)"/>
-                <ellipse cx="178" cy="138" rx="7.5" ry="2.8" transform="rotate(80 178 138)"/>
-                <ellipse cx="174" cy="116" rx="7.5" ry="2.8" transform="rotate(-80 174 116)"/>
-                <ellipse cx="166" cy="96" rx="7.5" ry="2.8" transform="rotate(-60 166 96)"/>
-                <ellipse cx="157" cy="80" rx="7.5" ry="2.8" transform="rotate(-45 157 80)"/>
-              </g>
-              <path d="M34 202C12 162 20 100 48 68" stroke-width="1.2"/>
-              <path d="M166 202c22-40 14-102-14-134" stroke-width="1.2"/>
-              <path d="M100 54 150 68v60c0 36-22 60-50 72-28-12-50-36-50-72V68Z" stroke-width="1.2"/>
-              <path d="M72 48 80 24 93 37 100 16 107 37 120 24 128 48Z" stroke-width="1.2"/>
-              <rect x="68" y="48" width="64" height="7" stroke-width="1.2"/>
-              <text x="100" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="currentColor" stroke="none">A IV</text>
-              <path d="M100 140l9 9-9 9-9-9z" stroke-width="1.2"/>
-              <path d="M100 168v22M92 180h16" stroke-width="1"/>
-            </svg>
-          </div>
-          <span class="wax hero-seal" aria-hidden="true"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_aurelian.webp?v=2" alt=""></span>
+        <figure class="main-visual" id="mainVisual" data-src="" data-video="">
+          <div class="inner"><img class="hero-art" src="./assets/website/gate.webp" alt="아스테리온 황궁" fetchpriority="high"></div>
         </figure>
         <p class="home-visual-caption">THE CROWN OF ASTERION</p>
       </div>
@@ -1663,7 +1644,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <button class="map-tab" type="button" data-map="city" role="tab" aria-selected="false">수도 시가지</button>
       </div>
 
-      <details class="atlas-gallery"><summary>지도 일러스트 펼치기</summary><div class="atlas-choices" role="group" aria-label="지도 선택"><button type="button" class="atlas-choice" data-atlas="empire" aria-pressed="true">제국 전체</button><button type="button" class="atlas-choice" data-atlas="palace" aria-pressed="false">황궁</button><button type="button" class="atlas-choice" data-atlas="city" aria-pressed="false">수도 시가지</button><button type="button" class="atlas-choice" data-atlas="north" aria-pressed="false">북부 지역</button><button type="button" class="atlas-choice" data-atlas="west" aria-pressed="false">서부 지역</button><button type="button" class="atlas-choice" data-atlas="east" aria-pressed="false">동부 지역</button><button type="button" class="atlas-choice" data-atlas="south" aria-pressed="false">남부 지역</button></div><img id="atlasArt" alt="제국 전체 지도" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/empire.webp" loading="lazy"/></details>
+      <details class="atlas-gallery"><summary>지도 일러스트 펼치기</summary><div class="atlas-choices" role="group" aria-label="지도 선택"><button type="button" class="atlas-choice" data-atlas="empire" aria-pressed="true">제국 전체</button><button type="button" class="atlas-choice" data-atlas="palace" aria-pressed="false">황궁</button><button type="button" class="atlas-choice" data-atlas="city" aria-pressed="false">수도 시가지</button><button type="button" class="atlas-choice" data-atlas="north" aria-pressed="false">북부 지역</button><button type="button" class="atlas-choice" data-atlas="west" aria-pressed="false">서부 지역</button><button type="button" class="atlas-choice" data-atlas="east" aria-pressed="false">동부 지역</button><button type="button" class="atlas-choice" data-atlas="south" aria-pressed="false">남부 지역</button></div><img id="atlasArt" alt="제국 전체 지도" src="./assets/maps/empire.webp" loading="lazy"/></details>
       <div class="map-layout">
         <div class="map-stage" id="mapStage">
           <svg id="mapEmpire" viewBox="0 0 760 540" role="group" aria-label="아스테리온 제국 전체 지도">
@@ -1947,30 +1928,30 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                 </div>
                 <div data-mailbox-panel="in">
                   <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
-                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp" alt=""></span>
+                    <span class="letter-seal letter-portrait"><img src="./portraits/gunter.webp" alt=""></span>
                     <div><b>군터 — 북부의 여름</b><span>먼 지역에서 전하는 소식 · 답신 작성 가능</span></div>
                     <span class="letter-time">도착</span>
-                  </div><div class="letter-preview hidden"><p>전하께. 북부에 무사히 도착했습니다. 이곳은 여름이라 해도 아침 공기가 차갑습니다. 부디 평안하시기를.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_gunter.webp?v=2"></div>
+                  </div><div class="letter-preview hidden"><p>전하께. 북부에 무사히 도착했습니다. 이곳은 여름이라 해도 아침 공기가 차갑습니다. 부디 평안하시기를.</p><img alt="" src="./assets/images/seals/seal_gunter.webp?v=2"></div>
                   <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
-                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/bastian.webp" alt=""></span>
+                    <span class="letter-seal letter-portrait"><img src="./portraits/bastian.webp" alt=""></span>
                     <div><b>바스티안 — 차담을 청합니다</b><span>사적인 초대 · 답신을 기다림</span></div>
                     <span class="letter-time">도착</span>
-                  </div><div class="letter-preview hidden"><p>전하, 여유가 있으시다면 차 한잔 나누고 싶습니다. 편하신 때를 알려주십시오.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_bastian.webp?v=2"></div>
+                  </div><div class="letter-preview hidden"><p>전하, 여유가 있으시다면 차 한잔 나누고 싶습니다. 편하신 때를 알려주십시오.</p><img alt="" src="./assets/images/seals/seal_bastian.webp?v=2"></div>
                   <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
-                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/raizer.webp" alt=""></span>
+                    <span class="letter-seal letter-portrait"><img src="./portraits/raizer.webp" alt=""></span>
                     <div><b>재상부 — 귀족원 자문 일정</b><span>업무 서신 · 여름 둘째달</span></div>
                     <span class="letter-time">확인</span>
-                  </div><div class="letter-preview hidden"><p>황손녀 전하, 귀족원 자문 일정을 안내드립니다.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_raizer.webp?v=2"></div>
+                  </div><div class="letter-preview hidden"><p>황손녀 전하, 귀족원 자문 일정을 안내드립니다.</p><img alt="" src="./assets/images/seals/seal_raizer.webp?v=2"></div>
                   
                 </div>
                 <div data-mailbox-panel="out" class="hidden">
                   <div class="letter-row">
-                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp" alt=""></span>
+                    <span class="letter-seal letter-portrait"><img src="./portraits/gunter.webp" alt=""></span>
                     <div><b>받는 이 · 군터 — 북부의 여름</b><span>군터 · 여름 첫째달 10일 · 전달</span></div>
                     <span class="letter-time">전달</span>
                   </div>
                   <div class="letter-row">
-                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/elios.webp" alt=""></span>
+                    <span class="letter-seal letter-portrait"><img src="./portraits/elios.webp" alt=""></span>
                     <div><b>받는 이 · 엘리오스 — 별 관측에 관하여</b><span>엘리오스 · 여름 첫째달 11일 · 발송</span></div>
                     <span class="letter-time">발송</span>
                   </div>
@@ -2056,7 +2037,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           </div>
           <p class="aside">정보 열람은 시간을 바꾸지 않습니다</p>
         </div>
-        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure>
+        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure>
       </div>
 
       <div style="margin-top:56px">
@@ -2143,7 +2124,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
-  const atlasArt = {"empire": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/empire.webp", "palace": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/palace.webp", "city": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/city.webp", "north": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/north.webp", "west": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/west.webp", "east": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/east.webp", "south": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/south.webp"};
+  const atlasArt = {"empire": "./assets/maps/empire.webp", "palace": "./assets/maps/palace.webp", "city": "./assets/maps/city.webp", "north": "./assets/maps/north.webp", "west": "./assets/maps/west.webp", "east": "./assets/maps/east.webp", "south": "./assets/maps/south.webp"};
   $$(".atlas-choice").forEach(b=>b.addEventListener("click",()=>{const img=$("#atlasArt");img.src=atlasArt[b.dataset.atlas];img.alt=b.textContent+" 지도";$$(".atlas-choice").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));}));
 
 
@@ -2269,7 +2250,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   const characters = [
     {
       key: 'raizer', g: 'lead', mono: 'R', name: '라이제르', en: 'RAIZER',
-      role: '제국 재상', age: '32세', height: '190cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/raizer.webp',
+      role: '제국 재상', age: '32세', height: '190cm', img: './portraits/raizer.webp',
       desc: '냉정하고 완벽주의적인 행정가. 국정의 안정과 책임을 먼저 살핍니다.',
       summary: '제국의 분열을 경계하는 재상. 당신이 어떤 근거로 판단했는지 직접 듣고 싶어 하며, 자격을 시험하거나 황제를 대리하지 않습니다.',
       details: [
@@ -2282,8 +2263,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       ]
     },
     {
-      key: 'luc', g: 'lead', mono: 'L', name: '루시엔', en: 'LUCIEN',
-      role: '후작 · 외교원 수장', age: '26세', height: '184cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/luc.webp',
+      key: 'lucien', g: 'lead', mono: 'L', name: '루시엔', en: 'LUCIEN',
+      role: '후작 · 외교원 수장', age: '26세', height: '184cm', img: './portraits/lucien.webp',
       desc: '사교적이고 계산적인 외교가. 이해와 진심 사이에서 움직입니다.',
       summary: '서로에게 쓸모 있는 관찰과 견해를 주고받으려는 외교원 수장. 약속한 정보를 전한 뒤에도 머물고 싶은 순간, 계산과 진심의 경계가 드러납니다.',
       details: [
@@ -2297,7 +2278,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'gunter', g: 'lead', mono: 'G', name: '군터', en: 'GUNTHER',
-      role: '북부대공', age: '30세', height: '193cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp',
+      role: '북부대공', age: '30세', height: '193cm', img: './portraits/gunter.webp',
       desc: '과묵하고 기사적인 북부의 군주. 수도에 상주하지 않습니다.',
       summary: '북부의 통치와 방위를 책임지는 대공. 수도의 결정이 북부에 미치는 사정을 직접 전하고, 돌아간 뒤에는 편지로 북부의 작은 소식을 전합니다.',
       details: [
@@ -2310,8 +2291,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       ]
     },
     {
-      key: 'karden', g: 'lead', mono: 'K', name: '카르덴', en: 'KARDEN',
-      role: '황실 근위대 소속 호위기사', age: '40대 초반', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/karden.webp',
+      key: 'carden', g: 'lead', mono: 'K', name: '카르덴', en: 'KARDEN',
+      role: '황실 근위대 소속 호위기사', age: '40대 초반', height: '', img: './portraits/carden.webp',
       desc: '노련하고 현실적인 호위기사. 책임과 자율성 사이의 균형을 잡습니다.',
       summary: '황실 근위대 소속 호위기사. 당신이 편하게 여기는 호위 방식을 알고 싶어 하고, 다음 호위에서 부탁한 거리를 기억합니다.',
       details: [
@@ -2324,8 +2305,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       ]
     },
     {
-      key: 'jimon', g: 'lead', mono: 'J', name: '지몬', en: 'JIMON',
-      role: '황제 전담 주치의', age: '28세', height: '181cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/jimon.webp',
+      key: 'simon', g: 'lead', mono: 'J', name: '지몬', en: 'JIMON',
+      role: '황제 전담 주치의', age: '28세', height: '181cm', img: './portraits/simon.webp',
       desc: '따뜻하고 솔직한 평민 출신 의사. 환자의 안전과 비밀을 지킵니다.',
       summary: '황제 전담 주치의. 비번에는 커피와 온실, 잘 자라지 않는 약초 이야기로 먼저 말을 겁니다. 아무도 아프지 않은 날의 만남이 이어집니다.',
       details: [
@@ -2339,7 +2320,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'bastian', g: 'lead', mono: 'B', name: '바스티안', en: 'BASTIAN',
-      role: '방계 황족 · 계승 후보', age: '36세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/bastian.webp',
+      role: '방계 황족 · 계승 후보', age: '36세', height: '', img: './portraits/bastian.webp',
       desc: '온화하고 조정에 능한 경쟁자. 야망과 사적인 마음을 함께 품습니다.',
       summary: '방계 황족이자 계승 후보. 왕위를 원하면서도, 오래 알고 지낸 당신과 경쟁한 뒤에도 사적으로 가까워질 수 있을지 궁금해합니다.',
       details: [
@@ -2353,7 +2334,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'aurelian', g: 'support', mono: 'A', name: '아우렐리안 4세', en: 'AURELIAN IV',
-      role: '현 황제 · 당신의 친조부', age: '73세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/aurelian.webp',
+      role: '현 황제 · 당신의 친조부', age: '73세', height: '', img: './portraits/aurelian.webp',
       desc: '건강하게 친정하는 황제이자 당신의 친조부.',
       summary: '73세에도 건강하게 제국을 통치하는 황제. 느리고 간결한 말투로, 가족으로서의 온정과 정치적 판단을 구분합니다.',
       details: [
@@ -2367,7 +2348,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'heinrich', g: 'support', mono: 'H', name: '하인리히', en: 'HEINRICH',
-      role: '서부 공작 · 재정회의 의장', age: '35세', height: '189cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/heinrich.webp',
+      role: '서부 공작 · 재정회의 의장', age: '35세', height: '189cm', img: './portraits/heinrich.webp',
       desc: '숫자와 조건으로 말하는 서부 공작, 재정회의 의장.',
       summary: '서부를 다스리고 재정회의를 주재합니다. 보증 부담과 국가 채무, 지역별 재정 책임에 관심이 있으며, 과거 자신이 설계한 구제책이 남긴 손실도 비용으로 계산합니다.',
       details: [
@@ -2381,7 +2362,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'elios', g: 'support', mono: 'E', name: '엘리오스', en: 'ELIOS',
-      role: '마법원 수석 마법사', age: '36세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/elios.webp',
+      role: '마법원 수석 마법사', age: '36세', height: '', img: './portraits/elios.webp',
       desc: '도전하듯 말하는 오만한 천재, 마법원 수석 마법사.',
       summary: '마법 연구와 황실 의례, 별 관측에 관심이 있는 수석 마법사. 친분이 생겨도 마법원의 권한은 그대로입니다.',
       details: [
@@ -2395,7 +2376,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'frederica', g: 'support', mono: 'F', name: '프레데리카', en: 'FREDERICA',
-      role: '방계 황족 · 사교계 전략가', age: '43세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/frederica.webp',
+      role: '방계 황족 · 사교계 전략가', age: '43세', height: '', img: './portraits/frederica.webp',
       desc: '칭찬과 경고를 한 문장에 담는 사교계의 전략가.',
       summary: '별개 방계의 황족이자 사교계 전략가. 개인 재산과 인맥으로 귀족들에게 영향력을 미치지만, 각자의 결정을 대신하지 않습니다.',
       details: [
@@ -2409,7 +2390,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'estella', g: 'npc', mono: 'S', name: '에스텔라 로젠펠트', en: 'ESTELLA ROSENFELT',
-      role: '수석 법제관', age: '35세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/estella.webp',
+      role: '수석 법제관', age: '35세', height: '', img: './portraits/estella.webp',
       desc: '법문과 확인된 사실을 구분하는 수석 법제관.',
       summary: '바스티안의 자격을 공인한 수석 법제관. 양측의 자의적인 법 해석에 반대하며, 법문과 확인된 사실을 구분하는 정밀한 말투로 말합니다.',
       details: [
@@ -2423,7 +2404,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'marta', g: 'npc', mono: 'M', name: '마르타 벨리엔', en: 'MARTA BELIEN',
-      role: '황궁 시녀장', age: '52세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/marta.webp',
+      role: '황궁 시녀장', age: '52세', height: '', img: './portraits/marta.webp',
       desc: '황궁의 인력과 생활을 책임지는 시녀장.',
       summary: '황궁 내명부의 업무와 인력, 안전을 책임집니다. 구체적인 위험이 있으면 방문을 잠시 보류하고 그 이유를 보고할 수 있습니다.',
       details: [
@@ -2437,7 +2418,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     },
     {
       key: 'therese', g: 'npc', mono: 'T', name: '테레즈 르베르', en: 'THERESE LEBER',
-      role: '바스티안의 수석 참모', age: '38세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/therese.webp',
+      role: '바스티안의 수석 참모', age: '38세', height: '', img: './portraits/therese.webp',
       desc: '가능성과 위험을 짧고 건조하게 말하는 수석 참모.',
       summary: '바스티안의 수석 참모. 그를 더 적합한 군주로 평가하지만, 그의 양보나 배려에도 정치적 비용이 있다고 지적합니다.',
       details: [
@@ -2508,7 +2489,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     $('#modalRole').textContent = c.role + ' · ' + c.age;
     $('#modalGroup').textContent = GROUPS[c.g] + ' · 인물 기록';
     $('#modalSummary').textContent = c.summary;
-    const seal=$('#modalSeal'); const hasSeal=['aurelian','raizer','lucien','gunter','carden','simon','bastian'].includes(c.key); seal.style.display=hasSeal?'':'none'; seal.innerHTML=hasSeal?'<img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_'+c.key+'.webp?v=2">':'';seal.classList.add('actual-seal');
+    const seal=$('#modalSeal'); const hasSeal=['aurelian','raizer','lucien','gunter','carden','simon','bastian'].includes(c.key); seal.style.display=hasSeal?'':'none'; seal.innerHTML=hasSeal?'<img alt="" src="./assets/images/seals/seal_'+c.key+'.webp?v=2">':'';seal.classList.add('actual-seal');
     $('#modalDetails').innerHTML = c.details.map(d =>
       '<div class="detail"><b>' + d[0] + '</b><span>' + d[1] + '</span></div>'
     ).join('');
