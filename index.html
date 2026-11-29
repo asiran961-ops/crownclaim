@@ -1229,6 +1229,21 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 #panel-home .main-visual .hero-art,#panel-home .main-visual .hero-media{position:absolute;inset:0;width:100%;height:100%;border-radius:0;object-fit:cover;display:block}
 #panel-home .home-visual-caption{margin:10px 0 0}
 .home-cast-card img{display:block;flex:none}
+</style><style>
+#panel-map .map-tabs{gap:7px;margin-bottom:14px}
+#panel-map .map-tab{padding:9px 14px;font-size:13px;white-space:nowrap}
+#panel-map .map-stage{padding:0;border-radius:11px;overflow:hidden;background:#f5e7d5;min-width:0}
+.illustrated-map{position:relative;aspect-ratio:1;overflow:hidden}
+.illustrated-map>img{width:100%;height:100%;display:block;object-fit:contain}
+#mapMarkers{position:absolute;inset:0}
+.atlas-pin{position:absolute;transform:translate(-50%,-50%);z-index:2;padding:4px 7px;border:1px solid #b59463;border-radius:5px;background:rgba(255,250,238,.95);color:#432c32;font:700 clamp(9px,2.6vw,12px)/1.25 var(--sans);white-space:nowrap;box-shadow:0 2px 6px #62402755;cursor:pointer}
+.atlas-pin[aria-pressed=true],.atlas-pin:hover{background:#6e1f33;color:#fff9ec;border-color:#d4b178;z-index:3}
+.atlas-pin:focus-visible{outline:2px solid #6e1f33;outline-offset:2px}
+#panel-map .map-caption{position:static;display:block;padding:9px;text-align:center;color:#684a37;font-size:13px;margin:0;letter-spacing:0}
+#panel-map .map-side{min-height:0;padding:17px}
+.map-place-art{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px;margin-bottom:13px}
+#panel-map .map-side h3{font-size:20px}#panel-map .map-side p,#panel-map .map-side .people span{font-size:14px}
+@media(max-width:720px){#panel-map .map-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}#panel-map .map-tab{padding:9px 4px;font-size:12px}#panel-map .map-layout{gap:12px}.atlas-pin{font-size:clamp(9px,2.7vw,12px);padding:4px 4px}#panel-map .map-side{padding:14px}.map-place-art{max-height:230px}}
 </style></head>
 <body class="gate-locked">
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
@@ -1633,172 +1648,17 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <div>
           <p class="eyebrow">Atlas of the Empire <span class="dot"></span> 제국 지도</p>
           <h2>당신이 걸어갈 땅</h2>
-          <p>중앙의 황궁과 수도, 국경을 지키는 북부, 금융의 서부, 바다의 동부, 곡창의 남부. 지역을 누르면 그곳의 기록과 주요 장소가 펼쳐집니다.</p>
+          <p>지도에서 지역과 장소를 선택해 제국을 둘러보세요.</p>
         </div>
         <p class="aside">/지도 · 이동 요청</p>
       </div>
 
-      <div class="map-tabs" role="tablist" aria-label="지도 종류">
-        <button class="map-tab is-active" type="button" data-map="empire" role="tab" aria-selected="true">제국 전체</button>
-        <button class="map-tab" type="button" data-map="palace" role="tab" aria-selected="false">황궁</button>
-        <button class="map-tab" type="button" data-map="city" role="tab" aria-selected="false">수도 시가지</button>
-      </div>
-
-      <details class="atlas-gallery"><summary>지도 일러스트 펼치기</summary><div class="atlas-choices" role="group" aria-label="지도 선택"><button type="button" class="atlas-choice" data-atlas="empire" aria-pressed="true">제국 전체</button><button type="button" class="atlas-choice" data-atlas="palace" aria-pressed="false">황궁</button><button type="button" class="atlas-choice" data-atlas="city" aria-pressed="false">수도 시가지</button><button type="button" class="atlas-choice" data-atlas="north" aria-pressed="false">북부 지역</button><button type="button" class="atlas-choice" data-atlas="west" aria-pressed="false">서부 지역</button><button type="button" class="atlas-choice" data-atlas="east" aria-pressed="false">동부 지역</button><button type="button" class="atlas-choice" data-atlas="south" aria-pressed="false">남부 지역</button></div><img id="atlasArt" alt="제국 전체 지도" src="./assets/maps/empire.webp" loading="lazy"/></details>
+      <div class="map-tabs" role="tablist" aria-label="지도 종류"><button class="map-tab is-active" type="button" data-map="empire" role="tab" aria-selected="true">제국 전체</button><button class="map-tab" type="button" data-map="palace" role="tab" aria-selected="false">황궁</button><button class="map-tab" type="button" data-map="city" role="tab" aria-selected="false">수도 시가지</button><button class="map-tab" type="button" data-map="north" role="tab" aria-selected="false">북부 지역</button><button class="map-tab" type="button" data-map="west" role="tab" aria-selected="false">서부 지역</button><button class="map-tab" type="button" data-map="east" role="tab" aria-selected="false">동부 지역</button><button class="map-tab" type="button" data-map="south" role="tab" aria-selected="false">남부 지역</button></div>
       <div class="map-layout">
-        <div class="map-stage" id="mapStage">
-          <svg id="mapEmpire" viewBox="0 0 760 540" role="group" aria-label="아스테리온 제국 전체 지도">
-            <defs>
-              <pattern id="waves" width="26" height="14" patternUnits="userSpaceOnUse">
-                <path d="M0 7c4-3 9-3 13 0s9 3 13 0" fill="none" stroke="rgba(146,106,50,.18)" stroke-width="1"/>
-              </pattern>
-              <radialGradient id="mapGlow" cx="50%" cy="45%" r="60%">
-                <stop offset="0%" stop-color="#FFFDF8" stop-opacity=".85"/>
-                <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect x="0" y="0" width="760" height="540" fill="url(#waves)" opacity=".55"/>
-            <rect x="0" y="0" width="760" height="540" fill="url(#mapGlow)"/>
-
-            <g stroke="rgba(110,31,51,.28)" stroke-width="1" stroke-dasharray="3 5" fill="none">
-              <path d="M390 270 L382 170"/><path d="M390 270 L196 290"/><path d="M390 270 L590 284"/><path d="M390 270 L386 430"/>
-              <path d="M470 100 C 540 120 600 170 620 230"/><path d="M160 330 C 200 400 260 450 330 470"/>
-            </g>
-
-            <g class="rg is-active" data-region="central" tabindex="0" role="button" aria-label="중앙 지역">
-              <path class="rg-shape" d="M352 208c44-12 90-2 104 32l6 52c-6 34-44 52-82 46-38-6-60-32-58-66 2-34 8-56 30-64Z"/>
-              <circle cx="392" cy="268" r="4" fill="#6E1F33" opacity=".65"/>
-              <text x="392" y="256" text-anchor="middle">중앙</text>
-              <text class="sub" x="392" y="300" text-anchor="middle">IMPERIAL CENTER</text>
-            </g>
-            <g class="rg" data-region="north" tabindex="0" role="button" aria-label="북부 지역">
-              <path class="rg-shape" d="M300 42c80-16 152-2 170 44l16 72c-18 18-46 24-72 18l-74-8c-34-4-58-22-56-52 2-22 2-62 16-74Z"/>
-              <text x="388" y="102" text-anchor="middle">북부</text>
-              <text class="sub" x="388" y="124" text-anchor="middle">THE NORTH</text>
-            </g>
-            <g class="rg" data-region="west" tabindex="0" role="button" aria-label="서부 지역">
-              <path class="rg-shape" d="M110 214c60-10 126 6 152 40l10 66c-16 46-72 82-126 68-44-12-72-56-68-102 2-36 12-64 32-72Z"/>
-              <text x="182" y="292" text-anchor="middle">서부</text>
-              <text class="sub" x="182" y="314" text-anchor="middle">THE WEST</text>
-            </g>
-            <g class="rg" data-region="east" tabindex="0" role="button" aria-label="동부 지역">
-              <path class="rg-shape" d="M508 206c52-16 118-4 156 38l26 72c-14 56-72 88-124 70-38-14-62-54-66-96-2-36-4-70 8-84Z"/>
-              <text x="596" y="284" text-anchor="middle">동부</text>
-              <text class="sub" x="596" y="306" text-anchor="middle">THE EAST</text>
-            </g>
-            <g class="rg" data-region="south" tabindex="0" role="button" aria-label="남부 지역">
-              <path class="rg-shape" d="M304 372c52-16 136-10 168 26l28 70c-30 44-108 58-170 38-42-14-68-48-64-82 4-26 18-44 38-52Z"/>
-              <text x="392" y="438" text-anchor="middle">남부</text>
-              <text class="sub" x="392" y="460" text-anchor="middle">THE SOUTH</text>
-            </g>
-
-            <g transform="translate(672,84)" opacity=".8">
-              <circle r="26" fill="none" stroke="rgba(146,106,50,.45)"/>
-              <circle r="18" fill="none" stroke="rgba(146,106,50,.25)"/>
-              <path d="M0 -21 5 0 0 21 -5 0Z" fill="rgba(110,31,51,.55)"/>
-              <text y="-30" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#926A32">N</text>
-            </g>
-            <text x="34" y="512" font-family="Georgia,serif" font-size="8.5" letter-spacing="2" fill="#926A32">IMPERIAL MAP OF ASTERION · 760</text>
-          </svg>
-
-          <svg id="mapPalace" viewBox="0 0 760 500" class="hidden" role="group" aria-label="황궁 지도">
-            <rect x="36" y="40" width="688" height="420" rx="10" fill="rgba(146,106,50,.03)" stroke="rgba(146,106,50,.55)" stroke-width="1.6"/>
-            <rect x="48" y="52" width="664" height="396" rx="6" fill="none" stroke="rgba(146,106,50,.25)" stroke-dasharray="2 4"/>
-            <g fill="rgba(146,106,50,.5)">
-              <circle cx="36" cy="40" r="6"/><circle cx="724" cy="40" r="6"/><circle cx="36" cy="460" r="6"/><circle cx="724" cy="460" r="6"/>
-            </g>
-            <g stroke="rgba(110,31,51,.16)" stroke-width="1" stroke-dasharray="3 5" fill="none">
-              <path d="M380 146v44"/><path d="M230 233h120"/><path d="M430 233h130"/><path d="M355 300v20"/><path d="M200 280h180"/>
-            </g>
-
-            <g class="rg" data-place="training" tabindex="0" role="button" aria-label="근위대 훈련장">
-              <rect class="rg-shape" x="60" y="80" width="120" height="60" rx="2"/>
-              <text x="120" y="106" text-anchor="middle" font-size="12">근위대</text>
-              <text x="120" y="122" text-anchor="middle" font-size="12">훈련장</text>
-            </g>
-            <g class="rg" data-place="throne" tabindex="0" role="button" aria-label="황극전">
-              <rect class="rg-shape" x="300" y="80" width="160" height="66" rx="2"/>
-              <text x="380" y="108" text-anchor="middle" font-size="13">황극전</text>
-              <text class="tiny" x="380" y="126" text-anchor="middle">THRONE HALL</text>
-            </g>
-            <g class="rg" data-place="residence" tabindex="0" role="button" aria-label="황손녀의 거처">
-              <rect class="rg-shape" x="580" y="80" width="120" height="60" rx="2"/>
-              <text x="640" y="106" text-anchor="middle" font-size="12">황손녀의</text>
-              <text x="640" y="122" text-anchor="middle" font-size="12">거처</text>
-            </g>
-            <g class="rg" data-place="council" tabindex="0" role="button" aria-label="귀족원과 재상부">
-              <rect class="rg-shape" x="70" y="190" width="160" height="86" rx="2"/>
-              <text x="150" y="222" text-anchor="middle" font-size="12">귀족원</text>
-              <text x="150" y="239" text-anchor="middle" font-size="12">· 재상부</text>
-              <text class="tiny" x="150" y="256" text-anchor="middle">COUNCIL</text>
-            </g>
-            <g class="rg" data-place="corridor" tabindex="0" role="button" aria-label="겨울 회랑">
-              <rect class="rg-shape" x="350" y="190" width="84" height="96" rx="2"/>
-              <text x="392" y="226" text-anchor="middle" font-size="12">겨울</text>
-              <text x="392" y="242" text-anchor="middle" font-size="12">회랑</text>
-              <text class="tiny" x="392" y="260" text-anchor="middle">GLASS HALL</text>
-            </g>
-            <g class="rg" data-place="foreign" tabindex="0" role="button" aria-label="외교원과 마법원">
-              <rect class="rg-shape" x="560" y="190" width="140" height="86" rx="2"/>
-              <text x="630" y="222" text-anchor="middle" font-size="12">외교원</text>
-              <text x="630" y="239" text-anchor="middle" font-size="12">· 마법원</text>
-              <text class="tiny" x="630" y="256" text-anchor="middle">FOREIGN · MAGIC</text>
-            </g>
-            <g class="rg" data-place="garden" tabindex="0" role="button" aria-label="호수 정원과 정자">
-              <ellipse class="rg-shape" cx="150" cy="378" rx="66" ry="40"/>
-              <circle cx="150" cy="378" r="10" fill="rgba(110,31,51,.3)"/>
-              <text x="150" y="372" text-anchor="middle" font-size="12">호수 정원</text>
-              <text class="tiny" x="150" y="388" text-anchor="middle">LAKE GARDEN</text>
-            </g>
-            <g class="rg" data-place="medical" tabindex="0" role="button" aria-label="황실 의료국과 약초 온실">
-              <rect class="rg-shape" x="280" y="320" width="160" height="80" rx="2"/>
-              <text x="360" y="350" text-anchor="middle" font-size="12">황실 의료국</text>
-              <text x="360" y="368" text-anchor="middle" font-size="11">· 약초 온실</text>
-            </g>
-            <g class="rg" data-place="law" tabindex="0" role="button" aria-label="법제관실과 황실 문서고">
-              <rect class="rg-shape" x="520" y="320" width="160" height="80" rx="2"/>
-              <text x="600" y="350" text-anchor="middle" font-size="12">법제관실</text>
-              <text x="600" y="368" text-anchor="middle" font-size="11">· 황실 문서고</text>
-            </g>
-            <text x="382" y="474" text-anchor="middle" font-family="Georgia,serif" font-size="8" letter-spacing="2" fill="#926A32">PALACE GROUNDS</text>
-          </svg>
-
-          <div id="mapCity" class="hidden">
-            <div class="city-grid">
-              <article class="city-card"><b>강변 시장</b><p>물가와 소문이 함께 도는 곳. 지방의 사정과 장사꾼의 이야기가 궁정에 닿는 첫 길입니다.</p></article>
-              <article class="city-card"><b>극장가</b><p>사교계의 취향과 평판이 오가는 무대. 누구와 함께 앉았는지가 소문이 됩니다.</p></article>
-              <article class="city-card"><b>서점 골목</b><p>금서와 학문, 정보가 섞이는 골목. 라이제르나 에스텔라의 취향이 드러나는 자리입니다.</p></article>
-              <article class="city-card"><b>외국인 거리</b><p>사절과 상인의 언어가 섞이는 가리. 동부와 외교원의 소식이 이곳을 거쳐 들어옵니다.</p></article>
-            </div>
-            <div style="padding:16px 6px 4px;font-size:11px;color:var(--ink-3)">수도 시가지는 황궁 성벽 밖, 강을 따라 이어집니다. 이동에는 실제 시간과 일정이 필요합니다.</div>
-          </div>
-
-          <span class="map-caption" id="mapCaption">IMPERIAL MAP · ASTERION</span>
-        </div>
-
-        <aside class="map-side" id="mapSide" aria-live="polite">
-          <p class="eyebrow">The Imperial Center</p>
-          <h3>중앙 · 황궁과 수도</h3>
-          <span class="region-sub">IMPERIAL CENTER</span>
-          <p>제국의 심장. 황궁과 수도 시가지가 자리하며, 검증의 대부분이 이곳에서 시작되고 끝납니다. 귀족원 본회의장 앞 대기실에서 첫 장면이 열립니다.</p>
-          <div class="side-block">
-            <h4>주요 장소</h4>
-            <div class="place-list">
-              <span class="place">황극전</span><span class="place">귀족원 본회의장</span><span class="place">재상부</span>
-              <span class="place">겨울 회랑</span><span class="place">호수 정원</span><span class="place">황실 문서고</span>
-              <span class="place">황실 의료국</span><span class="place">외교원 · 마법원</span>
-            </div>
-          </div>
-          <div class="side-block">
-            <h4>마주칠 수 있는 인물</h4>
-            <div class="people">
-              <span>아우렐리안 4세 · 라이제르 · 바스티안</span>
-              <span>카르덴 · 에스텔라 · 마르타 · 프레데리카</span>
-            </div>
-          </div>
-        </aside>
+        <div class="map-stage" id="mapStage"><div class="illustrated-map" id="mapIllustration"><img id="atlasArt" src="./assets/maps/empire.webp" alt="아스테리온 제국 전체 지도"><div id="mapMarkers"></div></div><p class="map-caption" id="mapCaption">아스테리온 제국</p></div>
+        <aside class="map-side" id="mapSide" aria-live="polite"></aside>
       </div>
-      <p class="map-note">장소 선택은 이동 요청입니다. 실제 위치와 이동 시간, 인물의 일정에 따라 진행됩니다.</p>
+      <p class="map-note">실제 플레이에서는 /지도 명령어로 이동을 요청할 수 있습니다.</p>
     </div>
   </div>
 </section>
@@ -2125,7 +1985,6 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   const $ = (s, r) => (r || document).querySelector(s);
   const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
   const atlasArt = {"empire": "./assets/maps/empire.webp", "palace": "./assets/maps/palace.webp", "city": "./assets/maps/city.webp", "north": "./assets/maps/north.webp", "west": "./assets/maps/west.webp", "east": "./assets/maps/east.webp", "south": "./assets/maps/south.webp"};
-  $$(".atlas-choice").forEach(b=>b.addEventListener("click",()=>{const img=$("#atlasArt");img.src=atlasArt[b.dataset.atlas];img.alt=b.textContent+" 지도";$$(".atlas-choice").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));}));
 
 
   const toastEl = $('#toast');
@@ -2642,75 +2501,57 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     }
   };
 
-  function renderSide(data) {
-    const places = data.places.map(p => '<span class="place">' + p + '</span>').join('');
-    const people = data.people.map(p => '<span>' + p + '</span>').join('');
+  const mapTitles = {"empire": "제국 전체", "palace": "황궁", "city": "수도 시가지", "north": "북부 지역", "west": "서부 지역", "east": "동부 지역", "south": "남부 지역"};
+  const mapPlaces = {"palace": [["throne", "황극전", 50, 16], ["council", "귀족원 본회의장", 22, 18], ["waiting", "귀족원 본회의장 앞 대기실", 22, 27], ["chancery", "재상부", 22, 36], ["diplomacy", "외교원 청사", 78, 24], ["magic", "마법원 청사", 78, 35], ["residence", "황손녀의 거처", 19, 49], ["gallery", "겨울 회랑", 50, 45], ["archive", "황실 문서고", 81, 50], ["law", "법제관실", 81, 59], ["medical", "황실 의료국", 21, 72], ["greenhouse", "약초 온실", 21, 83], ["garden", "호수 정원", 50, 82], ["training", "근위대 훈련장", 80, 77]], "city": [["river", "강변 시장", 27, 27], ["theatre", "극장가", 73, 27], ["bookshop", "서점 골목", 25, 77], ["foreign", "외국인 거리", 76, 77]], "north": [["n_castle", "북부대공성", 51, 24], ["n_market", "북부 시장", 23, 47], ["n_road", "접경 수송로", 76, 47], ["n_forest", "북부 수렵지", 24, 78], ["n_lake", "북부 호수", 78, 80]], "west": [["w_castle", "서부 공작성", 52, 23], ["w_market", "운하 시장", 23, 47], ["w_hall", "서부 행정구역", 77, 47], ["w_vineyard", "서부 포도원", 25, 78], ["w_trade", "서부 교역소", 77, 77]], "east": [["e_town", "해안 도시", 53, 23], ["e_market", "항구 시장", 24, 47], ["e_port", "동부 등대", 78, 43], ["e_garden", "해안 정원", 25, 78], ["e_wharf", "동부 무역항", 77, 80]], "south": [["s_estate", "전원 영지", 52, 24], ["s_market", "마을 광장", 24, 47], ["s_field", "남부 농경지", 78, 47], ["s_orchard", "남부 과수원", 24, 78], ["s_inn", "강변 여관", 76, 77]]};
+  const empireRegions = [
+    ['north','북부 지역',54,22],['west','서부 지역',20,48],
+    ['palace','중앙 지역',50,49],['east','동부 지역',81,49],
+    ['south','남부 지역',51,79]
+  ];
+  const palaceGroups = {throne:'throne',council:'council',waiting:'council',chancery:'council',diplomacy:'foreign',magic:'foreign',residence:'residence',gallery:'corridor',archive:'law',law:'law',medical:'medical',greenhouse:'medical',garden:'garden',training:'training'};
+  const palaceShort = {council:'귀족원',waiting:'대기실',diplomacy:'외교원',magic:'마법원',residence:'황손녀 거처',gallery:'겨울 회랑',archive:'문서고',medical:'의료국',greenhouse:'약초 온실',training:'훈련장'};
+  const placeArt = {throne:'imperial_throne_hall',waiting:'council_anteroom',chancery:'chancery_office',diplomacy:'diplomatic_office',magic:'magic_institute',residence:'princess_salon',gallery:'winter_gallery',archive:'imperial_archive',medical:'medical_bureau',greenhouse:'herb_greenhouse',garden:'lake_garden',training:'carden_training_yard'};
+  const cityInfo = {
+    river:{desc:'상인과 장사꾼의 이야기가 모이는 강변 시장.',people:['상인 · 수도 주민']},
+    theatre:{desc:'공연과 사교를 즐기는 극장가.',people:['예술가 · 관람객']},
+    bookshop:{desc:'서적과 학문에 관심 있는 이들이 찾는 골목.',people:['서점 주인 · 독자']},
+    foreign:{desc:'외국 사절과 상인들이 오가는 거리.',people:['외국 사절 · 상인']}
+  };
+  function renderSide(data, art) {
+    const places = (data.places||[]).map(p=>'<span class="place">'+p+'</span>').join('');
+    const people = (data.people||[]).map(p=>'<span>'+p+'</span>').join('');
     $('#mapSide').innerHTML =
-      '<p class="eyebrow">' + data.eyebrow + '</p>' +
-      '<h3>' + data.name + '</h3>' +
-      '<span class="region-sub">' + data.sub + '</span>' +
-      '<p>' + data.desc + '</p>' +
-      '<div class="side-block"><h4>주요 장소</h4><div class="place-list">' + places + '</div></div>' +
-      '<div class="side-block"><h4>마주칠 수 있는 인물</h4><div class="people">' + people + '</div></div>';
+      (art?'<img class="map-place-art" src="./assets/backgrounds/'+art+'.webp" alt="'+data.name+'">':'')+
+      '<h3>'+data.name+'</h3><p>'+data.desc+'</p>'+
+      (places?'<div class="side-block"><h4>주요 장소</h4><div class="place-list">'+places+'</div></div>':'')+
+      (people?'<div class="side-block"><h4>마주칠 수 있는 인물</h4><div class="people">'+people+'</div></div>':'');
   }
-
-  function clearMapActive() {
-    $$('#mapStage .rg').forEach(g => g.classList.remove('is-active'));
-  }
-
-  $$('.map-tab').forEach(tab => {
-    tab.addEventListener('click', function () {
-      const view = tab.dataset.map;
-      const atlasChoice = document.querySelector('[data-atlas="'+view+'"]');
-      if(atlasChoice) atlasChoice.click();
-      $('.atlas-gallery').open=false;
-      $$('.map-tab').forEach(t => {
-        const on = t === tab;
-        t.classList.toggle('is-active', on);
-        t.setAttribute('aria-selected', on ? 'true' : 'false');
+  function viewMap(view) {
+    if(!mapTitles[view])return;
+    $$('.map-tab').forEach(t=>{const on=t.dataset.map===view;t.classList.toggle('is-active',on);t.setAttribute('aria-selected',String(on));});
+    const art=$('#atlasArt');art.src=atlasArt[view];art.alt=mapTitles[view]+' 지도';
+    $('#mapCaption').textContent=mapTitles[view];
+    const spots=view==='empire'?empireRegions:mapPlaces[view]||[];
+    const markers=$('#mapMarkers');markers.replaceChildren();
+    spots.forEach(([id,name,x,y])=>{
+      const b=document.createElement('button');
+      b.type='button';b.className='atlas-pin';b.textContent=view==='palace'?(palaceShort[id]||name):name;
+      b.setAttribute('aria-label',name);b.setAttribute('aria-pressed','false');
+      b.style.left=x+'%';b.style.top=y+'%';
+      b.addEventListener('click',()=>{
+        if(view==='empire'){viewMap(id);return;}
+        markers.querySelectorAll('button').forEach(p=>p.setAttribute('aria-pressed',String(p===b)));
+        const details=view==='palace'?palaces[palaceGroups[id]]:view==='city'?cityInfo[id]:regions[view];
+        renderSide({name,desc:details.desc,people:details.people},view==='palace'?placeArt[id]:null);
+        if(window.matchMedia('(max-width:720px)').matches)$('#mapSide').scrollIntoView({block:'nearest',behavior:'smooth'});
       });
-      $('#mapEmpire').classList.toggle('hidden', view !== 'empire');
-      $('#mapPalace').classList.toggle('hidden', view !== 'palace');
-      $('#mapCity').classList.toggle('hidden', view !== 'city');
-      clearMapActive();
-      if (view === 'empire') {
-        $('#mapCaption').textContent = 'IMPERIAL MAP · ASTERION';
-        const first = $('#mapEmpire .rg[data-region="central"]');
-        if (first) first.classList.add('is-active');
-        renderSide(regions.central);
-      } else if (view === 'palace') {
-        $('#mapCaption').textContent = 'THE IMPERIAL PALACE · 황궁';
-        const first = $('#mapPalace .rg[data-place="throne"]');
-        if (first) first.classList.add('is-active');
-        renderSide(palaces.throne);
-      } else {
-        $('#mapCaption').textContent = 'THE CAPITAL · 수도 시가지';
-        renderSide({
-          eyebrow: 'The Capital', name: '수도 시가지', sub: 'CAPITAL OF ASTERION',
-          desc: '황궁 성벽 밖, 강을 따라 이어지는 거리. 시장과 극장, 서점 골목과 외국인 거리가 황궁의 소문과 소식을 맞바꿉니다.',
-          places: ['강변 시장', '극장가', '서점 골목', '외국인 거리'],
-          people: ['상인 · 예술가 · 서점 주인 · 외국 상인']
-        });
-      }
+      markers.appendChild(b);
     });
-  });
-
-  $('#mapStage').addEventListener('click', function (e) {
-    const g = e.target.closest('.rg');
-    if (!g) return;
-    clearMapActive();
-    g.classList.add('is-active');
-    if (g.dataset.region && regions[g.dataset.region]) renderSide(regions[g.dataset.region]);
-    if (g.dataset.place && palaces[g.dataset.place]) renderSide(palaces[g.dataset.place]);
-  });
-  $('#mapStage').addEventListener('keydown', function (e) {
-    if (e.key !== 'Enter' && e.key !== ' ') return;
-    const g = e.target.closest('.rg');
-    if (!g) return;
-    e.preventDefault();
-    g.click();
-  });
-
+    const info=view==='empire'?{name:'아스테리온 제국',desc:'색으로 구분된 지역을 선택하면 세부 지도로 들어갑니다.'}:view==='palace'?{name:'황궁',desc:'황궁의 공용 공간과 주요 기관을 둘러보세요.'}:view==='city'?{name:'수도 시가지',desc:'시장과 극장, 서점 골목이 있는 수도.'}:{...regions[view],name:mapTitles[view]};
+    renderSide(info);
+  }
+  $$('.map-tab').forEach(tab=>tab.addEventListener('click',()=>viewMap(tab.dataset.map)));
+  viewMap('empire');
 
   $$('.command-tabs [data-command]').forEach(b=>b.addEventListener('click',()=>{$$('.command-tabs [data-command]').forEach(x=>{x.classList.toggle('is-active',x===b);x.setAttribute('aria-selected',String(x===b));});$$('[data-command-panel]').forEach(p=>p.classList.toggle('hidden',p.dataset.commandPanel!==b.dataset.command));}));
   $$('.letter-open').forEach(row=>{const toggle=()=>{const panel=row.nextElementSibling;const open=panel.classList.toggle('hidden')===false;row.setAttribute('aria-expanded',String(open));};row.addEventListener('click',toggle);row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});});
