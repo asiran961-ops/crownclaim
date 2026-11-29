@@ -1198,8 +1198,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 .home-cast{padding:56px 0 46px;background:linear-gradient(180deg,#fffdfb,#faeceb);border-bottom:1px solid #e8cfc1}
 .home-cast-head{text-align:center;margin:0 auto 25px;max-width:620px}.home-cast-head .eyebrow{color:#93603a;margin-bottom:10px}.home-cast-head h2{font-size:clamp(26px,3.5vw,39px);letter-spacing:-.05em;color:#6e1f33}.home-cast-head p{margin:12px 0 0;color:var(--ink-2);font-size:15px;line-height:1.8}
 .home-cast-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
-.home-cast-card{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;border:1px solid #e6cbb5;border-radius:76px 76px 10px 10px;background:linear-gradient(180deg,#fffdf8,#fff5f0);padding:10px 7px 14px;cursor:pointer;box-shadow:0 8px 16px -15px #7e3c4d;transition:transform .25s,border-color .25s;overflow:hidden}
-.home-cast-card:hover{transform:translateY(-4px);border-color:#b98965}.home-cast-card:focus-visible{outline:2px solid #98633c;outline-offset:3px}
+.home-cast-card{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;border:1px solid #e6cbb5;border-radius:76px 76px 10px 10px;background:linear-gradient(180deg,#fffdf8,#fff5f0);padding:10px 7px 14px;box-shadow:0 8px 16px -15px #7e3c4d;overflow:hidden}
 .home-cast-card img{width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;border-radius:50%;background:#f8edf0}.home-cast-card strong{font-family:var(--serif);font-size:17px;color:#6e1f33;word-break:keep-all}.home-cast-card span{font-size:12px;color:#785b51;line-height:1.45;min-height:2.5em;text-align:center;word-break:keep-all}
 .home-cast-more{text-align:center;margin:23px 0 0}.home-cast-more .btn{min-width:180px}
 #panel-home .prologue{display:block;padding:32px clamp(22px,4vw,46px);background:linear-gradient(120deg,#fff9f3,#f6e5e5);border:1px solid #dfbca4;border-radius:12px;box-shadow:0 15px 35px -28px #7d3e4e}
@@ -2319,8 +2318,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   renderCharacters('all');
   const homeCastGrid=$('#homeCastGrid');
   if(homeCastGrid){
-    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<button type="button" class="home-cast-card" data-home-cast="'+c.key+'" aria-label="'+c.name+' 상세 정보">'+(c.img?'<img src="'+c.img+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></button>').join('');
-    homeCastGrid.addEventListener('click',e=>{const b=e.target.closest('[data-home-cast]');if(!b)return;const c=characters.find(x=>x.key===b.dataset.homeCast);if(c)openModal(c);});
+    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<article class="home-cast-card">'+(c.img?'<img src="'+c.img+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></article>').join('');
   }
   $$('.bond-row .sd').forEach(sd=>{
     const name=sd.closest('.bond-row')?.querySelector('.bond-main b')?.textContent.trim();
