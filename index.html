@@ -1,0 +1,3038 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#6E1F33" />
+<meta name="description" content="《왕관을 탐낼 권리》 — 아스테리온 제국의 공식 연대기. 왕관은 둘을 허락하지 않는다. 두 명의 적법한 후보, 단 하나의 왕관, 열두 달의 검증." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="《왕관을 탐낼 권리》 · 아스테리온 제국 공식 연대기" />
+<meta property="og:description" content="왕관은 둘을 허락하지 않는다. 두 명의 적법한 후보, 단 하나의 왕관, 열두 달의 검증. 아스테리온 제국 황실 기록국이 발행한 궁정 로맨스 판타지 연대기." />
+<meta property="og:locale" content="ko_KR" />
+<title>《왕관을 탐낼 권리》 · 아스테리온 제국 공식 연대기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" />
+<style>
+:root{
+  --burgundy:#6E1F33;
+  --burgundy-deep:#4A1122;
+  --burgundy-soft:#8C3A50;
+  --wine:#7C2B3F;
+  --gold:#926A32;
+  --gold-2:#B08A4E;
+  --gold-light:#CDAF74;
+  --gold-pale:#EADFC4;
+  --ivory:#FBF8F1;
+  --paper:#FFFDF8;
+  --parchment:#F3ECE0;
+  --parchment-2:#EAE0CE;
+  --ink:#2C241E;
+  --ink-2:#5A4E42;
+  --ink-3:#8D7F6F;
+  --line:rgba(146,106,50,.26);
+  --line-strong:rgba(146,106,50,.48);
+  --shadow:0 24px 60px -46px rgba(80,40,20,.55);
+  --serif:"Noto Serif KR","Nanum Myeongjo",Georgia,"Times New Roman",serif;
+  --sans:"Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ivory);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.78;letter-spacing:-.012em;
+  word-break:keep-all;overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+  background:
+    radial-gradient(1200px 620px at 12% -6%, rgba(146,106,50,.11), transparent 62%),
+    radial-gradient(900px 520px at 96% 12%, rgba(110,31,51,.07), transparent 60%),
+    radial-gradient(700px 500px at 50% 108%, rgba(146,106,50,.08), transparent 65%),
+    linear-gradient(180deg,#FBF8F1 0%,#F7F1E6 46%,#FBF8F1 100%);
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55;
+  background-image:
+    repeating-linear-gradient(0deg, rgba(146,106,50,.032) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(146,106,50,.018) 0 1px, transparent 1px 7px);
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+::selection{background:rgba(110,31,51,.16);color:var(--burgundy-deep)}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;line-height:1.32;margin:0;letter-spacing:-.02em;color:var(--burgundy-deep)}
+p{margin:0 0 1em}
+p:last-child{margin-bottom:0}
+.shell{width:min(var(--max),calc(100% - 56px));margin-inline:auto}
+.serif{font-family:var(--serif)}
+.hidden{display:none !important}
+.eyebrow{
+  font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.26em;
+  text-transform:uppercase;color:var(--gold);margin:0 0 14px;word-break:keep-all;
+}
+.eyebrow .dot{display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--gold);vertical-align:middle;margin:0 10px 2px}
+.muted{color:var(--ink-3)}
+.center{text-align:center}
+
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:0 auto}
+.orn::before,.orn::after{content:"";height:1px;width:min(160px,22vw);background:linear-gradient(90deg,transparent,var(--line-strong))}
+.orn::after{background:linear-gradient(90deg,var(--line-strong),transparent)}
+.orn svg{width:22px;height:22px;flex:none;opacity:.85}
+.frame{
+  position:relative;background:var(--paper);
+  border:1px solid var(--line-strong);
+  box-shadow:inset 0 0 0 4px var(--paper), inset 0 0 0 5px var(--line), var(--shadow);
+}
+.corner{position:absolute;width:20px;height:20px;pointer-events:none;z-index:2}
+.corner::before,.corner::after{content:"";position:absolute;background:var(--gold)}
+.corner::before{width:20px;height:1px}
+.corner::after{width:1px;height:20px}
+.corner.c-tl{top:-6px;left:-6px}
+.corner.c-tr{top:-6px;right:-6px;transform:scaleX(-1)}
+.corner.c-bl{bottom:-6px;left:-6px;transform:scaleY(-1)}
+.corner.c-br{bottom:-6px;right:-6px;transform:scale(-1)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:13px 26px;border:1px solid var(--burgundy);background:var(--burgundy);color:var(--gold-pale);
+  font-size:13px;font-weight:600;letter-spacing:.08em;cursor:pointer;
+  transition:background .25s ease,color .25s ease,box-shadow .25s ease,transform .25s ease;
+  box-shadow:0 10px 24px -18px rgba(74,17,34,.9);
+}
+.btn:hover{background:var(--burgundy-deep);box-shadow:0 14px 30px -18px rgba(74,17,34,.95);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--burgundy);border-color:var(--line-strong)}
+.btn.ghost:hover{background:rgba(110,31,51,.06);border-color:var(--burgundy);color:var(--burgundy-deep)}
+.btn .arrow{transition:transform .25s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+
+.topline{
+  background:linear-gradient(90deg,var(--burgundy-deep),var(--burgundy) 46%,var(--burgundy-deep));
+  color:var(--gold-pale);font-size:10.5px;letter-spacing:.2em;
+}
+.topline-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:34px;text-transform:uppercase}
+.topline-mid{opacity:.72}
+.site-head{
+  position:sticky;top:0;z-index:80;
+  background:rgba(251,248,241,.93);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:26px;min-height:76px}
+.brand{display:flex;align-items:center;gap:13px;flex:none}
+.brand-crest{width:38px;height:38px;color:var(--burgundy);flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.25}
+.brand-text strong{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.03em;color:var(--burgundy-deep)}
+.brand-text small{font-size:8.5px;letter-spacing:.26em;color:var(--gold);margin-top:4px}
+.nav-tabs{display:flex;align-items:stretch;gap:2px}
+.navlink{
+  position:relative;border:0;background:transparent;cursor:pointer;
+  padding:10px 13px 12px;display:flex;flex-direction:column;align-items:center;gap:3px;
+  color:var(--ink-2);transition:color .2s ease;
+}
+.navlink small{font-size:8.5px;letter-spacing:.2em;color:var(--ink-3);transition:color .2s ease}
+.navlink span{font-size:13px;font-weight:500;letter-spacing:.02em}
+.navlink::after{
+  content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;
+  background:var(--burgundy);transform:scaleX(0);transform-origin:center;transition:transform .28s ease;
+}
+.navlink:hover{color:var(--burgundy)}
+.navlink:hover small{color:var(--gold)}
+.navlink.is-active{color:var(--burgundy-deep)}
+.navlink.is-active small{color:var(--gold)}
+.navlink.is-active::after{transform:scaleX(1)}
+.head-actions{display:flex;align-items:center;gap:8px;flex:none}
+.bgm-btn{
+  width:38px;height:38px;border-radius:50%;border:1px solid var(--line-strong);
+  background:transparent;color:var(--gold);cursor:pointer;display:grid;place-items:center;
+  transition:background .2s ease,color .2s ease,transform .2s ease;
+}
+.bgm-btn:hover{background:rgba(110,31,51,.06);color:var(--burgundy)}
+.bgm-btn svg{width:15px;height:15px}
+.menu-btn{display:none;width:40px;height:38px;border:1px solid var(--line-strong);background:transparent;cursor:pointer;place-items:center}
+.menu-btn span{display:block;width:16px;height:1px;background:var(--burgundy);position:relative}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--burgundy)}
+.menu-btn span::before{top:-5px}
+.menu-btn span::after{top:5px}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--ivory)}
+.mobile-menu.open{display:block}
+.mobile-menu .shell{display:grid;grid-template-columns:1fr 1fr;gap:1px;padding:8px 0 14px}
+.mobile-menu button{
+  border:0;background:transparent;text-align:left;padding:13px 6px;cursor:pointer;
+  border-bottom:1px solid var(--line);display:flex;align-items:baseline;gap:10px;
+}
+.mobile-menu button small{font-size:9px;letter-spacing:.18em;color:var(--gold)}
+.mobile-menu button span{font-size:14px;color:var(--ink)}
+.mobile-menu button.is-active span{color:var(--burgundy);font-weight:600}
+
+.panel{display:none;animation:panelIn .45s ease both}
+.panel.is-active{display:block}
+@keyframes panelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.hero{position:relative;padding:74px 0 58px;overflow:hidden}
+.hero-watermark{position:absolute;right:-90px;top:-70px;width:560px;height:560px;color:var(--gold);opacity:.05;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.06fr .94fr;gap:58px;align-items:center}
+.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.16;letter-spacing:-.045em}
+.hero h1 .accent{display:block;color:var(--burgundy);font-size:.44em;letter-spacing:.02em;margin-top:10px;font-weight:500}
+.hero-sub{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.36em;color:var(--gold);margin-top:16px;font-weight:500}
+.hero .tagline{
+  font-family:var(--serif);font-size:clamp(19px,2.4vw,23px);color:var(--burgundy);
+  margin:26px 0 22px;display:flex;align-items:center;gap:14px;letter-spacing:-.01em;
+}
+.hero .tagline::before{content:"";width:26px;height:1px;background:var(--gold);flex:none}
+.hero-lead{font-size:16px;color:var(--ink-2);max-width:34em}
+.hero-lead strong{color:var(--burgundy);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.hero-meta div{display:flex;flex-direction:column;gap:3px}
+.hero-meta small{font-size:9.5px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase}
+.hero-meta b{font-family:var(--serif);font-size:14px;font-weight:500;color:var(--ink)}
+
+.main-visual{position:relative;padding:16px;background:linear-gradient(160deg,#F6EFE2,#EFE4D0);aspect-ratio:4/5;display:flex}
+.main-visual .inner{position:relative;flex:1;border:1px solid var(--line-strong);display:grid;place-items:center;overflow:hidden;background:
+  radial-gradient(circle at 50% 38%,rgba(255,253,248,.9),rgba(243,236,224,.55) 70%),linear-gradient(180deg,rgba(255,255,255,.5),transparent)}
+.main-visual .inner::before{
+  content:"";position:absolute;inset:10px;border:1px solid rgba(146,106,50,.22);pointer-events:none;
+}
+.main-visual .crest-large{width:min(72%,300px);height:auto;color:var(--gold);opacity:.9}
+.main-visual .slot-label{
+  position:absolute;left:0;right:0;bottom:26px;text-align:center;font-size:10px;letter-spacing:.2em;
+  color:var(--gold);text-transform:uppercase;
+}
+.main-visual .slot-label b{display:block;font-family:var(--serif);font-size:13px;letter-spacing:.04em;color:var(--ink-2);margin-top:6px;font-weight:500}
+.main-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:3}
+.main-visual .wax{
+  position:absolute;right:-22px;bottom:34px;width:74px;height:74px;border-radius:50%;z-index:4;
+  display:grid;place-items:center;color:#F3D9A8;font-family:var(--serif);font-size:20px;letter-spacing:.04em;
+  background:radial-gradient(circle at 34% 28%,#A9465A,#6E1F33 58%,#4A1122 100%);
+  border:2px solid rgba(205,175,116,.55);
+  box-shadow:0 10px 24px -10px rgba(74,17,34,.8),inset 0 0 0 5px rgba(64,10,24,.22);
+}
+.main-visual .wax::before{content:"";position:absolute;inset:8px;border:1px solid rgba(234,223,196,.35);border-radius:50%}
+
+.fact-strip{position:relative;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(243,236,224,.55)}
+.fact-inner{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.fact{padding:20px 18px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.fact:first-child{border-left:0}
+.fact small{font-size:9px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.fact b{font-family:var(--serif);font-size:14.5px;font-weight:500;color:var(--ink)}
+.fact span{font-size:11.5px;color:var(--ink-3)}
+
+.section{padding:72px 0;position:relative}
+.section.tight{padding:52px 0}
+.section.parchment{background:linear-gradient(180deg,rgba(243,236,224,.75),rgba(251,248,241,.2))}
+.section.dark{background:linear-gradient(160deg,var(--burgundy-deep),var(--burgundy) 55%,#5A1729);color:var(--gold-pale)}
+.section.dark h2,.section.dark h3{color:var(--gold-pale)}
+.section-head{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end;margin-bottom:40px}
+.section-head h2{font-size:clamp(26px,3.4vw,35px);margin-bottom:10px}
+.section-head p{max-width:46ch;color:var(--ink-2);font-size:14.5px}
+.section-head .aside{font-size:12px;letter-spacing:.14em;color:var(--gold);text-align:right;white-space:nowrap}
+.section-index{
+  font-family:var(--serif);font-size:12px;letter-spacing:.2em;color:var(--gold);
+  display:flex;align-items:center;gap:12px;margin-bottom:12px;text-transform:uppercase;
+}
+.section-index::after{content:"";width:44px;height:1px;background:var(--line-strong)}
+.divider{display:flex;align-items:center;gap:16px;margin:0 auto;max-width:var(--max);padding:0 28px;color:var(--gold)}
+.divider::before,.divider::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--line))}
+.divider::after{background:linear-gradient(90deg,var(--line),transparent)}
+.divider svg{width:18px;height:18px;opacity:.8}
+
+.intro-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:52px;align-items:start}
+.intro-copy{font-size:16px;color:var(--ink-2);line-height:1.95}
+.intro-copy .dropcap::first-letter{
+  font-family:var(--serif);float:left;font-size:58px;line-height:.86;padding:6px 12px 0 0;color:var(--burgundy);font-weight:600;
+}
+.intro-copy strong{color:var(--burgundy);font-weight:600}
+.intro-quote{
+  padding:26px 28px;border-left:2px solid var(--gold);background:rgba(243,236,224,.6);
+  font-family:var(--serif);font-size:17px;color:var(--burgundy-deep);line-height:1.8;
+}
+.intro-quote span{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.16em;color:var(--gold);margin-top:14px}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+.pillar{background:var(--paper);padding:30px 28px 32px;position:relative;transition:background .3s ease}
+.pillar:hover{background:#FFFEFB}
+.pillar .num{font-family:var(--serif);font-size:13px;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:16px}
+.pillar h3{font-size:19px;margin-bottom:10px}
+.pillar p{font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.pillar::after{content:"";position:absolute;left:28px;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s ease}
+.pillar:hover::after{width:44px}
+
+.music-card{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:26px 30px;margin-top:28px}
+.music-card.is-empty{display:none}
+.music-left{display:flex;align-items:center;gap:18px;min-width:0}
+.play-btn{
+  width:52px;height:52px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(110,31,51,.05);
+  color:var(--burgundy);display:grid;place-items:center;cursor:pointer;flex:none;transition:.25s ease;
+}
+.play-btn:hover{background:var(--burgundy);color:var(--gold-pale);border-color:var(--burgundy)}
+.play-btn svg{width:16px;height:16px;margin-left:2px}
+.music-meta{min-width:0}
+.music-meta small{display:block;font-size:9.5px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.music-meta b{font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);display:block;margin-top:2px}
+.music-meta span{font-size:11.5px;color:var(--ink-3)}
+.wave{display:flex;align-items:center;gap:3px;height:30px;margin-top:6px}
+.wave i{display:block;width:2px;background:rgba(146,106,50,.45);border-radius:2px;height:30%}
+.wave i:nth-child(2n){height:60%}.wave i:nth-child(3n){height:85%}.wave i:nth-child(4n){height:45%}.wave i:nth-child(5n){height:70%}
+.music-note{font-size:11px;color:var(--ink-3);text-align:right;max-width:24ch;line-height:1.7}
+
+.world-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:44px}
+.wfact{padding:22px 22px 20px;border:1px solid var(--line);background:var(--paper);position:relative}
+.wfact small{font-size:9px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:8px}
+.wfact b{font-family:var(--serif);font-size:16px;font-weight:500;color:var(--burgundy-deep);display:block;line-height:1.5}
+.wfact span{font-size:12px;color:var(--ink-3);display:block;margin-top:4px}
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:start}
+.prose p{font-size:15.5px;color:var(--ink-2);line-height:1.95}
+.prose strong{color:var(--burgundy);font-weight:600}
+.side-notes{border-left:1px solid var(--line);padding-left:30px}
+.side-notes h4{font-size:13px;letter-spacing:.14em;color:var(--gold);font-family:var(--sans);font-weight:700;margin:0 0 16px;text-transform:uppercase}
+.note-list{list-style:none;margin:0;padding:0;display:grid;gap:15px}
+.note-list li{font-size:13px;color:var(--ink-2);line-height:1.75;padding-left:18px;position:relative}
+.note-list li::before{content:"";position:absolute;left:0;top:9px;width:5px;height:5px;background:var(--gold);transform:rotate(45deg)}
+.note-list b{color:var(--ink);font-weight:600}
+
+.events3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.evcard{padding:28px 26px;background:var(--paper);border:1px solid var(--line);position:relative;overflow:hidden}
+.evcard::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:linear-gradient(180deg,var(--gold),transparent)}
+.evcard .year{font-family:var(--serif);font-size:12px;letter-spacing:.12em;color:var(--gold);display:block;margin-bottom:14px}
+.evcard h3{font-size:18px;margin-bottom:10px}
+.evcard p{font-size:13px;color:var(--ink-2);line-height:1.8}
+
+.law-box{
+  position:relative;margin-top:36px;padding:40px 42px 38px;color:var(--gold-pale);
+  background:
+    radial-gradient(700px 300px at 100% 0%,rgba(205,175,116,.14),transparent 60%),
+    linear-gradient(150deg,#541427,#6E1F33 58%,#5A1729);
+  border:1px solid rgba(205,175,116,.4);
+  box-shadow:0 30px 60px -46px rgba(74,17,34,.85);
+}
+.law-box::before{content:"";position:absolute;inset:8px;border:1px solid rgba(205,175,116,.22);pointer-events:none}
+.law-box .eyebrow{color:var(--gold-light)}
+.law-box h3{color:#F6ECD6;font-size:24px;margin-bottom:6px}
+.law-box .law-sub{font-family:var(--serif);font-size:13.5px;color:rgba(234,223,196,.75);margin-bottom:24px}
+.law-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.law-item{padding:14px 0;border-top:1px solid rgba(205,175,116,.2);display:grid;grid-template-columns:88px 1fr;gap:14px;align-items:start}
+.law-item small{font-size:10px;letter-spacing:.1em;color:var(--gold-light);padding-top:3px}
+.law-item span{font-size:13.5px;line-height:1.7;color:rgba(246,236,214,.9)}
+.law-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(205,175,116,.28);font-size:12.5px;color:rgba(234,223,196,.78);line-height:1.75}
+
+.balance{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);margin-top:22px;background:var(--paper)}
+.bal-col{padding:28px 30px}
+.bal-col + .bal-col{border-left:1px solid var(--line)}
+.bal-col h4{font-size:11px;letter-spacing:.18em;color:var(--gold);font-family:var(--sans);font-weight:700;margin:0 0 12px;text-transform:uppercase}
+.bal-col p{font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.bal-col.neg h4{color:var(--burgundy-soft)}
+.bal-col ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.bal-col li{font-size:13px;color:var(--ink-2);padding-left:16px;position:relative;line-height:1.7}
+.bal-col li::before{content:"·";position:absolute;left:2px;color:var(--gold);font-weight:700}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--paper);-webkit-overflow-scrolling:touch}
+table.gov{width:100%;border-collapse:collapse;min-width:600px}
+table.gov th{
+  background:linear-gradient(180deg,var(--burgundy),var(--burgundy-deep));color:var(--gold-pale);
+  font-size:11px;letter-spacing:.14em;font-weight:600;text-align:left;padding:14px 20px;text-transform:uppercase;
+}
+table.gov td{padding:14px 20px;font-size:13.5px;color:var(--ink-2);border-top:1px solid var(--line);vertical-align:top;line-height:1.7}
+table.gov tr:nth-child(even) td{background:rgba(243,236,224,.4)}
+table.gov td:first-child{font-family:var(--serif);font-size:14.5px;color:var(--burgundy-deep);white-space:nowrap;font-weight:500}
+.table-note{display:flex;gap:12px;align-items:flex-start;margin-top:14px;font-size:12px;color:var(--ink-3);line-height:1.75}
+.table-note svg{width:15px;height:15px;flex:none;margin-top:3px;color:var(--gold)}
+
+.succession-notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.snote{padding:22px 24px;border:1px solid var(--line);background:rgba(243,236,224,.35)}
+.snote b{display:block;font-family:var(--serif);font-size:14.5px;color:var(--burgundy-deep);margin-bottom:6px}
+.snote p{font-size:12.5px;color:var(--ink-2);line-height:1.75}
+
+.paths{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+.path{padding:30px 30px 28px;border:1px solid var(--line);background:var(--paper);position:relative;transition:.3s ease}
+.path:hover{border-color:var(--line-strong);box-shadow:var(--shadow);transform:translateY(-2px)}
+.path .pnum{font-family:var(--serif);font-size:11px;letter-spacing:.16em;color:var(--gold);display:block;margin-bottom:14px}
+.path h3{font-size:20px;margin-bottom:10px}
+.path p{font-size:13.5px;color:var(--ink-2);line-height:1.8}
+.path .ptag{
+  display:inline-block;margin-top:16px;font-size:10px;letter-spacing:.12em;color:var(--burgundy);
+  border:1px solid var(--line-strong);padding:4px 10px;background:rgba(110,31,51,.04);
+}
+.paths-note{margin-top:20px;font-size:12.5px;color:var(--ink-3);text-align:center;line-height:1.8}
+
+.char-hero{padding:66px 0 34px;text-align:center;position:relative}
+.char-hero h1{font-size:clamp(30px,4.4vw,44px)}
+.char-hero .lead{max-width:56ch;margin:18px auto 0;color:var(--ink-2);font-size:14.5px}
+.player-banner{
+  max-width:880px;margin:34px auto 0;padding:22px 28px;display:flex;gap:20px;align-items:center;
+  border:1px solid var(--line);background:linear-gradient(120deg,rgba(243,236,224,.9),rgba(255,253,248,.7));text-align:left;
+}
+.player-banner .pb-mark{
+  width:46px;height:46px;flex:none;border-radius:50%;border:1px solid var(--line-strong);display:grid;place-items:center;
+  font-family:var(--serif);color:var(--burgundy);background:rgba(110,31,51,.05);
+}
+.player-banner b{font-family:var(--serif);font-size:15px;color:var(--burgundy-deep);display:block;margin-bottom:3px}
+.player-banner p{font-size:12.5px;color:var(--ink-2);line-height:1.7}
+.filter-row{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin:38px 0 30px}
+.filter-btn{
+  border:1px solid var(--line);background:transparent;padding:9px 18px;cursor:pointer;
+  font-size:12.5px;color:var(--ink-2);letter-spacing:.02em;transition:.22s ease;
+}
+.filter-btn small{font-size:10px;color:var(--ink-3);margin-left:6px}
+.filter-btn:hover{border-color:var(--line-strong);color:var(--burgundy)}
+.filter-btn.is-active{background:var(--burgundy);border-color:var(--burgundy);color:var(--gold-pale)}
+.filter-btn.is-active small{color:rgba(234,223,196,.7)}
+.character-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.char-card{
+  border:1px solid var(--line);background:var(--paper);cursor:pointer;text-align:left;
+  transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease;position:relative;overflow:hidden;
+}
+.char-card:hover{transform:translateY(-4px);box-shadow:0 28px 50px -38px rgba(80,40,20,.65);border-color:var(--line-strong)}
+.char-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.portrait{
+  position:relative;aspect-ratio:4/5;overflow:hidden;display:grid;place-items:center;
+  background:
+    radial-gradient(circle at 50% 36%,rgba(255,255,255,.8),transparent 62%),
+    linear-gradient(170deg,#F7F0E3,#EADFCA);
+  border-bottom:1px solid var(--line);
+}
+.portrait::before{content:"";position:absolute;inset:12px;border:1px solid rgba(146,106,50,.2);pointer-events:none}
+.portrait::after{
+  content:"";position:absolute;width:64%;aspect-ratio:1;border-radius:50%;
+  border:1px solid rgba(146,106,50,.24);top:12%;
+}
+.portrait .mono{
+  position:relative;z-index:2;font-family:var(--serif);font-size:64px;color:var(--burgundy);
+  opacity:.82;letter-spacing:-.02em;transition:transform .4s ease,opacity .4s ease;
+}
+.char-card:hover .portrait .mono{transform:scale(1.04);opacity:1}
+.portrait .slot-label{
+  position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:8.5px;letter-spacing:.22em;color:var(--gold);z-index:2;
+}
+.portrait .group-chip{
+  position:absolute;top:14px;left:14px;z-index:2;font-size:9px;letter-spacing:.14em;padding:4px 9px;
+  border:1px solid var(--line-strong);background:rgba(255,253,248,.8);color:var(--gold);
+}
+.char-body{padding:20px 22px 22px}
+.char-role{font-size:10px;letter-spacing:.16em;color:var(--gold);text-transform:uppercase;display:block;margin-bottom:6px}
+.char-name{font-family:var(--serif);font-size:21px;color:var(--burgundy-deep);margin-bottom:2px;display:flex;align-items:baseline;gap:8px}
+.char-name small{font-family:var(--sans);font-size:10px;letter-spacing:.1em;color:var(--ink-3);font-weight:400}
+.char-line{font-size:12.5px;color:var(--ink-2);line-height:1.72;margin:10px 0 14px;min-height:3.4em}
+.char-foot{display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px}
+.char-age{font-size:11px;color:var(--ink-3);letter-spacing:.02em}
+.char-more{font-size:10.5px;letter-spacing:.1em;color:var(--burgundy);display:flex;align-items:center;gap:6px}
+.char-more svg{width:12px;height:12px;transition:transform .3s ease}
+.char-card:hover .char-more svg{transform:translateX(3px)}
+.char-note{text-align:center;font-size:12px;color:var(--ink-3);margin-top:30px;line-height:1.8}
+
+.modal{
+  position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:24px;
+  background:rgba(38,12,19,.62);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);
+  opacity:0;visibility:hidden;transition:opacity .3s ease,visibility .3s ease;
+}
+.modal.open{opacity:1;visibility:visible}
+.modal-card{
+  width:min(920px,100%);max-height:88vh;overflow:auto;background:var(--ivory);
+  border:1px solid var(--line-strong);position:relative;
+  box-shadow:0 40px 100px -40px rgba(0,0,0,.6);transform:translateY(14px);transition:transform .35s ease;
+}
+.modal.open .modal-card{transform:none}
+.modal-close{
+  position:absolute;top:10px;right:10px;z-index:5;width:38px;height:38px;border:1px solid var(--line);
+  background:rgba(251,248,241,.9);cursor:pointer;font-size:20px;color:var(--ink-2);line-height:1;
+  display:grid;place-items:center;transition:.2s ease;
+}
+.modal-close:hover{background:var(--burgundy);color:var(--gold-pale);border-color:var(--burgundy)}
+.modal-top{display:grid;grid-template-columns:310px 1fr}
+.modal-portrait{
+  position:relative;min-height:360px;border-right:1px solid var(--line);
+  background:radial-gradient(circle at 50% 34%,rgba(255,255,255,.8),transparent 62%),linear-gradient(170deg,#F7F0E3,#E7DBC4);
+  display:grid;place-items:center;overflow:hidden;
+}
+.modal-portrait::before{content:"";position:absolute;inset:16px;border:1px solid rgba(146,106,50,.24)}
+.modal-portrait .mono{font-family:var(--serif);font-size:96px;color:var(--burgundy);opacity:.85;z-index:1}
+.modal-portrait .slot-label{position:absolute;bottom:26px;left:0;right:0;text-align:center;font-size:9px;letter-spacing:.2em;color:var(--gold)}
+.modal-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2}
+.modal-content{padding:40px 44px 38px}
+.modal-content .eyebrow{margin-bottom:8px}
+.modal-content h2{font-size:32px;display:flex;align-items:baseline;gap:12px}
+.modal-content h2 small{font-family:var(--sans);font-size:11px;letter-spacing:.14em;color:var(--ink-3);font-weight:400}
+.modal-role{font-size:12.5px;letter-spacing:.06em;color:var(--gold);margin-top:4px}
+.modal-summary{font-size:14.5px;color:var(--ink-2);line-height:1.85;margin:18px 0 22px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.detail-list{display:grid;gap:0}
+.detail{display:grid;grid-template-columns:86px 1fr;gap:16px;padding:11px 0;border-bottom:1px dotted rgba(146,106,50,.25)}
+.detail:last-child{border-bottom:0}
+.detail b{font-size:10px;letter-spacing:.12em;color:var(--gold);font-weight:700;padding-top:3px;text-transform:uppercase}
+.detail span{font-size:13px;color:var(--ink-2);line-height:1.75}
+.detail span em{font-style:normal;color:var(--burgundy);font-weight:500}
+
+.timeline{position:relative;margin:12px 0 34px;padding:0 4px}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:linear-gradient(90deg,transparent,var(--line-strong) 8%,var(--line-strong) 92%,transparent)}
+.tl-track{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.tl-node{background:transparent;border:0;cursor:pointer;text-align:center;padding:0 6px 8px;position:relative}
+.tl-dot{
+  width:46px;height:46px;border-radius:50%;margin:11px auto 14px;display:grid;place-items:center;
+  border:1px solid var(--line-strong);background:var(--ivory);color:var(--gold);
+  font-family:var(--serif);font-size:15px;transition:.3s ease;position:relative;z-index:2;
+}
+.tl-node:hover .tl-dot{border-color:var(--gold);color:var(--burgundy)}
+.tl-node.is-active .tl-dot{background:var(--burgundy);border-color:var(--burgundy);color:var(--gold-pale);box-shadow:0 0 0 5px rgba(110,31,51,.1)}
+.tl-node b{display:block;font-family:var(--serif);font-size:15px;font-weight:500;color:var(--ink);line-height:1.4}
+.tl-node.is-active b{color:var(--burgundy-deep)}
+.tl-node small{display:block;font-size:10.5px;color:var(--ink-3);margin-top:4px;letter-spacing:.02em}
+.tl-panel{
+  border:1px solid var(--line);background:var(--paper);padding:34px 38px;position:relative;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:38px;
+}
+.tl-panel::before{content:"";position:absolute;left:0;top:0;width:3px;height:100%;background:var(--gold)}
+.tl-panel .stage-kicker{font-family:var(--serif);font-size:12px;letter-spacing:.16em;color:var(--gold);margin-bottom:8px}
+.tl-panel h3{font-size:24px;margin-bottom:6px}
+.tl-panel .period{font-size:12px;color:var(--ink-3);letter-spacing:.04em;margin-bottom:16px;display:block}
+.tl-panel p{font-size:14px;color:var(--ink-2);line-height:1.85}
+.tl-side{border-left:1px solid var(--line);padding-left:32px}
+.tl-side h4{font-size:10.5px;letter-spacing:.16em;color:var(--gold);font-family:var(--sans);font-weight:700;margin:0 0 12px;text-transform:uppercase}
+.chip-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.chip{font-size:11px;padding:5px 11px;border:1px solid var(--line);background:rgba(243,236,224,.55);color:var(--ink-2);letter-spacing:.02em}
+.chip.gold{border-color:var(--line-strong);color:var(--gold)}
+.chip.wine{border-color:rgba(110,31,51,.3);color:var(--burgundy);background:rgba(110,31,51,.04)}
+.month-bar{display:grid;grid-template-columns:repeat(12,1fr);gap:3px;margin-top:4px}
+.month{position:relative;padding:9px 2px 8px;text-align:center;font-size:10px;letter-spacing:0;color:rgba(70,50,35,.7);background:rgba(146,106,50,.1);border-top:2px solid transparent}
+.month[data-st="1"]{background:rgba(140,58,80,.12);border-top-color:#A85A6E}
+.month[data-st="2"]{background:rgba(146,106,50,.18);border-top-color:#B08A4E}
+.month[data-st="3"]{background:rgba(110,31,51,.14);border-top-color:#8C3A50}
+.month[data-st="4"]{background:rgba(90,50,40,.13);border-top-color:#7C4A3A}
+.month[data-st="5"]{background:rgba(60,40,55,.12);border-top-color:#5C4453}
+.month b{display:block;font-family:var(--serif);font-size:11px;font-weight:500;color:var(--ink)}
+.month-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;font-size:10.5px;color:var(--ink-3)}
+.month-legend span{display:flex;align-items:center;gap:6px}
+.month-legend i{width:10px;height:10px;display:block;border-top:2px solid}
+
+.seasons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.season{border:1px solid var(--line);background:var(--paper);overflow:hidden}
+.season-art{position:relative;height:118px;overflow:hidden}
+.season-art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(255,253,248,.5))}
+.season-art .emblem{position:absolute;inset:0;display:grid;place-items:center;z-index:3;color:rgba(74,17,34,.45)}
+.season-art .emblem svg{width:34px;height:34px}
+.season-body{padding:20px 22px 24px}
+.season-body h3{font-size:18px;margin-bottom:4px}
+.season-body small{font-size:10px;letter-spacing:.14em;color:var(--gold);display:block;margin-bottom:10px}
+.season-body p{font-size:12.5px;color:var(--ink-2);line-height:1.75}
+.spring-art{background:linear-gradient(165deg,#F9EDEE,#F1E4D8 60%,#EADCC8)}
+.spring-art::before{content:"";position:absolute;inset:-30%;background-image:radial-gradient(circle at 20% 20%,rgba(168,90,110,.5) 0 2.5px,transparent 3px),radial-gradient(circle at 70% 60%,rgba(205,175,116,.6) 0 2px,transparent 2.6px),radial-gradient(circle at 40% 80%,rgba(168,90,110,.35) 0 1.8px,transparent 2.4px);background-size:70px 70px,54px 54px,46px 46px;animation:fall 14s linear infinite}
+.summer-art{background:linear-gradient(165deg,#FBF1D6,#F4E0AC 70%,#E9CE8D)}
+.summer-art::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,rgba(255,250,225,.95),transparent 42%),radial-gradient(circle at 68% 62%,rgba(255,236,170,.9),transparent 40%);animation:pulse 6s ease-in-out infinite}
+.autumn-art{background:linear-gradient(165deg,#F6E6CB,#EBC99F 60%,#DCAF7F)}
+.autumn-art::before{content:"";position:absolute;inset:-30%;background-image:radial-gradient(circle at 30% 30%,rgba(160,88,42,.55) 0 2.5px,transparent 3px),radial-gradient(circle at 70% 70%,rgba(146,106,50,.5) 0 2px,transparent 3px);background-size:64px 64px,52px 52px;animation:fall 11s linear infinite reverse}
+.winter-art{background:linear-gradient(165deg,#EFF2F4,#E2E7EA 60%,#D5DCE1)}
+.winter-art::before{content:"";position:absolute;inset:-40%;background-image:radial-gradient(circle,rgba(255,255,255,.95) 0 2px,transparent 2.6px);background-size:44px 44px;animation:snow 13s linear infinite}
+@keyframes fall{from{transform:translate3d(0,-8%,0)}to{transform:translate3d(24px,18%,0)}}
+@keyframes snow{from{transform:translate3d(0,-10%,0)}to{transform:translate3d(-16px,16%,0)}}
+@keyframes pulse{0%,100%{opacity:.6}50%{opacity:1}}
+
+.events6{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.event-card{padding:26px 24px;border:1px solid var(--line);background:var(--paper);display:flex;gap:18px;align-items:flex-start;transition:.3s ease}
+.event-card:hover{border-color:var(--line-strong);background:#FFFEFB}
+.event-icon{
+  width:44px;height:44px;flex:none;border:1px solid var(--line-strong);border-radius:50%;
+  display:grid;place-items:center;color:var(--gold);
+}
+.event-icon svg{width:20px;height:20px}
+.event-card h3{font-size:15.5px;margin-bottom:5px}
+.event-card p{font-size:12px;color:var(--ink-2);line-height:1.75}
+.event-card .when{font-size:9.5px;letter-spacing:.12em;color:var(--gold);display:block;margin-bottom:5px}
+
+.principles{border-top:1px solid var(--line);margin-top:8px}
+.principle{display:grid;grid-template-columns:38px 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:start}
+.principle .pn{font-family:var(--serif);font-size:12px;letter-spacing:.1em;color:var(--gold);padding-top:4px}
+.principle p{font-size:14px;color:var(--ink-2);line-height:1.8;margin:0}
+.principle b{color:var(--ink);font-weight:600}
+
+.map-tabs{display:flex;gap:4px;flex-wrap:wrap;margin-bottom:26px}
+.map-tab{border:1px solid var(--line);background:transparent;padding:10px 20px;cursor:pointer;font-size:12.5px;color:var(--ink-2);transition:.22s ease}
+.map-tab:hover{border-color:var(--line-strong);color:var(--burgundy)}
+.map-tab.is-active{background:var(--burgundy);color:var(--gold-pale);border-color:var(--burgundy)}
+.map-layout{display:grid;grid-template-columns:1.42fr .58fr;gap:26px;align-items:start}
+.map-stage{border:1px solid var(--line-strong);background:
+  radial-gradient(700px 400px at 50% 40%,rgba(255,253,248,.9),transparent 70%),
+  linear-gradient(160deg,#F6EFE2,#EEE3D0);padding:14px;position:relative}
+.map-stage svg{display:block;width:100%;height:auto}
+.map-stage .map-caption{position:absolute;left:22px;bottom:16px;font-size:9px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+.map-side{border:1px solid var(--line);background:var(--paper);padding:28px 26px;min-height:340px}
+.map-side .eyebrow{margin-bottom:8px}
+.map-side h3{font-size:22px;margin-bottom:4px}
+.map-side .region-sub{font-size:11px;letter-spacing:.12em;color:var(--gold);margin-bottom:14px;display:block}
+.map-side p{font-size:13px;color:var(--ink-2);line-height:1.85}
+.map-side .side-block{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.map-side .side-block h4{font-size:9.5px;letter-spacing:.18em;color:var(--gold);font-family:var(--sans);font-weight:700;margin:0 0 10px;text-transform:uppercase}
+.map-side .place-list{display:flex;flex-wrap:wrap;gap:6px}
+.map-side .place{font-size:11px;padding:4px 10px;border:1px solid var(--line);color:var(--ink-2);background:rgba(243,236,224,.5)}
+.map-side .people{display:grid;gap:6px}
+.map-side .people span{font-size:12px;color:var(--ink-2);display:flex;align-items:center;gap:8px}
+.map-side .people span::before{content:"";width:4px;height:4px;background:var(--gold);transform:rotate(45deg);flex:none}
+.rg{cursor:pointer}
+.rg-shape{fill:rgba(146,106,50,.07);stroke:rgba(146,106,50,.55);stroke-width:1.2;transition:fill .25s ease,stroke .25s ease}
+.rg:hover .rg-shape{fill:rgba(110,31,51,.1);stroke:var(--burgundy)}
+.rg.is-active .rg-shape{fill:rgba(110,31,51,.18);stroke:var(--burgundy);stroke-width:1.8}
+.rg text{fill:var(--ink);font-family:var(--serif);font-size:15px;letter-spacing:.04em;pointer-events:none}
+#mapPalace .rg text{font-size:12px;letter-spacing:0}
+#mapPalace .rg text.tiny{font-size:8px;letter-spacing:.12em;fill:var(--gold)}
+.rg .sub{font-family:var(--sans);font-size:8.5px;letter-spacing:.16em;fill:var(--gold)}
+.rg.is-active text{fill:var(--burgundy-deep);font-weight:600}
+.rg:focus{outline:none}
+.rg:focus .rg-shape{stroke:var(--burgundy);stroke-width:2.2}
+.map-note{font-size:11.5px;color:var(--ink-3);margin-top:14px;line-height:1.75}
+.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.city-card{border:1px solid var(--line);background:var(--paper);padding:22px 24px;position:relative;overflow:hidden}
+.city-card::after{content:"";position:absolute;right:-16px;top:-16px;width:60px;height:60px;border:1px solid var(--line);transform:rotate(45deg)}
+.city-card b{font-family:var(--serif);font-size:16px;color:var(--burgundy-deep);display:block;margin-bottom:6px}
+.city-card p{font-size:12px;color:var(--ink-2);line-height:1.7}
+
+.hud{
+  border:1px solid rgba(205,175,116,.35);background:linear-gradient(165deg,#4A1122,#3A0C19);
+  box-shadow:0 30px 60px -50px rgba(74,17,34,.9);position:relative;color:var(--gold-pale);
+}
+.hud::before{content:"";position:absolute;inset:7px;border:1px solid rgba(205,175,116,.16);pointer-events:none}
+.hud-top{display:flex;flex-wrap:wrap;gap:8px;padding:20px 22px;border-bottom:1px solid rgba(205,175,116,.22)}
+.hud-chip{
+  font-size:11px;letter-spacing:.02em;padding:6px 12px;border:1px solid rgba(205,175,116,.28);
+  background:rgba(234,223,196,.05);color:rgba(246,236,214,.9);display:inline-flex;align-items:center;gap:6px;
+}
+.hud-chip b{color:var(--gold-light);font-weight:600}
+.hud-tabs{display:flex;gap:2px;padding:0 22px;border-bottom:1px solid rgba(205,175,116,.18)}
+.hud-tab{
+  border:0;background:transparent;color:rgba(234,223,196,.6);padding:13px 16px;cursor:pointer;
+  font-size:12.5px;letter-spacing:.04em;position:relative;transition:.2s ease;
+}
+.hud-tab:hover{color:var(--gold-pale)}
+.hud-tab.is-active{color:var(--gold-pale)}
+.hud-tab.is-active::after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:2px;background:var(--gold)}
+.hud-body{padding:22px}
+.hud-panel{display:none}
+.hud-panel.is-active{display:block;animation:panelIn .3s ease both}
+.hud-section-title{font-size:9.5px;letter-spacing:.2em;color:rgba(205,175,116,.75);text-transform:uppercase;margin:0 0 10px;font-family:var(--sans);font-weight:700}
+.bond-row{display:flex;align-items:center;gap:14px;padding:10px 0;border-bottom:1px solid rgba(205,175,116,.13)}
+.bond-row:last-child{border-bottom:0}
+.sd{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-family:var(--serif);font-size:16px;color:var(--burgundy-deep);
+  background:radial-gradient(circle at 35% 30%,#F3E8D2,#DCC9A4);border:1px solid rgba(205,175,116,.6);
+}
+.bond-main{flex:1;min-width:0}
+.bond-main b{display:block;font-family:var(--serif);font-size:14.5px;color:#F6ECD6;font-weight:500}
+.bond-main span{display:block;font-size:11px;color:rgba(234,223,196,.62);margin-top:1px}
+.stage{font-size:9.5px;letter-spacing:.1em;padding:3px 8px;border:1px solid rgba(205,175,116,.35);color:var(--gold-light);flex:none}
+.hud-note{font-size:10.5px;color:rgba(234,223,196,.55);margin-top:14px;line-height:1.7}
+.appt{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(205,175,116,.13)}
+.appt:last-child{border-bottom:0}
+.appt .a-mark{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);flex:none}
+.appt b{font-size:12.5px;font-weight:500;color:#F6ECD6;display:block}
+.appt span{font-size:10.5px;color:rgba(234,223,196,.6)}
+.appt .a-tag{margin-left:auto;font-size:9px;letter-spacing:.1em;padding:3px 8px;border:1px solid rgba(205,175,116,.3);color:var(--gold-light);white-space:nowrap}
+.letter-row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid rgba(205,175,116,.13)}
+.letter-row:last-child{border-bottom:0}
+.letter-seal{
+  width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:9px;
+  background:radial-gradient(circle at 35% 30%,#A9465A,#6E1F33 62%,#4A1122);color:#F3D9A8;
+  border:1px solid rgba(205,175,116,.45);
+}
+.letter-row > div{flex:1;min-width:0}
+.letter-row b{display:block;font-size:12.5px;color:#F6ECD6;font-weight:500}
+.letter-row > div > span{display:block;font-size:10.5px;color:rgba(234,223,196,.6);margin-top:2px}
+.letter-time{margin-left:auto;font-size:9px;color:rgba(234,223,196,.45);white-space:nowrap;padding-top:3px}
+.court-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.court-block{padding:14px 16px;border:1px solid rgba(205,175,116,.18);background:rgba(234,223,196,.035)}
+.court-block h5{font-size:11px;letter-spacing:.06em;color:var(--gold-light);margin:0 0 8px;font-family:var(--sans);font-weight:600}
+.court-block p{font-size:11px;color:rgba(234,223,196,.78);line-height:1.7;margin:0}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:7px}
+.tag{font-size:8.5px;letter-spacing:.08em;padding:2px 6px;border:1px solid rgba(205,175,116,.3);color:rgba(234,223,196,.7)}
+.tag.ok{color:#CFE0C0;border-color:rgba(160,190,140,.4)}
+.tag.rumor{color:#E3C89A;border-color:rgba(205,175,116,.45)}
+.tag.doubt{color:#D9A9A9;border-color:rgba(190,120,120,.4)}
+.hud-caption{display:flex;justify-content:space-between;align-items:center;margin-top:12px;font-size:10.5px;color:var(--ink-3)}
+.hud-caption b{font-weight:500;color:var(--gold)}
+
+.guide-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start;margin-top:12px}
+.guide-aside{border-left:1px solid var(--line);padding-left:30px}
+.guide-aside h3{font-size:17px;margin-bottom:12px}
+.guide-aside p{font-size:13px;color:var(--ink-2);line-height:1.85}
+.guide-aside .mini-list{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:10px}
+.guide-aside .mini-list li{font-size:12px;color:var(--ink-2);display:flex;gap:10px;line-height:1.7}
+.guide-aside .mini-list b{color:var(--gold);font-family:var(--serif);font-weight:500;flex:none;min-width:16px}
+
+.cmd-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+.cmd{padding:22px 24px;border:1px solid var(--line);background:var(--paper);transition:.28s ease}
+.cmd:hover{border-color:var(--line-strong);transform:translateY(-2px);box-shadow:var(--shadow)}
+.cmd code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;color:var(--burgundy);
+  background:rgba(110,31,51,.06);border:1px solid rgba(110,31,51,.16);padding:3px 9px;display:inline-block;margin-bottom:12px;
+}
+.cmd h3{font-size:15px;margin-bottom:6px}
+.cmd p{font-size:12px;color:var(--ink-2);line-height:1.75}
+.cmd small{display:block;margin-top:10px;font-size:10.5px;color:var(--ink-3);line-height:1.65}
+
+.letter-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:10px;border:1px solid var(--line);background:var(--paper)}
+.flow-step{padding:20px 14px;text-align:center;position:relative}
+.flow-step + .flow-step{border-left:1px solid var(--line)}
+.flow-step i{font-style:normal;font-family:var(--serif);font-size:11px;color:var(--gold);letter-spacing:.1em;display:block;margin-bottom:8px}
+.flow-step b{display:block;font-family:var(--serif);font-size:13.5px;color:var(--burgundy-deep);font-weight:500}
+.flow-step span{display:block;font-size:10.5px;color:var(--ink-3);margin-top:3px}
+.flow-note{font-size:11.5px;color:var(--ink-3);margin-top:12px;line-height:1.75}
+
+.guide-quote{
+  margin-top:52px;padding:44px 40px;text-align:center;border:1px solid var(--line);
+  background:linear-gradient(160deg,rgba(243,236,224,.9),rgba(255,253,248,.6));
+}
+.guide-quote p{font-family:var(--serif);font-size:clamp(17px,2.4vw,22px);color:var(--burgundy-deep);line-height:1.8;margin:0}
+.guide-quote span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.22em;color:var(--gold);margin-top:16px}
+
+.site-foot{background:linear-gradient(170deg,#3E0C18,#4A1122 60%,#350A14);color:rgba(234,223,196,.75);margin-top:20px}
+.foot-top{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;padding:56px 0 40px}
+.foot-brand{display:flex;gap:16px;align-items:flex-start}
+.foot-brand svg{width:44px;height:44px;color:var(--gold-light);flex:none}
+.foot-brand b{font-family:var(--serif);font-size:18px;font-weight:500;color:#F6ECD6;display:block}
+.foot-brand span{font-size:10.5px;letter-spacing:.14em;color:rgba(205,175,116,.7);display:block;margin-top:5px}
+.foot-brand p{font-size:12px;line-height:1.8;margin-top:14px;color:rgba(234,223,196,.6);max-width:40ch}
+.foot-links{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;align-content:start}
+.foot-links button{
+  border:0;background:transparent;text-align:left;padding:6px 0;cursor:pointer;font-size:12.5px;
+  color:rgba(234,223,196,.75);display:flex;gap:10px;align-items:baseline;transition:color .2s ease;
+}
+.foot-links button:hover{color:var(--gold-pale)}
+.foot-links button small{font-size:8.5px;letter-spacing:.14em;color:rgba(205,175,116,.6);min-width:44px}
+.foot-bottom{border-top:1px solid rgba(205,175,116,.18);padding:18px 0;display:flex;justify-content:space-between;gap:16px;font-size:10px;letter-spacing:.08em;color:rgba(234,223,196,.45)}
+
+.back-top{
+  position:fixed;right:22px;bottom:22px;z-index:60;width:42px;height:42px;border-radius:50%;
+  border:1px solid var(--line-strong);background:rgba(251,248,241,.9);color:var(--burgundy);
+  cursor:pointer;display:grid;place-items:center;opacity:0;visibility:hidden;transition:.3s ease;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.back-top.show{opacity:1;visibility:visible}
+.back-top:hover{background:var(--burgundy);color:var(--gold-pale)}
+
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,14px);z-index:300;
+  background:linear-gradient(150deg,var(--burgundy),var(--burgundy-deep));color:var(--gold-pale);
+  border:1px solid rgba(205,175,116,.4);padding:13px 22px;font-size:12.5px;max-width:min(92vw,520px);
+  box-shadow:0 20px 50px -25px rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:.3s ease;
+  text-align:center;line-height:1.6;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  .reveal{opacity:1;transform:none}
+}
+
+@media (max-width:1080px){
+  .shell{width:calc(100% - 44px)}
+  .hero-grid{gap:40px}
+  .navlink{padding:10px 9px 12px}
+  .navlink span{font-size:12.5px}
+  .fact-inner{grid-template-columns:repeat(3,1fr)}
+  .fact:nth-child(4){border-left:0}
+  .world-facts{grid-template-columns:repeat(2,1fr)}
+  .character-grid{grid-template-columns:repeat(2,1fr)}
+  .events6{grid-template-columns:repeat(2,1fr)}
+  .map-layout{grid-template-columns:1.3fr .7fr}
+}
+@media (max-width:940px){
+  .nav-tabs{display:none}
+  .menu-btn{display:grid}
+  .topline-mid{display:none}
+  .hero{padding:54px 0 42px}
+  .hero-grid{grid-template-columns:1fr;gap:38px}
+  .main-visual{max-width:440px;width:100%;margin:0 auto;aspect-ratio:5/4}
+  .main-visual .crest-large{width:min(56%,240px)}
+  .fact-inner{grid-template-columns:repeat(2,1fr)}
+  .fact:nth-child(odd){border-left:0}
+  .fact:nth-child(4){border-left:1px solid var(--line)}
+  .intro-grid,.story-grid,.guide-grid,.tl-panel{grid-template-columns:1fr;gap:30px}
+  .side-notes,.guide-aside,.tl-side{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:22px}
+  .map-layout{grid-template-columns:1fr}
+  .map-side{min-height:0}
+  .section{padding:56px 0}
+  .section-head{grid-template-columns:1fr;gap:10px;align-items:start}
+  .section-head .aside{text-align:left}
+  .modal-top{grid-template-columns:1fr}
+  .modal-portrait{min-height:220px;border-right:0;border-bottom:1px solid var(--line)}
+  .modal-portrait .mono{font-size:72px}
+  .modal-content{padding:30px 28px 32px}
+  .timeline::before{display:none}
+  .tl-track{grid-template-columns:repeat(5,minmax(72px,1fr));overflow-x:auto;padding-bottom:6px}
+  .tl-dot{width:38px;height:38px;font-size:13px;margin-bottom:10px}
+  .tl-node b{font-size:13px}
+  .month-bar{overflow-x:auto;grid-template-columns:repeat(12,minmax(38px,1fr))}
+  .seasons{grid-template-columns:repeat(2,1fr)}
+  .law-grid{grid-template-columns:1fr;gap:0}
+  .succession-notes{grid-template-columns:1fr}
+  .paths{grid-template-columns:1fr}
+  .events3{grid-template-columns:1fr}
+  .foot-top{grid-template-columns:1fr;gap:30px;padding:44px 0 30px}
+  .court-grid{grid-template-columns:1fr}
+  .cmd-grid{grid-template-columns:1fr}
+  .letter-flow{grid-template-columns:1fr;border:0;background:transparent;gap:8px}
+  .flow-step{border:1px solid var(--line);background:var(--paper);display:flex;align-items:center;gap:12px;text-align:left;padding:14px 18px}
+  .flow-step + .flow-step{border-left:1px solid var(--line)}
+  .flow-step i{margin:0;min-width:20px}
+  .flow-step b{font-size:13px}
+  .flow-step span{margin:0 0 0 auto;font-size:10px}
+}
+@media (max-width:720px){
+  .shell{width:calc(100% - 34px)}
+  .head-inner{min-height:64px;gap:12px}
+  .brand-crest{width:32px;height:32px}
+  .brand-text strong{font-size:15px}
+  .brand-text small{font-size:7.5px;letter-spacing:.2em}
+  .hero h1{font-size:clamp(34px,9vw,46px)}
+  .hero-meta{gap:16px 22px}
+  .fact{padding:16px 14px}
+  .fact b{font-size:13px}
+  .pillars{grid-template-columns:1fr}
+  .character-grid{grid-template-columns:1fr;gap:16px}
+  .portrait{aspect-ratio:3/2}
+  .portrait .mono{font-size:52px}
+  .portrait::after{top:50%;transform:translateY(-50%);width:38%}
+  .char-line{min-height:0}
+  .events6{grid-template-columns:1fr}
+  .seasons{grid-template-columns:1fr 1fr}
+  .season-art{height:96px}
+  .map-side{padding:22px 20px}
+  .city-grid{grid-template-columns:1fr}
+  .hud-top{padding:14px 14px}
+  .hud-tabs{padding:0 8px;overflow-x:auto}
+  .hud-tab{padding:12px 12px;white-space:nowrap}
+  .hud-body{padding:16px 14px}
+  .hud-chip{font-size:10px;padding:5px 9px}
+  .tl-panel{padding:26px 22px}
+  .modal{padding:12px}
+  .modal-content{padding:26px 20px 28px}
+  .modal-content h2{font-size:26px}
+  .detail{grid-template-columns:74px 1fr;gap:10px}
+  .topline-inner{font-size:9px;letter-spacing:.12em;min-height:30px}
+  .topline-inner span:last-child{display:none}
+  .section{padding:46px 0}
+  .guide-quote{padding:32px 22px}
+  .guide-quote p{font-size:16px}
+  .foot-bottom{flex-direction:column;gap:6px}
+}
+@media (max-width:430px){
+  .fact-inner{grid-template-columns:1fr}
+  .fact{border-left:0;border-top:1px solid var(--line)}
+  .fact:first-child{border-top:0}
+  .seasons{grid-template-columns:1fr}
+  .brand-text small{display:none}
+  .music-card{grid-template-columns:1fr;gap:14px}
+  .music-note{text-align:left;max-width:none}
+}
+
+body.gate-locked{overflow:hidden}
+.gate{
+  position:fixed;inset:0;z-index:1000;display:flex;align-items:flex-start;justify-content:center;padding:22px;
+  overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:
+    radial-gradient(900px 600px at 50% 30%,rgba(110,31,51,.35),transparent 60%),
+    radial-gradient(700px 500px at 50% 100%,rgba(146,106,50,.16),transparent 65%),
+    linear-gradient(180deg,#1C070D 0%,#2A0A14 45%,#160509 100%);
+  transition:opacity .5s ease,visibility .5s ease;
+}
+.gate::before{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:repeating-linear-gradient(0deg,rgba(255,240,210,.03) 0 1px,transparent 1px 4px);
+}
+.gate::after{
+  content:"";position:absolute;inset:26px;border:1px solid rgba(205,175,116,.16);pointer-events:none;
+}
+.gate.opened{opacity:0;visibility:hidden}
+.gate-stage{position:relative;width:min(680px,100%);perspective:1400px;margin:auto}
+.gate-particles{position:absolute;inset:-140px;pointer-events:none;overflow:hidden}
+.gate-particles i{
+  position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;
+  background:rgba(205,175,116,.85);box-shadow:0 0 8px 2px rgba(205,175,116,.35);
+  animation:floatUp linear infinite;
+}
+@keyframes floatUp{
+  0%{transform:translate3d(0,0,0) scale(.6);opacity:0}
+  12%{opacity:.9}
+  70%{opacity:.55}
+  100%{transform:translate3d(var(--dx,20px),-620px,0) scale(1.05);opacity:0}
+}
+.decree{
+  position:relative;padding:46px 52px 40px;color:#2A2119;
+  background:
+    linear-gradient(rgba(252,247,236,.97),rgba(240,231,214,.97)),
+    repeating-linear-gradient(0deg,rgba(120,90,50,.05) 0 1px,transparent 1px 5px);
+  border:1px solid rgba(146,106,50,.75);
+  box-shadow:0 40px 120px -30px rgba(0,0,0,.85), inset 0 0 70px rgba(120,80,40,.14);
+  transform-style:preserve-3d;
+  transition:transform .9s cubic-bezier(.3,.7,.2,1),opacity .9s ease,filter .9s ease;
+  text-align:center;
+}
+.decree::before{content:"";position:absolute;inset:7px;border:1px solid rgba(146,106,50,.34);pointer-events:none}
+.decree::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background:radial-gradient(circle at 50% 0%,rgba(205,175,116,.22),transparent 55%);
+}
+.gate.breaking .decree{animation:decreeOpen 1.05s cubic-bezier(.4,.1,.2,1) both}
+@keyframes decreeOpen{
+  0%{transform:scale(1)}
+  35%{transform:scale(1.015);filter:brightness(1.05)}
+  100%{transform:translateY(-24px) scale(.96);opacity:0;filter:blur(3px)}
+}
+.decree-crest{width:76px;height:76px;margin:0 auto 6px;color:var(--gold)}
+.decree-top{font-size:9.5px;letter-spacing:.3em;color:#7C6544;margin:0 0 16px;text-transform:uppercase}
+.decree h1{font-family:var(--serif);font-size:clamp(30px,5.2vw,44px);color:#3A1520;letter-spacing:.02em;line-height:1.25;margin:0 0 4px;font-weight:600}
+.decree .decree-en{font-family:var(--serif);font-size:10.5px;letter-spacing:.34em;color:#92754B;text-transform:uppercase;margin:0 0 22px}
+.decree-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 22px;color:#92754B}
+.decree-rule::before,.decree-rule::after{content:"";width:64px;height:1px;background:linear-gradient(90deg,transparent,#B49A6C)}
+.decree-rule::after{background:linear-gradient(90deg,#B49A6C,transparent)}
+.decree-rule svg{width:14px;height:14px}
+.decree p.copy{font-family:var(--serif);font-size:14.5px;line-height:2.05;color:#4C3C2B;margin:0 0 6px}
+.decree p.copy strong{color:#6E1F33;font-weight:600}
+.decree .decree-sign{font-family:var(--serif);font-size:11.5px;letter-spacing:.2em;color:#7C6544;margin-top:20px}
+.open-seal{
+  margin:26px auto 0;border:0;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:12px;
+}
+.open-seal .wax{
+  width:76px;height:76px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 34% 28%,#B4525F 0,#7A2233 46%,#4A1122 100%);
+  border:2px solid rgba(205,175,116,.55);color:#F3D9A8;font-family:var(--serif);font-size:15px;letter-spacing:.03em;
+  box-shadow:0 10px 26px -10px rgba(40,6,14,.9),inset 0 0 0 6px rgba(64,10,24,.25);
+  transition:transform .35s ease,box-shadow .35s ease;position:relative;
+}
+.open-seal .wax::before{content:"";position:absolute;inset:9px;border:1px solid rgba(234,223,196,.35);border-radius:50%}
+.open-seal:hover .wax{transform:scale(1.06) rotate(-5deg);box-shadow:0 16px 32px -12px rgba(40,6,14,1),inset 0 0 0 6px rgba(64,10,24,.25)}
+.open-seal .label{font-size:11px;letter-spacing:.2em;color:#6B573C;text-transform:uppercase}
+.gate.breaking .open-seal .wax{animation:sealBreak .6s ease both}
+.gate.breaking .gate-skip{opacity:0;pointer-events:none;transition:opacity .2s ease}
+@keyframes sealBreak{
+  40%{transform:scale(1.1) rotate(6deg)}
+  100%{transform:scale(.55) rotate(-26deg);opacity:0}
+}
+.gate-skip{
+  display:block;margin:16px auto 0;border:0;background:transparent;color:rgba(234,223,196,.55);
+  font-size:10px;letter-spacing:.14em;cursor:pointer;padding:8px 6px;position:relative;z-index:3;
+  border-bottom:1px solid transparent;transition:color .2s ease,border-color .2s ease;
+}
+.gate-skip:hover{color:var(--gold-pale);border-bottom-color:rgba(205,175,116,.4)}
+
+.ambient{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.ambient i{
+  position:absolute;bottom:-20px;border-radius:50%;background:rgba(205,175,116,.8);
+  box-shadow:0 0 10px 2px rgba(205,175,116,.3);animation:floatUp linear infinite;
+}
+.ambient i.petal{
+  width:7px;height:5px;border-radius:60% 40% 55% 45%;background:rgba(168,90,110,.45);
+  box-shadow:none;animation-name:petalDrift;
+}
+@keyframes petalDrift{
+  0%{transform:translate3d(0,-20px,0) rotate(0deg);opacity:0}
+  10%{opacity:.8}
+  100%{transform:translate3d(var(--dx,40px),520px,0) rotate(320deg);opacity:0}
+}
+.hero-content{position:relative;z-index:2}
+.hero .inner{position:relative}
+
+.seal-mark{
+  width:62px;height:62px;border-radius:50%;display:grid;place-items:center;flex:none;
+  background:radial-gradient(circle at 34% 28%,#A9465A,#6E1F33 58%,#4A1122 100%);
+  color:#F3D9A8;font-family:var(--serif);font-size:11px;letter-spacing:.06em;line-height:1.25;text-align:center;
+  border:2px solid rgba(205,175,116,.5);box-shadow:0 10px 22px -12px rgba(74,17,34,.85),inset 0 0 0 5px rgba(64,10,24,.22);
+  transform:rotate(-7deg);position:relative;
+}
+.seal-mark::before{content:"";position:absolute;inset:7px;border:1px solid rgba(234,223,196,.3);border-radius:50%}
+.seal-mark.lg{width:84px;height:84px;font-size:13px}
+.chapter{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.chapter .ch-num{font-family:var(--serif);font-size:11px;letter-spacing:.22em;color:var(--gold);white-space:nowrap}
+.chapter .ch-line{flex:1;height:1px;background:linear-gradient(90deg,var(--line-strong),transparent)}
+.chapter .ch-en{font-size:9px;letter-spacing:.24em;color:var(--ink-3);text-transform:uppercase;white-space:nowrap}
+.prologue{
+  position:relative;margin:0 0 46px;padding:34px 40px 32px;border:1px solid var(--line);
+  background:linear-gradient(150deg,rgba(255,253,248,.95),rgba(243,236,224,.8));
+  display:flex;gap:26px;align-items:center;
+}
+.prologue::before{content:"\201C";position:absolute;left:18px;top:2px;font-family:var(--serif);font-size:64px;color:rgba(146,106,50,.22);line-height:1}
+.prologue p{font-family:var(--serif);font-size:15.5px;line-height:1.95;color:var(--ink);margin:0}
+.prologue p b{color:var(--burgundy);font-weight:600}
+.prologue .pbody{padding-left:26px}
+.prologue .pfoot{font-family:var(--sans);font-size:10px;letter-spacing:.16em;color:var(--gold);margin-top:12px;display:block}
+
+.char-card .card-seal{
+  position:absolute;right:12px;top:12px;z-index:3;width:34px;height:34px;border-radius:50%;
+  display:grid;place-items:center;font-family:var(--serif);font-size:8.5px;color:#F3D9A8;
+  background:radial-gradient(circle at 34% 28%,#A9465A,#6E1F33 60%,#4A1122 100%);
+  border:1px solid rgba(205,175,116,.45);opacity:0;transform:rotate(-10deg) scale(.9);transition:.35s ease;
+}
+.char-card:hover .card-seal{opacity:.95;transform:rotate(-8deg) scale(1)}
+.modal-portrait .modal-seal{
+  position:absolute;left:50%;bottom:54px;transform:translateX(-50%) rotate(-6deg);z-index:3;
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:radial-gradient(circle at 34% 28%,#A9465A,#6E1F33 58%,#4A1122 100%);color:#F3D9A8;
+  font-family:var(--serif);font-size:9.5px;text-align:center;line-height:1.2;
+  border:2px solid rgba(205,175,116,.5);box-shadow:0 8px 20px -10px rgba(74,17,34,.9),inset 0 0 0 4px rgba(64,10,24,.2);
+}
+
+@media (max-width:720px){
+  .modal-portrait .modal-seal{left:auto;right:16px;bottom:16px;transform:rotate(-6deg);width:46px;height:46px;font-size:8px}
+  .modal-portrait .slot-label{bottom:18px;text-align:left;padding-left:18px}
+}
+
+@media (max-width:720px){
+  .decree{padding:34px 24px 30px}
+  .gate::after{inset:12px}
+  .prologue{padding:26px 22px;gap:16px}
+  .prologue .pbody{padding-left:14px}
+  .prologue p{font-size:14px}
+  .seal-mark{width:52px;height:52px;font-size:10px}
+  .chapter{gap:12px}
+  .chapter .ch-en{display:none}
+}
+
+.mail-tabs{display:flex;gap:2px;border-bottom:1px solid rgba(205,175,116,.18);margin:0 0 4px}
+.mail-tab{border:0;background:transparent;color:rgba(234,223,196,.58);font-size:11.5px;padding:8px 12px 9px;cursor:pointer;position:relative;letter-spacing:.03em}
+.mail-tab:hover{color:var(--gold-pale)}
+.mail-tab.is-active{color:var(--gold-pale)}
+.mail-tab.is-active::after{content:"";position:absolute;left:10px;right:10px;bottom:-1px;height:1px;background:var(--gold)}
+.mail-badge{display:inline-block;min-width:15px;padding:0 4px;margin-left:4px;border:1px solid rgba(205,175,116,.35);font-size:8.5px;line-height:14px;text-align:center;color:var(--gold-light)}
+.bond-mail{border:1px solid rgba(205,175,116,.32);background:transparent;color:var(--gold-light);font-size:9px;letter-spacing:.06em;padding:3px 7px;cursor:pointer;flex:none;transition:.2s ease}
+.bond-mail:hover{background:rgba(205,175,116,.14);color:var(--gold-pale)}
+.compose{display:none;margin-top:14px;padding:14px;border:1px solid rgba(205,175,116,.26);background:rgba(234,223,196,.045)}
+.compose.open{display:block;animation:panelIn .28s ease both}
+.compose-head{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:10px;letter-spacing:.06em;color:rgba(234,223,196,.65);margin-bottom:9px}
+.compose-head b{color:var(--gold-light);font-family:var(--serif);font-size:12.5px;font-weight:500}
+.compose-close{border:0;background:transparent;color:rgba(234,223,196,.55);cursor:pointer;font-size:10px}
+.compose input,.compose textarea{width:100%;background:rgba(18,4,8,.42);border:1px solid rgba(205,175,116,.24);color:#F6ECD6;padding:8px 10px;font:inherit;font-size:11.5px;margin-bottom:6px;outline:none;border-radius:0}
+.compose input:focus,.compose textarea:focus{border-color:rgba(205,175,116,.55)}
+.compose textarea{resize:vertical;min-height:64px;line-height:1.7}
+.compose ::placeholder{color:rgba(234,223,196,.35)}
+.send-row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:2px}
+.send-btn{border:1px solid rgba(205,175,116,.45);background:rgba(205,175,116,.14);color:var(--gold-pale);font-size:10.5px;padding:6px 14px;cursor:pointer;white-space:nowrap}
+.send-btn:hover{background:rgba(205,175,116,.24)}
+.mail-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+.mail-card{padding:24px 26px;border:1px solid var(--line);background:var(--paper);position:relative}
+.mail-card::before{content:"";position:absolute;left:0;top:0;width:2px;height:100%;background:var(--line-strong)}
+.mail-card h3{font-size:16px;margin-bottom:8px}
+.mail-card p{font-size:12.5px;color:var(--ink-2);line-height:1.82}
+.mail-card small{display:block;margin-top:10px;font-size:10.5px;color:var(--ink-3);line-height:1.7}
+.mail-three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.bond-detail{margin-top:14px;padding:12px 14px;border:1px solid rgba(205,175,116,.22);background:rgba(234,223,196,.045)}
+.bd-head{display:flex;align-items:center;gap:8px}
+.bd-head b{font-family:var(--serif);font-size:14px;font-weight:500;color:#F6ECD6}
+.bd-relation{font-size:11px;color:rgba(234,223,196,.72);margin:4px 0 10px;line-height:1.6}
+.send-letter{border:1px solid rgba(205,175,116,.4);background:transparent;color:var(--gold-light);font-size:10.5px;padding:5px 12px;cursor:pointer;transition:.2s ease}
+.send-letter:hover{background:rgba(205,175,116,.15);color:var(--gold-pale)}
+.bond-mail[disabled]{opacity:.3;cursor:not-allowed}
+@media (max-width:940px){.mail-three{grid-template-columns:1fr}}
+@media (max-width:720px){.mail-two{grid-template-columns:1fr}}
+
+.hero-declaration{
+  margin:24px 0 0;padding:16px 20px;border-left:2px solid var(--gold);
+  background:linear-gradient(90deg,rgba(243,236,224,.75),rgba(243,236,224,0));
+  font-family:var(--serif);font-size:15px;line-height:1.85;color:var(--burgundy-deep);
+}
+.hero-declaration b{color:var(--burgundy);font-weight:600}
+.link-btn{border:0;background:transparent;padding:6px 0;cursor:pointer;font-size:11px;letter-spacing:.12em;color:var(--gold);display:inline-flex;align-items:center;gap:8px;border-bottom:1px solid transparent;transition:.2s ease}
+.link-btn:hover{color:var(--burgundy);border-bottom-color:var(--line-strong)}
+.record-index{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:8px}
+.record-card{background:var(--paper);padding:26px 24px 24px;display:flex;flex-direction:column;gap:6px;cursor:pointer;text-align:left;border:0;transition:background .3s ease;position:relative}
+.record-card:hover{background:#FFFEFB}
+.record-card:hover::after{width:32px}
+.record-card::after{content:"";position:absolute;left:24px;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s ease}
+.record-card .r-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:8px}
+.record-card .r-num{font-family:var(--serif);font-size:11px;color:var(--gold);letter-spacing:.16em}
+.record-card .r-en{font-size:8.5px;letter-spacing:.2em;color:var(--ink-3)}
+.record-card h3{font-size:17px;margin:0 0 2px}
+.record-card p{font-size:12px;color:var(--ink-2);line-height:1.72;margin:0}
+.record-card .r-go{margin-top:12px;font-size:10px;color:var(--burgundy);letter-spacing:.1em;display:flex;align-items:center;gap:6px}
+@media (max-width:940px){.record-index{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.record-index{grid-template-columns:1fr}}
+
+#fxCanvas{position:fixed;inset:0;z-index:-1;pointer-events:none;display:block;width:100%;height:100%}
+.scroll-progress{position:fixed;left:0;top:0;height:2px;width:0;z-index:210;background:linear-gradient(90deg,var(--gold),var(--gold-light));box-shadow:0 0 10px rgba(205,175,116,.45);transition:width .12s linear}
+
+@keyframes crestFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@keyframes goldPulse{0%,100%{filter:drop-shadow(0 0 0 rgba(205,175,116,0))}50%{filter:drop-shadow(0 0 16px rgba(205,175,116,.5))}}
+@keyframes shineSweep{0%,58%{transform:translateX(-130%) rotate(12deg)}80%,100%{transform:translateX(240%) rotate(12deg)}}
+@keyframes cardShine{0%{transform:translateX(-135%)}100%{transform:translateX(135%)}}
+@keyframes sealBreathe{0%,100%{box-shadow:0 10px 24px -10px rgba(74,17,34,.8),inset 0 0 0 5px rgba(64,10,24,.22)}50%{box-shadow:0 14px 34px -10px rgba(74,17,34,.95),0 0 0 6px rgba(205,175,116,.08),inset 0 0 0 5px rgba(64,10,24,.22)}}
+@keyframes rippleAnim{0%{transform:scale(0);opacity:.75}100%{transform:scale(2.8);opacity:0}}
+
+.main-visual .crest-large,.decree-crest{animation:crestFloat 7s ease-in-out infinite,goldPulse 6s ease-in-out infinite}
+.brand-crest{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.brand:hover .brand-crest{transform:rotate(-8deg) scale(1.06)}
+.hero-watermark{animation:goldPulse 9s ease-in-out infinite}
+
+.main-visual .inner::after,.law-box::after,.modal-portrait::after{
+  content:"";position:absolute;top:-35%;left:0;width:48%;height:175%;pointer-events:none;z-index:1;
+  background:linear-gradient(100deg,transparent 0%,rgba(255,250,236,.32) 42%,rgba(205,175,116,.34) 52%,transparent 100%);
+  transform:translateX(-130%) rotate(12deg);animation:shineSweep 9s ease-in-out infinite;
+}
+.law-box::after{opacity:.55}
+.modal-portrait::after{z-index:1;animation-duration:8s}
+.main-visual .slot-label{z-index:2}
+.main-visual .crest-large{position:relative;z-index:1}
+.main-visual .wax{position:absolute;z-index:4;animation:sealBreathe 6s ease-in-out infinite}
+
+.char-card,.record-card,.event-card,.path,.cmd,.city-card{position:relative;overflow:hidden}
+.char-card::before,.record-card::before,.event-card::before,.path::before,.cmd::before,.city-card::before{
+  content:"";position:absolute;inset:0;z-index:5;pointer-events:none;opacity:0;
+  background:linear-gradient(115deg,transparent 34%,rgba(255,252,240,.42) 46%,rgba(205,175,116,.3) 52%,transparent 64%);
+  transform:translateX(-135%);
+}
+.char-card:hover::before,.record-card:hover::before,.event-card:hover::before,.path:hover::before,.cmd:hover::before,.city-card:hover::before{opacity:1;animation:cardShine 1.05s ease forwards}
+.char-card:hover,.path:hover,.cmd:hover,.event-card:hover{border-color:rgba(176,138,78,.65);box-shadow:0 0 0 1px rgba(205,175,116,.18),0 26px 50px -40px rgba(110,31,51,.55)}
+.event-card:hover p,.char-card:hover .char-line{color:var(--ink)}
+
+.btn,.filter-btn,.map-tab,.send-btn,.hud-tab,.navlink,.record-card,.char-card,.season,.open-seal,.tl-node{position:relative;overflow:hidden}
+.ripple{
+  position:absolute;border-radius:50%;pointer-events:none;transform:scale(0);
+  background:radial-gradient(circle,rgba(255,244,220,.7) 0%,rgba(205,175,116,.28) 55%,transparent 72%);
+  animation:rippleAnim .75s ease-out forwards;z-index:9;
+}
+
+.season{cursor:pointer;transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease}
+.season:hover{transform:translateY(-3px);border-color:var(--line-strong)}
+.season.is-picked{border-color:rgba(176,138,78,.7);box-shadow:0 0 0 1px rgba(205,175,116,.25),0 24px 44px -38px rgba(110,31,51,.7)}
+.season.is-picked .season-body small{color:var(--burgundy)}
+.season.is-picked .season-body small::after{content:" · 연출 적용 중"}
+.season-hint{font-size:11.5px;color:var(--ink-3);margin:0 0 14px;display:flex;align-items:center;gap:9px;line-height:1.7}
+.season-hint::before{content:"";width:18px;height:1px;background:var(--gold);flex:none}
+
+.panel.is-active .section{animation:sectionIn .55s cubic-bezier(.2,.7,.2,1) both}
+@keyframes sectionIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  .main-visual .crest-large,.decree-crest,.hero-watermark,.main-visual .wax{animation:none}
+  .main-visual .inner::after,.law-box::after,.modal-portrait::after{display:none}
+  .char-card::before,.record-card::before,.event-card::before,.path::before,.cmd::before,.city-card::before{display:none}
+  .panel.is-active .section{animation:none}
+}
+@media (max-width:560px){
+  .hero .eb-ko,.hero .eyebrow .dot{display:none}
+  .hero .eyebrow{letter-spacing:.22em}
+}
+@media (max-width:720px){
+  .back-top{bottom:82px;right:16px;width:38px;height:38px}
+}
+
+:root{--gate-art:url('https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/gate.webp');}
+.gate{padding:clamp(20px,4vw,64px);align-items:center;justify-content:flex-start;background:#f6e8db;isolation:isolate;overflow-x:hidden}
+.gate::before{opacity:1;background-image:linear-gradient(90deg,rgba(255,249,241,.97) 0%,rgba(255,249,241,.88) 26%,rgba(255,249,241,.55) 45%,rgba(255,249,241,0) 69%),var(--gate-art);background-size:cover;background-position:center;inset:0;z-index:-2}
+.gate::after{inset:clamp(10px,1.6vw,24px);border:1px solid rgba(158,110,56,.65);box-shadow:inset 0 0 0 4px rgba(255,250,238,.3);z-index:2}
+.gate-stage{width:min(640px,56vw);margin:0 0 0 clamp(12px,4.5vw,88px);position:relative;z-index:1;perspective:none}
+.gate-particles{inset:0;z-index:-1;overflow:hidden;opacity:.66}
+.gate-particles i{background:#d6a464;box-shadow:0 0 9px 2px #fff8e1}
+.gate-particles i.petal{width:9px;height:6px;border-radius:70% 20% 65% 35%;background:#d995a1;box-shadow:none;animation-name:gatePetal;}
+@keyframes gatePetal{0%{transform:translate3d(0,-10vh,0) rotate(0);opacity:0}15%{opacity:.74}100%{transform:translate3d(var(--dx,40px),110vh,0) rotate(310deg);opacity:0}}
+.gate-particles i.petal{top:-20px;bottom:auto}
+.gate .decree{padding:22px 12px 10px;background:none;border:0;box-shadow:none;text-align:left;color:#462332;transform-style:flat}
+.gate .decree::before,.gate .decree::after{display:none}
+.gate-kicker{display:flex;align-items:center;gap:12px;margin:0 0 23px;font-size:12px;letter-spacing:.22em;color:#815326;font-weight:700;text-transform:uppercase}
+.gate-kicker svg{width:35px;height:35px;flex:none;color:#a17b39}
+.gate-kicker::after{content:"";height:1px;width:66px;background:linear-gradient(90deg,#bd8d51,transparent)}
+.gate .decree h1{font-size:clamp(44px,5.5vw,84px);line-height:1.13;letter-spacing:-.075em;font-weight:700;color:#621d32;margin:0 0 12px;text-shadow:0 2px 6px rgba(255,255,255,.95)}
+.gate .decree h1 span{display:block;font-size:.62em;font-weight:500;letter-spacing:-.05em;margin-top:5px}
+.gate .decree-en{font-size:clamp(11px,1.05vw,15px);letter-spacing:.24em;color:#8a5b32;margin:0 0 25px;font-weight:600}
+.gate .decree-rule{width:min(360px,75%);justify-content:flex-start;margin:0 0 22px;gap:11px;color:#ad7b41}
+.gate .decree-rule::before{width:22px;background:#ad7b41}
+.gate .decree-rule::after{flex:1;width:auto;background:linear-gradient(90deg,#ad7b41,transparent)}
+.gate .gate-tagline{font-family:var(--serif);font-size:clamp(22px,2.4vw,35px);line-height:1.45;color:#621d32;font-weight:700;letter-spacing:-.045em;margin:0 0 15px}
+.gate .gate-copy{font-family:var(--sans);font-size:clamp(15px,1.3vw,19px);color:#50333b;line-height:1.85;margin:0 0 0;max-width:32em}
+.gate .gate-copy strong{font-weight:700;color:#621d32}
+.gate-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.gate .open-seal{margin:0;display:inline-flex;flex-direction:row;justify-content:center;align-items:center;gap:11px;min-height:54px;padding:13px 28px;border:1px solid #a97942;border-radius:4px;background:linear-gradient(145deg,#8e3a52,#611b31);color:#fff8ec;box-shadow:0 8px 25px rgba(97,27,49,.25);transition:transform .25s,box-shadow .25s}
+.gate .open-seal:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(97,27,49,.32)}
+.gate .open-seal:focus-visible,.gate .gate-skip:focus-visible{outline:3px solid #bf9a5e;outline-offset:4px}
+.gate .open-seal svg{width:21px;height:21px;color:#f5d9a5;flex:none}
+.gate .open-seal .label{font-size:15px;font-weight:650;color:#fff8ec;letter-spacing:.015em;text-transform:none}
+.gate .gate-skip{color:#754c52;margin:0;font-size:13px;letter-spacing:0;padding:10px;border-bottom:1px solid #b88f81}
+.gate .gate-skip:hover{color:#621d32}
+.gate-foot{margin-top:30px;font-size:12px;color:#765447;letter-spacing:.12em;font-family:var(--serif)}
+.gate.breaking .decree{animation:romanceOpen .82s ease both}
+@keyframes romanceOpen{0%{transform:translateX(0);opacity:1}100%{transform:translateX(-22px);opacity:0}}
+@media(max-width:720px){
+  .gate{align-items:flex-start;justify-content:center;padding:27px 20px 25px;min-height:100dvh}
+  .gate::before{background-image:linear-gradient(180deg,rgba(255,249,241,0) 0%,rgba(255,249,241,.12) 23%,rgba(255,249,241,.94) 47%,#fff9f1 68%),var(--gate-art);background-position:70% top;background-size:cover;background-repeat:no-repeat}
+  .gate-stage{width:100%;max-width:460px;margin:clamp(160px,28vh,260px) auto 0}
+  .gate .decree{padding:16px 8px 10px;text-align:center}
+  .gate-kicker{justify-content:center;font-size:10px;gap:8px;margin-bottom:11px;letter-spacing:.14em}
+  .gate-kicker svg{width:26px;height:26px}.gate-kicker::after{display:none}
+  .gate .decree h1{font-size:clamp(42px,10vw,60px);margin-bottom:7px}
+  .gate .decree-en{font-size:10px;letter-spacing:.13em;margin-bottom:15px}
+  .gate .decree-rule{justify-content:center;margin:0 auto 15px;width:70%}.gate .decree-rule::before,.gate .decree-rule::after{flex:1;background:#ad7b416e}
+  .gate .gate-tagline{font-size:22px;margin-bottom:9px}.gate .gate-copy{font-size:15px;line-height:1.7}
+  .gate-actions{justify-content:center;gap:9px;margin-top:20px}.gate .open-seal{min-height:48px;padding:12px 20px}.gate-foot{margin-top:20px;font-size:11px}
+}
+@media(max-height:620px) and (min-width:721px){.gate-stage{margin-top:0}.gate .decree{padding:12px}.gate .decree h1{font-size:clamp(42px,5vw,65px)}.gate-kicker{margin-bottom:10px}.gate .decree-en{margin-bottom:13px}.gate .decree-rule{margin-bottom:12px}.gate-actions{margin-top:17px}.gate-foot{margin-top:15px}}
+@media(prefers-reduced-motion:reduce){.gate-particles i,.gate.breaking .decree{animation:none!important}.gate,.gate .open-seal{transition:none}}
+
+:root{--ivory:#fff9f5;--paper:#fffdfb;--parchment:#f9eee9;--parchment-2:#f0ddd8;--ink:#422b32;--ink-2:#625057;--ink-3:#806873;--line:rgba(169,114,77,.23);--line-strong:rgba(169,114,77,.46);--shadow:0 14px 36px -25px rgba(111,42,52,.32)}
+body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 38%),radial-gradient(ellipse at 95% 28%,#fae7ce 0,transparent 36%),linear-gradient(180deg,#fffaf5,#fffdfb 64%,#f9eee9)}body::after{display:none}
+.topline{background:#70243d;color:#fff0df}.site-head{background:rgba(255,250,246,.97);border-bottom:1px solid #dfbca1;box-shadow:0 5px 18px rgba(102,45,55,.06)}
+.brand-text strong{color:#6e1f33}.navlink{border-radius:6px}.navlink.is-active{background:#f6e4e6;color:#6e1f33}.navlink::after{background:#b7875c}.navlink small{font-size:12px}
+.hero{padding:clamp(42px,7vw,88px) 0 58px;background:linear-gradient(100deg,#fff7f2,#faedeb 70%,#f6dfd6)}.hero-watermark{opacity:.03}.hero h1{font-size:clamp(38px,5.5vw,64px)}.hero-lead{font-size:17px;line-height:1.9}.hero-declaration{border-left:3px solid #bd8651;background:linear-gradient(90deg,#f5e4df,transparent)}
+.main-visual{border-radius:120px 120px 12px 12px;padding:10px;box-shadow:0 20px 45px -25px #8c4c53;background:#fff7ed}.main-visual .inner{background:var(--gate-art) 80% center/cover no-repeat;border-radius:110px 110px 5px 5px;min-height:360px}.main-visual .crest-large,.main-visual .slot-label,.main-visual .wax{display:none}.main-visual .inner::after{display:none}.main-visual .corner{display:none}
+.btn{border-radius:4px;box-shadow:0 4px 13px #6e1f3317}.btn.ghost{background:#fffaf7}.btn .arrow,.char-more svg{display:none}
+.fact-strip,.section.parchment{background:linear-gradient(180deg,#fffaf7,#f9eeeb)}.section-head h2,.char-hero h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.045em;color:#6e1f33}.section-head p,.char-hero .lead{font-size:16px;line-height:1.85}.chapter{padding:12px 0;border-bottom:1px solid #e2c7b3;margin-bottom:24px}.chapter .ch-num{display:none}.chapter .ch-line{display:none}.chapter .ch-en{font-size:13px;letter-spacing:.13em;color:#97643b}.section-index{font-size:13px}.section-head .aside{font-size:13px}
+.record-index{gap:16px;background:transparent;border:0}.record-card,.char-card,.path,.event-card,.season,.cmd,.city-card,.map-side,.map-stage,.tl-panel,.intro-quote,.prologue,.music-card,.wfact{border:1px solid #e5c9b5;border-radius:12px;background:#fffdfb;box-shadow:var(--shadow)}.record-card{padding:24px}.record-card .r-num{display:none}.record-card .r-en{font-size:12px;color:#9b6d4d}.record-card h3{font-size:21px}.record-card p,.path p,.event-card p,.season-body p,.cmd p,.map-side p,.tl-panel p,.char-line{font-size:16px;line-height:1.8}.record-card .r-go{font-size:13px}.record-card::after{display:none}
+.prologue{background:linear-gradient(120deg,#fffaf6,#f7e5e5);border-left:3px solid #b77c87}.prologue p{font-size:16px}.seal-mark{box-shadow:none}.world-facts .wfact{background:linear-gradient(150deg,#fffaf6,#fff)}.law-box{border-radius:15px;background:linear-gradient(135deg,#6b233a,#823a51);box-shadow:0 16px 34px -24px #6b233a}.law-item span{font-size:15px}.law-item small,.law-note{font-size:13px}.law-box .law-sub{font-size:15px}
+.filter-btn,.map-tab{border-radius:20px;font-size:14px;padding:9px 17px}.char-card .portrait{aspect-ratio:1/1;background:radial-gradient(ellipse,#fff8f5,#f2dce1);border-radius:12px 12px 0 0}.char-card .portrait img,.modal-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}.portrait:has(img) .mono,.portrait:has(img) .slot-label,.modal-portrait:has(img) .mono,.modal-portrait:has(img) .slot-label{display:none}.portrait:has(img)::after{display:none}.char-card .card-seal{display:none}.char-role,.char-age,.char-more,.char-name small{font-size:13px;letter-spacing:0}.char-name{font-size:24px}.portrait .group-chip{font-size:12px;border-radius:20px;background:#fff9f4}.modal-dialog,.modal-card{border-radius:14px}.modal-portrait{background:radial-gradient(ellipse,#fff8f5,#f2dce1)}.modal-portrait .modal-seal{display:none}.modal-body .detail span,.detail span{font-size:15px}
+.tl-track{gap:10px}.tl-node b{font-size:16px}.tl-node small{font-size:12px}.tl-panel::before{border-radius:12px 0 0 12px;background:#b77782}.tl-panel .period,.tl-panel .stage-kicker{font-size:14px}.event-card .when,.season-body small{font-size:12px}.season-art{height:145px}.season-body h3{font-size:21px}
+.atlas-gallery{margin:0 0 28px;border:1px solid #e5c9b5;background:#fffdfb;border-radius:12px;padding:16px;box-shadow:var(--shadow)}.atlas-gallery summary{cursor:pointer;color:#6e1f33;font-weight:700;font-size:16px}.atlas-choices{display:flex;flex-wrap:wrap;gap:7px;margin:16px 0}.atlas-choice{border:1px solid #e1c0aa;border-radius:20px;background:#fff7f3;color:#6e1f33;padding:7px 13px;cursor:pointer;font-size:14px}.atlas-choice[aria-pressed=true]{background:#6e1f33;color:#fff9eb}.atlas-gallery img{width:100%;max-height:650px;object-fit:contain;background:#f8eee7;border-radius:8px}.map-side .place{border-radius:20px;font-size:13px;background:#fbf0ec}.map-side .people span{font-size:14px}.map-note{font-size:13px}
+.hud{background:linear-gradient(145deg,#fffaf3,#f5e7d1);color:#402a31;border:1px solid #dcbf91;border-radius:10px;box-shadow:var(--shadow)}.hud::before{display:none}.hud-top,.hud-tabs,.mail-tabs{border-color:#ddc5a4}.hud-chip{background:#fffdf6;color:#59463a;border-color:#e0c9a6;font-size:13px;border-radius:4px}.hud-chip b,.hud-section-title,.stage,.appt .a-tag,.court-block h5,.mail-badge{color:#8a5c31}.hud-tabs{gap:3px}.hud-tab,.mail-tab{color:#6e1f33;font-size:13px}.hud-tab.is-active,.mail-tab.is-active{background:#6e1f33;color:#fff8e8;border-radius:4px 4px 0 0}.hud-tab:hover,.mail-tab:hover{color:#9c445d}.hud-tab.is-active:hover,.mail-tab.is-active:hover{color:#fff8e8}.bond-main b,.appt b,.letter-row b,.compose-head b{color:#472b31;font-size:15px}.bond-main span,.appt span,.letter-row>div>span,.letter-time,.hud-note,.compose-head,.compose-close{color:#786053;font-size:13px}.stage,.appt .a-tag,.bond-mail,.mail-badge{border-color:#ccb08c;border-radius:4px;font-size:12px}.bond-mail{color:#6e1f33;background:#fff8ed}.bond-row,.appt,.letter-row{border-color:#e2c9aa}.court-block,.compose{background:#fffaf0;border-color:#e4cfaf;border-radius:6px}.court-block p,.tag{color:#5d473c;font-size:12px}.tag.ok{color:#3f6350}.tag.rumor{color:#98702d}.tag.doubt{color:#963c52}.compose input,.compose textarea{color:#402a31;background:#fffdf6;border-color:#d8bd96;font-size:14px}.compose ::placeholder{color:#8d7f6f}.send-btn{background:#6e1f33;color:#fff8e8;border-radius:4px}.guide-capture{margin-top:24px;border:1px solid #e5c9b5;border-radius:12px;background:#fffdfb;padding:16px}.guide-capture summary{cursor:pointer;font-weight:700;color:#6e1f33}.guide-capture img{margin:14px auto 0;max-width:100%;border-radius:6px}.guide-capture p{font-size:14px;color:#68554c;margin-top:10px}
+@media(max-width:720px){.hero{padding-top:38px}.main-visual .inner{min-height:280px}.hero-lead{font-size:16px}.record-card,.event-card,.path,.cmd{padding:20px}.char-card .char-body{padding:17px}.char-line{font-size:15px}.hud-tabs{padding:0 8px}.hud-tab{padding:11px 9px}.hud-body{padding:16px}.chapter{margin-bottom:18px}.atlas-gallery{padding:12px}.section-head p{font-size:15px}}
+/* HOME — 독립적인 로맨스 판타지 작품 소개 */
+#panel-home .hero{background:radial-gradient(ellipse at 88% 35%,#ead0cf 0,transparent 54%),linear-gradient(115deg,#fffaf5 0%,#f9eeeb 58%,#f5ddd4 100%);padding:clamp(40px,6vw,85px) 0 62px}
+#panel-home .hero-watermark{display:none}
+#panel-home .hero-grid{gap:clamp(30px,5vw,78px)}
+#panel-home .hero h1{font-size:clamp(38px,5.15vw,68px);letter-spacing:-.065em}
+#panel-home .hero .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:7px 13px;border:1px solid #e4c8ac;border-radius:20px;background:#fff9f3;letter-spacing:.14em}
+#panel-home .hero .eyebrow .dot{margin:0 3px;background:#b98259} 
+#panel-home .hero .tagline{font-size:clamp(18px,2.1vw,25px);color:#6e1f33}
+#panel-home .hero-declaration{border-left:0;border-top:1px solid #d9b99d;border-bottom:1px solid #d9b99d;background:linear-gradient(90deg,#f2dce080,transparent);padding:16px 20px;font-size:16px}
+#panel-home .hero-side{position:relative;min-width:0}
+#panel-home .hero-side::before{content:"";position:absolute;inset:-12px 18px 32px -12px;border:1px solid #c99969;border-radius:130px 130px 18px 18px;opacity:.6;pointer-events:none}
+#panel-home .main-visual{margin:0 0 4px;position:relative;border-radius:120px 120px 12px 12px;box-shadow:0 24px 48px -20px #8c4c5366}
+#panel-home .main-visual .inner{background-position:80% center}
+.home-visual-caption{margin-top:15px;text-align:center;color:#805d45;font-family:var(--serif);font-size:12px;letter-spacing:.16em;display:flex;align-items:center;justify-content:center;gap:12px}
+.home-visual-caption::before,.home-visual-caption::after{content:"";height:1px;width:34px;background:#c9a47b}
+#panel-home .fact-strip{border-top:1px solid #e1c7b0;border-bottom:1px solid #e1c7b0;background:#fffaf6}
+#panel-home .fact{padding:22px 16px;text-align:center;gap:5px}#panel-home .fact small{font-size:11px;letter-spacing:.11em}#panel-home .fact b{font-size:16px;color:#6e1f33}#panel-home .fact span{font-size:12px}
+.home-cast{padding:56px 0 46px;background:linear-gradient(180deg,#fffdfb,#faeceb);border-bottom:1px solid #e8cfc1}
+.home-cast-head{text-align:center;margin:0 auto 25px;max-width:620px}.home-cast-head .eyebrow{color:#93603a;margin-bottom:10px}.home-cast-head h2{font-size:clamp(26px,3.5vw,39px);letter-spacing:-.05em;color:#6e1f33}.home-cast-head p{margin:12px 0 0;color:var(--ink-2);font-size:15px;line-height:1.8}
+.home-cast-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.home-cast-card{display:flex;flex-direction:column;align-items:center;gap:5px;min-width:0;border:1px solid #e6cbb5;border-radius:76px 76px 10px 10px;background:linear-gradient(180deg,#fffdf8,#fff5f0);padding:10px 7px 14px;cursor:pointer;box-shadow:0 8px 16px -15px #7e3c4d;transition:transform .25s,border-color .25s;overflow:hidden}
+.home-cast-card:hover{transform:translateY(-4px);border-color:#b98965}.home-cast-card:focus-visible{outline:2px solid #98633c;outline-offset:3px}
+.home-cast-card img{width:100%;max-width:150px;aspect-ratio:1;object-fit:contain;border-radius:50%;background:#f8edf0}.home-cast-card strong{font-family:var(--serif);font-size:17px;color:#6e1f33;word-break:keep-all}.home-cast-card span{font-size:12px;color:#785b51;line-height:1.45;min-height:2.5em;text-align:center;word-break:keep-all}
+.home-cast-more{text-align:center;margin:23px 0 0}.home-cast-more .btn{min-width:180px}
+#panel-home .prologue{display:block;padding:32px clamp(22px,4vw,46px);background:linear-gradient(120deg,#fff9f3,#f6e5e5);border:1px solid #dfbca4;border-radius:12px;box-shadow:0 15px 35px -28px #7d3e4e}
+#panel-home .prologue::before{display:none}#panel-home .prologue .pbody{padding:0}#panel-home .prologue .prologue-heading{display:flex;align-items:center;gap:12px;color:#9b6b42;font-size:12px;letter-spacing:.17em;margin-bottom:14px;font-family:var(--sans);font-weight:700}#panel-home .prologue .prologue-heading::after{content:"";height:1px;background:linear-gradient(90deg,#c9a47b,transparent);flex:1}
+#panel-home .prologue p{font-size:17px;line-height:1.9}#panel-home .prologue .pfoot{font-size:12px;letter-spacing:0;color:#89664f}
+#panel-home .record-index{gap:18px}#panel-home .record-card{border-radius:18px 18px 10px 10px;padding:26px 24px;min-height:188px;overflow:hidden;position:relative;background:linear-gradient(135deg,#fffdf9,#fff5f2);border:1px solid #e4c8b2}
+#panel-home .record-card::before{content:"✦";position:absolute;top:17px;right:20px;font-size:33px;line-height:1;color:#d6b28b;opacity:.5;pointer-events:none;background:none;width:auto;height:auto;transform:none}#panel-home .record-card:hover{background:#fff9f7;border-color:#ba8d75;transform:translateY(-2px)}#panel-home .record-card .r-top{padding-right:30px}#panel-home .record-card .r-en{letter-spacing:.15em;font-size:12px}#panel-home .record-card .r-go{font-size:13px;letter-spacing:0}
+@media(max-width:900px){.home-cast-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.home-cast-card{border-radius:90px 90px 10px 10px}}@media(max-width:720px){#panel-home .hero{padding-top:36px;padding-bottom:35px}#panel-home .hero-side::before{inset:-8px 10px 29px -8px}#panel-home .hero .eyebrow{font-size:11px;letter-spacing:.08em}#panel-home .fact{padding:14px 12px}.home-cast{padding:38px 0 32px}#panel-home .prologue p{font-size:15px}#panel-home .record-card{min-height:0}}@media(max-width:430px){.home-cast-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-cast-card strong{font-size:16px}.home-cast-card span{font-size:12px}#panel-home .hero h1{font-size:clamp(34px,9vw,42px)}}
+</style>
+<style>
+.succession-summary{margin:1.4rem 0;max-width:32rem;line-height:1.6;word-break:keep-all}
+.succession-summary div{display:grid;grid-template-columns:5em 1fr;gap:.6rem;padding:.55rem 0;border-bottom:1px solid #ac885e55}
+.succession-summary dt{font-weight:700;color:#792f45}.succession-summary dd{margin:0}
+#panel-home .prologue blockquote{margin:.6em 0;color:#702c42;font-size:1.15em;word-break:keep-all}
+#panel-home .record-index{grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr))}
+</style><style>
+.fx-capture{margin:12px 0 24px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fffdfb}.fx-capture img{display:block;width:100%;height:auto}.fx-capture figcaption{padding:10px 12px;text-align:center;font-size:14px;color:var(--ink-2);word-break:keep-all}.hero-seal{background:none!important;box-shadow:none!important;border:0!important;animation:none!important}.hero-seal::before{display:none}.hero-seal img{position:static!important;object-fit:contain!important}.main-visual .hero-media{position:absolute;inset:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:cover;border-radius:inherit;z-index:3}.guide-aside .mini-list li b{white-space:nowrap;min-width:3em}.section-head p:not(.eyebrow):not(.aside){max-width:48rem}
+</style><style>
+.compact-world{margin-top:24px}.world-fold{padding:14px;border:1px solid var(--line);border-radius:10px;background:#fffdfb}.world-fold summary{cursor:pointer;font-weight:700;color:#6e1f33}.world-fold p{margin-top:12px;font-size:14px}.world-fold .table-wrap{margin-top:12px}.law-box p{font-size:15px;line-height:1.65}.bd-head b,.bd-relation,.send-letter{color:#622b3b!important}.bond-detail{background:#fff9ef;border-color:#d7bb91}.send-letter{border-color:#c5a17c;background:#fffdf5;font-weight:700;font-size:13px}.send-letter:hover{background:#f3dfc9;color:#622b3b!important}.letter-portrait{width:46px;height:46px;background:#f1e4d4;border:1px solid #d9c2a4;border-radius:7px;overflow:hidden}.letter-portrait img{width:100%;height:100%;object-fit:cover;display:block}.letter-open{cursor:pointer}.letter-preview{padding:12px;background:#fffdf6;border:1px solid #d9be9b;border-radius:6px;margin:4px 0 10px}.letter-preview p{font-size:14px;color:#402a31}.letter-preview img{width:60px;height:60px;display:block;margin-left:auto;object-fit:contain}.actual-seal{background:transparent!important;border:0!important;box-shadow:none!important}.actual-seal img{width:100%!important;height:100%!important;position:static!important;object-fit:contain}.command-tabs{display:flex;gap:7px;flex-wrap:wrap}.command-preview{margin:12px 0 0;padding:12px;border:1px solid var(--line);background:#fffdfb;border-radius:10px;text-align:center}.command-preview img{max-width:100%;width:auto;max-height:720px;display:block;margin:auto}.command-preview figcaption{font-weight:700;color:#6e1f33;margin-bottom:8px}.command-preview.hidden,.letter-preview.hidden{display:none}.season-body{padding:10px;text-align:center}.season-body h3{font-size:16px}
+@media(max-width:720px){.world-facts,.events3,.paths{grid-template-columns:1fr 1fr}.world-facts .wfact,.evcard,.path{padding:12px}.world-facts .wfact b,.evcard h3,.path h3{font-size:15px}.world-facts .wfact span,.evcard p,.path p{font-size:14px}.hud-body{padding:10px}.bond-row{gap:6px;flex-wrap:wrap}.bond-main{min-width:95px}.bond-main b,.letter-row b{font-size:14px}.bond-main span,.letter-row>div>span{font-size:13px;line-height:1.5}.bond-mail,.stage{font-size:11px}.letter-row{gap:8px}.letter-time{font-size:11px!important}.command-preview{padding:7px}.command-tabs .filter-btn{flex:1 1 40%;padding:9px 5px}.seasons{grid-template-columns:1fr 1fr}.season-art{height:90px}.section{padding:32px 0}.hud-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible}.hud-tab{padding:10px 4px;font-size:13px}}
+@media(max-width:360px){.world-facts,.events3{grid-template-columns:1fr}.hud-body{padding:8px}.bond-mail{margin-left:auto}}
+</style></head>
+<body class="gate-locked">
+<canvas id="fxCanvas" aria-hidden="true"></canvas>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="왕관을 탐낼 권리 시작 화면">
+  <div class="gate-particles" id="gateParticles" aria-hidden="true"></div>
+  <div class="gate-stage">
+    <article class="decree" id="decree">
+      <div class="gate-kicker"><svg viewBox="0 0 80 72" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M12 50 L8 20 L26 32 L40 8 L54 32 L72 20 L68 50 Z" stroke-linejoin="round"/>
+        <path d="M12 58 H68"/><path d="M18 50 H62" stroke-width="1"/>
+        <path d="M27 42 l6 4 7-9 7 9 6-4" stroke-width="1"/>
+        <circle cx="40" cy="8" r="3.2" fill="currentColor" stroke="none"/>
+        <circle cx="8" cy="20" r="2.6" fill="currentColor" stroke="none"/>
+        <circle cx="72" cy="20" r="2.6" fill="currentColor" stroke="none"/>
+      </svg> Asterion · Romance Fantasy</div>
+      <h1>왕관을<span>탐낼 권리</span></h1>
+      <p class="decree-en">THE RIGHT TO COVET THE CROWN</p>
+      <div class="decree-rule" aria-hidden="true">
+        <svg viewBox="0 0 20 20" fill="currentColor"><path d="M10 1 12 8 19 10 12 12 10 19 8 12 1 10 8 8Z"/></svg>
+      </div>
+      <p class="gate-tagline">왕관은 둘을 허락하지 않는다.</p>
+      
+      <div class="gate-actions"><button class="open-seal" id="openSeal" type="button" aria-label="아스테리온 제국으로 들어가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 7l5 4 4-7 4 7 5-4-2 12H5z" stroke-linejoin="round"/><path d="M5 21h14"/></svg><span class="label">아스테리온 제국으로</span></button></div>
+      
+    </article>
+  </div>
+</div>
+
+<div class="topline">
+  <div class="shell topline-inner">
+    <span>아스테리온 제국 · 황실 기록국 발행</span>
+    <span class="topline-mid">계승 검증 제1년 · 봄</span>
+    <span>왕관은 둘을 허락하지 않는다</span>
+  </div>
+</div>
+
+<header class="site-head" id="siteHead">
+  <div class="shell head-inner">
+    <a class="brand" href="#home" data-tab="home" aria-label="《왕관을 탐낼 권리》 홈으로">
+      <svg class="brand-crest" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 3 37 11 46 8 44 17 53 20 48 28 56 32 48 36 53 44 44 47 46 56 37 53 32 61 27 53 18 56 20 47 11 44 16 36 8 32 16 28 11 20 20 17 18 8 27 11Z" stroke="currentColor" stroke-width="1" opacity=".32"/>
+        <path d="M20 27h24l-2-10-6 5-4-8-4 8-6-5z" fill="currentColor"/>
+        <path d="M25 31h14v10c0 4.4-3.1 7-7 7s-7-2.6-7-7z" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M28.5 38.5h7M28.5 42.5h7" stroke="currentColor" stroke-width="1"/>
+      </svg>
+      <span class="brand-text">
+        <strong>왕관을 탐낼 권리</strong>
+        <small>THE RIGHT TO COVET THE CROWN</small>
+      </span>
+    </a>
+    <nav class="nav-tabs" aria-label="주요 메뉴">
+      <button class="navlink is-active" type="button" data-tab="home" aria-current="page"><small>HOME</small><span>메인</span></button>
+      <button class="navlink" type="button" data-tab="world"><small>WORLD</small><span>세계관</span></button>
+      <button class="navlink" type="button" data-tab="characters"><small>CHARACTERS</small><span>등장인물</span></button>
+      <button class="navlink" type="button" data-tab="chronicle"><small>CHRONICLE</small><span>연대기</span></button>
+      <button class="navlink" type="button" data-tab="map"><small>MAP</small><span>제국 지도</span></button>
+      <button class="navlink" type="button" data-tab="guide"><small>GUIDE</small><span>플레이 가이드</span></button>
+    </nav>
+    <div class="head-actions">
+      <button class="bgm-btn" id="bgmBtn" type="button" aria-label="테마 음악 안내">
+        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 2.2v8.1a2.2 2.2 0 1 1-1.2-2V3.9l7-1.7v7.3a2.2 2.2 0 1 1-1.2-2V1z"/></svg>
+      </button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="shell">
+      <button type="button" data-tab="home" class="is-active"><small>HOME</small><span>메인</span></button>
+      <button type="button" data-tab="world"><small>WORLD</small><span>세계관</span></button>
+      <button type="button" data-tab="characters"><small>CHARACTERS</small><span>등장인물</span></button>
+      <button type="button" data-tab="chronicle"><small>CHRONICLE</small><span>열두 달의 검증</span></button>
+      <button type="button" data-tab="map"><small>MAP</small><span>제국 지도</span></button>
+      <button type="button" data-tab="guide"><small>GUIDE</small><span>플레이 가이드</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="panel is-active" id="panel-home">
+  <div class="hero">
+    <div class="ambient" id="homeAmbient" aria-hidden="true"></div>
+    <svg class="hero-watermark" viewBox="0 0 200 240" fill="none" stroke="currentColor" aria-hidden="true">
+      <path d="M30 200C10 160 18 100 46 70" stroke-width="2"/>
+      <path d="M170 200c20-40 12-100-16-130" stroke-width="2"/>
+      <path d="M100 52 152 66v62c0 38-24 62-52 74-28-12-52-36-52-74V66Z" stroke-width="2"/>
+      <path d="M70 46 78 22 92 36 100 14 108 36 122 22 130 46Z" stroke-width="2"/>
+      <rect x="66" y="46" width="68" height="8" stroke-width="2"/>
+      <path d="M100 120l12 12-12 12-12-12z" stroke-width="2"/>
+    </svg>
+    <div class="shell hero-grid hero-content">
+      <div>
+        <h1>왕관을 탐낼 권리<span class="hero-sub">THE RIGHT TO COVET THE CROWN</span></h1>
+        <p class="tagline">왕관은 둘을 허락하지 않는다.</p>
+        <dl class="succession-summary"><div><dt>두 후보</dt><dd>직계 황손녀인 당신과 방계 황족 바스티안.</dd></div><div><dt>검증 기간</dt><dd>봄부터 겨울까지 열두 달. 후계자는 황제가 지명합니다.</dd></div></dl><div class="hero-actions">
+          <button class="btn" type="button" data-tab="characters">궁정의 인물들 <span class="arrow">→</span></button>
+          <button class="btn ghost" type="button" data-tab="world">제국 둘러보기</button>
+          
+        </div>
+              </div>
+      <div class="hero-side">
+        <figure class="main-visual frame" id="mainVisual" data-src="" data-video="">
+          <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+          <div class="inner">
+            <svg class="crest-large" viewBox="0 0 200 240" fill="none" stroke="currentColor" aria-hidden="true">
+              <g fill="currentColor" stroke="none" opacity=".55">
+                <ellipse cx="32" cy="182" rx="7.5" ry="2.8" transform="rotate(-55 32 182)"/>
+                <ellipse cx="25" cy="160" rx="7.5" ry="2.8" transform="rotate(-65 25 160)"/>
+                <ellipse cx="22" cy="138" rx="7.5" ry="2.8" transform="rotate(-80 22 138)"/>
+                <ellipse cx="26" cy="116" rx="7.5" ry="2.8" transform="rotate(80 26 116)"/>
+                <ellipse cx="34" cy="96" rx="7.5" ry="2.8" transform="rotate(60 34 96)"/>
+                <ellipse cx="43" cy="80" rx="7.5" ry="2.8" transform="rotate(45 43 80)"/>
+                <ellipse cx="168" cy="182" rx="7.5" ry="2.8" transform="rotate(55 168 182)"/>
+                <ellipse cx="175" cy="160" rx="7.5" ry="2.8" transform="rotate(65 175 160)"/>
+                <ellipse cx="178" cy="138" rx="7.5" ry="2.8" transform="rotate(80 178 138)"/>
+                <ellipse cx="174" cy="116" rx="7.5" ry="2.8" transform="rotate(-80 174 116)"/>
+                <ellipse cx="166" cy="96" rx="7.5" ry="2.8" transform="rotate(-60 166 96)"/>
+                <ellipse cx="157" cy="80" rx="7.5" ry="2.8" transform="rotate(-45 157 80)"/>
+              </g>
+              <path d="M34 202C12 162 20 100 48 68" stroke-width="1.2"/>
+              <path d="M166 202c22-40 14-102-14-134" stroke-width="1.2"/>
+              <path d="M100 54 150 68v60c0 36-22 60-50 72-28-12-50-36-50-72V68Z" stroke-width="1.2"/>
+              <path d="M72 48 80 24 93 37 100 16 107 37 120 24 128 48Z" stroke-width="1.2"/>
+              <rect x="68" y="48" width="64" height="7" stroke-width="1.2"/>
+              <text x="100" y="112" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="currentColor" stroke="none">A IV</text>
+              <path d="M100 140l9 9-9 9-9-9z" stroke-width="1.2"/>
+              <path d="M100 168v22M92 180h16" stroke-width="1"/>
+            </svg>
+          </div>
+          <span class="wax hero-seal" aria-hidden="true"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_aurelian.webp?v=2" alt=""></span>
+        </figure>
+        <p class="home-visual-caption">THE CROWN OF ASTERION</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell">
+    <div class="music-card frame">
+      <div class="music-left">
+        <button class="play-btn" id="themePlay" type="button" aria-label="테마 음악 재생">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.4v11.2l9.4-5.6z"/></svg>
+        </button>
+        <div class="music-meta">
+          <small>Imperial Theme</small>
+          <b>왕관을 탐낼 권리 · 메인 테마</b>
+          <span id="themeState">재생 버튼을 눌러 주세요</span>
+          <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      
+      <audio id="themeAudio" preload="none"></audio>
+    </div>
+  </div>
+
+  <section class="home-cast" aria-labelledby="homeCastTitle">
+    <div class="shell">
+      <div class="home-cast-head"><p class="eyebrow">The Court of Asterion</p><h2 id="homeCastTitle">궁정에서 마주할 여섯 사람</h2></div>
+      <div class="home-cast-grid" id="homeCastGrid"></div>
+      <div class="home-cast-more"><button type="button" class="btn ghost" data-tab="characters">모든 등장인물 보기</button></div>
+    </div>
+  </section>
+  <div class="section">
+    <div class="shell">
+      <div class="prologue reveal">
+        <div class="pbody">
+          <div class="prologue-heading">PROLOGUE · 왕관의 첫날</div>
+          <p>검증 선포 직후, 경쟁자가 먼저 저녁을 청했다.</p><blockquote>“전하, 오늘 저녁에 저희 집으로 오시겠습니까?”</blockquote><span class="pfoot">— 봄 첫째달 · 귀족원 본회의장 앞 대기실</span>
+        </div>
+      </div>
+
+      </div></div><div class="section parchment">
+    <div class="shell">
+      <div class="section-head">
+        <div>
+          
+          <h2>궁정의 기록을 펼치다</h2>
+        </div>
+        
+      </div>
+      <div class="record-index reveal">
+        <button class="record-card" type="button" data-tab="world">
+          <span class="r-top"><span class="r-num">WORLD</span></span>
+          <h3>세계관</h3>
+          <p>황실의 역사와 계승법</p>
+          
+        </button>
+        <button class="record-card" type="button" data-tab="characters">
+          <span class="r-top"><span class="r-num">CHARACTERS</span></span>
+          <h3>등장인물</h3>
+          <p>인물별 초상과 관계</p>
+          
+        </button>
+        <button class="record-card" type="button" data-tab="chronicle">
+          <span class="r-top"><span class="r-num">CHRONICLE</span></span>
+          <h3>열두 달의 검증</h3>
+          <p>계절별 일정과 주요 행사</p>
+          
+        </button>
+        <button class="record-card" type="button" data-tab="map">
+          <span class="r-top"><span class="r-num">MAP</span></span>
+          <h3>제국 지도</h3>
+          <p>황궁과 각 지역의 주요 장소</p>
+          
+        </button>
+        <button class="record-card" type="button" data-tab="guide">
+          <span class="r-top"><span class="r-num">GUIDE</span></span>
+          <h3>플레이 가이드</h3>
+          <p>기록첩·서신·명령어 사용법</p>
+          
+        </button>
+        
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-world"><div class="section"><div class="shell">
+<div class="section-head"><div><h2>아스테리온 제국</h2><p>두 명의 적법한 후보. 단 하나의 왕관.</p></div></div>
+<div class="world-facts"><div class="wfact"><small>황제</small><b>아우렐리안 4세 · 73세</b><span>건강한 재위 · 최종 지명권</span></div><div class="wfact"><small>당신</small><b>직계 황손녀</b><span>유일한 직계 계승 후보</span></div><div class="wfact"><small>바스티안</small><b>방계 황족 · 36세</b><span>당신의 육촌 · 동등한 후보</span></div><div class="wfact"><small>검증</small><b>열두 달</b><span>정무 · 지방·민생 · 외교·군</span></div></div>
+<div class="events3 compact-world"><article class="evcard"><span class="year">300년 전</span><h3>계승 내전</h3><p>황제의 전속 후계 지명권 확립.</p></article><article class="evcard"><span class="year">70년 전</span><h3>한시법</h3><p>특정 방계의 후보 자격 행사만 70년간 제한. 현재 자연 만료.</p></article><article class="evcard"><span class="year">12년 전</span><h3>유리궁의 밤</h3><p>황제의 자녀와 당신의 부친이 사망한 사고. 조사 종결.</p></article></div>
+<div class="law-box compact-world"><h3>바스티안의 자격</h3><p>한시법 만료와 국정 공적으로 적법한 후보가 되었습니다. 3년 전 접경 수송로 분쟁과 홍수 피해를 조정했지만, 일부 주민의 의견을 충분히 반영하지 못해 손실을 남겼습니다.</p></div>
+<details class="world-fold compact-world"><summary>황위 계승법과 주요 기관</summary><div class="table-wrap">
+          <table class="gov">
+            <thead><tr><th style="width:24%">기관</th><th>역할</th></tr></thead>
+            <tbody>
+              <tr><td>황제</td><td>계승 검증 개시 및 최종 후계 지명. 아우렐리안 4세가 건강하게 친정합니다.</td></tr>
+              <tr><td>귀족원</td><td>후보 심의와 추대 결의. 결의는 황제에 대한 권고이며 임명권이나 거부권이 아닙니다.</td></tr>
+              <tr><td>재상부</td><td>국정 행정, 기관 간 조정, 공식 통보 및 칙령 전달. 라이제르가 맡습니다.</td></tr>
+              <tr><td>수석 법제관</td><td>법률 해석과 계승 자격 검토. 에스텔라가 양측에 동일한 기준을 적용합니다.</td></tr>
+              <tr><td>외교원</td><td>제국의 외교 업무. 루시엔이 대외 교섭을 맡습니다.</td></tr>
+              <tr><td>마법원</td><td>제국의 마법 관련 업무. 엘리오스가 연구와 황실 의례를 담당합니다.</td></tr>
+              <tr><td>황실 근위대</td><td>황실 경호 및 보호. 카르덴이 소속 호위기사로 있습니다.</td></tr>
+              <tr><td>제국군</td><td>제국의 군사 및 방위 업무. 근위대와 별개의 지휘 체계를 가집니다.</td></tr>
+              <tr><td>황실 의료국</td><td>황실 의료 업무. 의료 기록은 비공개이며 지몬이 황제를 전담합니다.</td></tr>
+              <tr><td>재정회의</td><td>재정 관련 심의 및 조정. 하인리히가 의장을 맡습니다.</td></tr>
+            </tbody>
+          </table>
+        </div><p>귀족원의 추대는 권고입니다. 황제의 지명으로 후계자가 되며, 즉위와 대관은 별개입니다. 성별에 따른 결격은 없고, 혼인은 후보 자격이나 황권을 이전하지 않습니다.</p></details>
+<h3 class="compact-world">당신의 선택</h3><div class="paths"><article class="path"><h3>독자 즉위</h3><p>황제로 즉위해 직접 통치.</p></article><article class="path"><h3>혼인과 통치</h3><p>국혼 약정으로 권한을 자발적으로 위임.</p></article><article class="path"><h3>계승 포기</h3><p>후보직에서 물러나 황족 생활.</p></article><article class="path"><h3>자유로운 생활</h3><p>여행, 일상, 사교, 연애.</p></article></div></div></div></section><section class="panel" id="panel-characters">
+  <div class="section">
+    <div class="shell">
+      <div class="chapter"><span class="ch-num">CHARACTERS</span><span class="ch-line"></span><span class="ch-en">Characters · 인물 도감</span></div>
+      <div class="char-hero" style="padding-top:6px">
+        <p class="eyebrow">The Court of Asterion <span class="dot"></span> 황실 인물 기록</p>
+        <h1>당신의 곁에 서게 될 사람들</h1>
+        
+        <div class="player-banner reveal">
+          <span class="pb-mark" aria-hidden="true">YOU</span>
+          <div>
+            <b>당신 — 아우렐리안 4세의 유일한 직계 황손녀</b>
+            <p>이름·외모·성격·개인사는 자유롭게 설정할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="인물 분류">
+        <button class="filter-btn is-active" type="button" data-filter="all">전체 <small>13</small></button>
+        <button class="filter-btn" type="button" data-filter="lead">왕관의 인연 <small>6</small></button>
+        <button class="filter-btn" type="button" data-filter="support">제국의 인물 <small>4</small></button>
+        <button class="filter-btn" type="button" data-filter="npc">궁정 사람들 <small>3</small></button>
+      </div>
+
+      <div class="character-grid" id="characterGrid"></div>
+      
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-chronicle">
+  <div class="section">
+    <div class="shell">
+      <div class="chapter"><span class="ch-num">CHRONICLE</span><span class="ch-line"></span><span class="ch-en">Chronicle · 열두 달의 검증</span></div>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The Twelve Months <span class="dot"></span> 계승 검증 연대기</p>
+          <h2>열두 달의 검증</h2>
+          <p>봄부터 겨울까지. 황제와 각 기관은 후보의 실제 판단과 행적을 살핍니다.</p>
+        </div>
+        <p class="aside">봄 첫째달 — 겨울 셋째달</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-track" role="tablist" aria-label="검증 5단계">
+          <button class="tl-node is-active" type="button" role="tab" aria-selected="true" data-stage="1">
+            <span class="tl-dot">一</span><b>개시</b><small>봄 첫째–둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="2">
+            <span class="tl-dot">二</span><b>탐색</b><small>봄 셋째–여름 둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="3">
+            <span class="tl-dot">三</span><b>입장 표명</b><small>여름 셋째–가을 둘째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="4">
+            <span class="tl-dot">四</span><b>균열</b><small>가을 셋째–겨울 첫째달</small>
+          </button>
+          <button class="tl-node" type="button" role="tab" aria-selected="false" data-stage="5">
+            <span class="tl-dot">五</span><b>심의와 지명</b><small>겨울 둘째–셋째달</small>
+          </button>
+        </div>
+      </div>
+
+      <div class="tl-panel" id="tlPanel">
+        <div class="tl-main">
+          <div class="tl-stage" data-stage="1">
+            <span class="stage-kicker">STAGE 01 · THE OPENING</span>
+            <h3>개시 — 경쟁의 시작</h3>
+            <span class="period">봄 첫째달 – 둘째달</span>
+            <p>황제의 검증 선포 직후, 귀족원 본회의장 앞 대기실에서 이야기가 시작됩니다. 바스티안은 사적인 저녁 식사를 제안하고, 라이제르는 사흘 뒤 오전에 열리는 재상부의 정식 안내를 예고합니다. 초대와 안내에 어떻게 응할지는 당신의 선택입니다.</p>
+            <p>정식 안내 이후 7~10일 사이에 봄 사교계 개막 무도회가 열리고, 봄 둘째달에는 초도 알현이 이어집니다. 귀족들은 두 후보를 살피기 시작하지만, 공개적인 지지보다 관망과 탐색이 중심입니다.</p>
+          </div>
+          <div class="tl-stage hidden" data-stage="2">
+            <span class="stage-kicker">STAGE 02 · THE SEARCH</span>
+            <h3>탐색 — 관계와 판단의 축적</h3>
+            <span class="period">봄 셋째달 – 여름 둘째달</span>
+            <p>귀족원의 정무 현안이 본격화되며, 여름 수렵제와 황실 별장 관련 일정이 이어집니다. 정치적인 협력뿐 아니라 사적인 관계를 발전시킬 수 있는 시기입니다.</p>
+            <p>이전의 말이나 거절이 다음 행동에 반영됩니다. 카르덴은 실제 배정 때만 수렵제 호위를 맡고, 별장에서 루시엔과 마주쳤다면 용건이 끝난 뒤의 시간도 장면이 됩니다.</p>
+          </div>
+          <div class="tl-stage hidden" data-stage="3">
+            <span class="stage-kicker">STAGE 03 · THE DECLARATION</span>
+            <h3>입장 표명 — 드러나는 자리</h3>
+            <span class="period">여름 셋째달 – 가을 둘째달</span>
+            <p>지방 순방과 민생 현안이 주요하게 다뤄집니다. 가을 첫째달 수확제와 둘째달 귀족원 정기 회기 개막 연회를 지나며, 관망하던 세력들이 정치적 입장을 드러내기 시작합니다.</p>
+            <p>가까운 사람과 공개적으로 협력하거나 반대할 수 있습니다. 순방의 목적지가 북부와 무관하다면 군터를 억지로 합류시키지 않습니다.</p>
+          </div>
+          <div class="tl-stage hidden" data-stage="4">
+            <span class="stage-kicker">STAGE 04 · THE FRACTURE</span>
+            <h3>균열 — 드러나는 이해</h3>
+            <span class="period">가을 셋째달 – 겨울 첫째달</span>
+            <p>외교·군사·국경 문제가 주요 현안으로 등장하고, 예산 갈등이 수면 위로 올라옵니다. 국경과 외국 사절 문제, 정책 충돌이 겹치며 실제 이견이 쌓입니다.</p>
+            <p>바스티안의 사전 준비나 루시엔·테레즈의 접촉은 발견 경로가 생겼을 때만 드러납니다. 강제로 공개되지 않으며, 단서와 기회가 천천히 수면 위로 오릅니다. 겨울 첫째달에는 동지제가 열립니다.</p>
+          </div>
+          <div class="tl-stage hidden" data-stage="5">
+            <span class="stage-kicker">STAGE 05 · THE NAMING</span>
+            <h3>심의와 지명 — 단 하나의 이름</h3>
+            <span class="period">겨울 둘째달 – 셋째달</span>
+            <p>겨울 둘째달의 예산·정책 종합 심의를 지나, 셋째달에 귀족원의 최종 심의와 추대가 이루어집니다. 추대 결의는 황제에 대한 권고이며, 후보 추천이 없거나 의견이 나뉠 수도 있습니다.</p>
+            <p>정상적인 일정에서는 겨울 셋째달에 황제가 독립적으로 후계자를 지명합니다. 다만 실제 후보 자격이나 절차에 영향을 미치는 합당한 사유가 있으면 지명을 보류할 수 있고, 그 뒤에도 달력과 이야기는 계속됩니다.</p>
+          </div>
+        </div>
+        <aside class="tl-side">
+          <h4>이 단계의 주요 행사</h4>
+          <div class="chip-row" id="tlChips">
+            <span class="chip wine">검증 선포</span>
+            <span class="chip">재상부 공식 안내</span>
+            <span class="chip">봄 사교계 개막 무도회</span>
+            <span class="chip">초도 알현</span>
+          </div>
+          <h4>관계의 기회</h4>
+          <p id="tlRelation" style="font-size:12.5px;color:var(--ink-2);line-height:1.8">한 사람과 대화를 더 나눌 이유를 만듭니다. 초대에 답하거나, 다른 화제로 옮기거나, 자리를 떠날 수 있습니다. 여섯 주연을 차례로 소개할 의무는 없습니다.</p>
+        </aside>
+      </div>
+
+      <div style="margin-top:26px" class="reveal">
+        <div class="month-bar" aria-label="검증 12개월 배분">
+          <div class="month" data-st="1"><b>봄 1</b>개시</div>
+          <div class="month" data-st="1"><b>봄 2</b>개시</div>
+          <div class="month" data-st="2"><b>봄 3</b>탐색</div>
+          <div class="month" data-st="2"><b>여름 1</b>탐색</div>
+          <div class="month" data-st="2"><b>여름 2</b>탐색</div>
+          <div class="month" data-st="3"><b>여름 3</b>입장 표명</div>
+          <div class="month" data-st="3"><b>가을 1</b>입장 표명</div>
+          <div class="month" data-st="3"><b>가을 2</b>입장 표명</div>
+          <div class="month" data-st="4"><b>가을 3</b>균열</div>
+          <div class="month" data-st="4"><b>겨울 1</b>균열</div>
+          <div class="month" data-st="5"><b>겨울 2</b>심의</div>
+          <div class="month" data-st="5"><b>겨울 3</b>지명</div>
+        </div>
+        <div class="month-legend">
+          <span><i style="border-top-color:#A85A6E"></i>1 개시</span>
+          <span><i style="border-top-color:#B08A4E"></i>2 탐색</span>
+          <span><i style="border-top-color:#8C3A50"></i>3 입장 표명</span>
+          <span><i style="border-top-color:#7C4A3A"></i>4 균열</span>
+          <span><i style="border-top-color:#5C4453"></i>5 심의와 지명</span>
+        </div>
+      </div>
+
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            <p class="eyebrow">Seasonal Direction <span class="dot"></span> 계절 연출 4종</p>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">계절이 바뀌는 순간</h2>
+          </div>
+        </div>
+        <p class="season-hint">계절을 선택해 연출을 미리 보세요.</p>
+        <div class="seasons reveal">
+          <article class="season" data-season="spring" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art spring-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="3.2"/><path d="M16 8c2.5 0 3.5 2 3.5 4M16 24c-2.5 0-3.5-2-3.5-4M8 16c0-2.5 2-3.5 4-3.5M24 16c0 2.5-2 3.5-4 3.5"/></svg></span></div>
+            <div class="season-body"><small>SPRING</small><h3>봄 — 경쟁의 시작</h3></div>
+          </article>
+          <article class="season" data-season="summer" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art summer-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="16" cy="16" r="5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2 2M22.5 22.5l2 2M24.5 7.5l-2 2M9.5 22.5l-2 2"/></svg></span></div>
+            <div class="season-body"><small>SUMMER</small><h3>여름 — 관계의 축적</h3></div>
+          </article>
+          <article class="season" data-season="autumn" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art autumn-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 27V14"/><path d="M16 14c-6 0-8-5-8-9 5 0 8 3 8 9Z"/><path d="M16 18c6 0 8-5 8-9-5 0-8 3-8 9Z"/></svg></span></div>
+            <div class="season-body"><small>AUTUMN</small><h3>가을 — 드러나는 입장</h3></div>
+          </article>
+          <article class="season" data-season="winter" tabindex="0" role="button" aria-pressed="false">
+            <div class="season-art winter-art"><span class="emblem"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M16 5v22M6.5 10.5l19 11M25.5 10.5l-19 11"/><path d="M16 9l-2.5-2.5M16 9l2.5-2.5M16 23l-2.5 2.5M16 23l2.5 2.5"/></svg></span></div>
+            <div class="season-body"><small>WINTER</small><h3>겨울 — 심의와 지명</h3></div>
+          </article>
+        </div>
+      </div>
+
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            <p class="eyebrow">Principles of Play <span class="dot"></span> 진행 원칙</p>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">검증은 당신을 재촉하지 않습니다</h2>
+          </div>
+        </div>
+        <div class="principles reveal">
+          
+          <div class="principle"><span class="pn">二</span><p>세계의 일정과 NPC의 행동은 당신의 참여 여부와 별개로 진행될 수 있습니다.</p></div>
+          <div class="principle"><span class="pn">三</span><p>시간 경과와 장기간 시간 이동이 가능하지만, 생략된 기간에 당신이 무엇을 했는지 임의로 확정하지 않습니다.</p></div>
+          <div class="principle"><span class="pn">四</span><p>확인된 사건과 행동을 근거로 평가하며, 부재나 거절만으로 관계 또는 자격이 자동 하락하지 않습니다.</p></div>
+          
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="panel-map">
+  <div class="section">
+    <div class="shell">
+      <div class="chapter"><span class="ch-num">MAP</span><span class="ch-line"></span><span class="ch-en">Map · 아스테리온 제국</span></div>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Atlas of the Empire <span class="dot"></span> 제국 지도</p>
+          <h2>당신이 걸어갈 땅</h2>
+          <p>중앙의 황궁과 수도, 국경을 지키는 북부, 금융의 서부, 바다의 동부, 곡창의 남부. 지역을 누르면 그곳의 기록과 주요 장소가 펼쳐집니다.</p>
+        </div>
+        <p class="aside">/지도 · 이동 요청</p>
+      </div>
+
+      <div class="map-tabs" role="tablist" aria-label="지도 종류">
+        <button class="map-tab is-active" type="button" data-map="empire" role="tab" aria-selected="true">제국 전체</button>
+        <button class="map-tab" type="button" data-map="palace" role="tab" aria-selected="false">황궁</button>
+        <button class="map-tab" type="button" data-map="city" role="tab" aria-selected="false">수도 시가지</button>
+      </div>
+
+      <details class="atlas-gallery"><summary>지도 일러스트 펼치기</summary><div class="atlas-choices" role="group" aria-label="지도 선택"><button type="button" class="atlas-choice" data-atlas="empire" aria-pressed="true">제국 전체</button><button type="button" class="atlas-choice" data-atlas="palace" aria-pressed="false">황궁</button><button type="button" class="atlas-choice" data-atlas="city" aria-pressed="false">수도 시가지</button><button type="button" class="atlas-choice" data-atlas="north" aria-pressed="false">북부 지역</button><button type="button" class="atlas-choice" data-atlas="west" aria-pressed="false">서부 지역</button><button type="button" class="atlas-choice" data-atlas="east" aria-pressed="false">동부 지역</button><button type="button" class="atlas-choice" data-atlas="south" aria-pressed="false">남부 지역</button></div><img id="atlasArt" alt="제국 전체 지도" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/empire.webp" loading="lazy"/></details>
+      <div class="map-layout">
+        <div class="map-stage" id="mapStage">
+          <svg id="mapEmpire" viewBox="0 0 760 540" role="group" aria-label="아스테리온 제국 전체 지도">
+            <defs>
+              <pattern id="waves" width="26" height="14" patternUnits="userSpaceOnUse">
+                <path d="M0 7c4-3 9-3 13 0s9 3 13 0" fill="none" stroke="rgba(146,106,50,.18)" stroke-width="1"/>
+              </pattern>
+              <radialGradient id="mapGlow" cx="50%" cy="45%" r="60%">
+                <stop offset="0%" stop-color="#FFFDF8" stop-opacity=".85"/>
+                <stop offset="100%" stop-color="#FFFDF8" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect x="0" y="0" width="760" height="540" fill="url(#waves)" opacity=".55"/>
+            <rect x="0" y="0" width="760" height="540" fill="url(#mapGlow)"/>
+
+            <g stroke="rgba(110,31,51,.28)" stroke-width="1" stroke-dasharray="3 5" fill="none">
+              <path d="M390 270 L382 170"/><path d="M390 270 L196 290"/><path d="M390 270 L590 284"/><path d="M390 270 L386 430"/>
+              <path d="M470 100 C 540 120 600 170 620 230"/><path d="M160 330 C 200 400 260 450 330 470"/>
+            </g>
+
+            <g class="rg is-active" data-region="central" tabindex="0" role="button" aria-label="중앙 지역">
+              <path class="rg-shape" d="M352 208c44-12 90-2 104 32l6 52c-6 34-44 52-82 46-38-6-60-32-58-66 2-34 8-56 30-64Z"/>
+              <circle cx="392" cy="268" r="4" fill="#6E1F33" opacity=".65"/>
+              <text x="392" y="256" text-anchor="middle">중앙</text>
+              <text class="sub" x="392" y="300" text-anchor="middle">IMPERIAL CENTER</text>
+            </g>
+            <g class="rg" data-region="north" tabindex="0" role="button" aria-label="북부 지역">
+              <path class="rg-shape" d="M300 42c80-16 152-2 170 44l16 72c-18 18-46 24-72 18l-74-8c-34-4-58-22-56-52 2-22 2-62 16-74Z"/>
+              <text x="388" y="102" text-anchor="middle">북부</text>
+              <text class="sub" x="388" y="124" text-anchor="middle">THE NORTH</text>
+            </g>
+            <g class="rg" data-region="west" tabindex="0" role="button" aria-label="서부 지역">
+              <path class="rg-shape" d="M110 214c60-10 126 6 152 40l10 66c-16 46-72 82-126 68-44-12-72-56-68-102 2-36 12-64 32-72Z"/>
+              <text x="182" y="292" text-anchor="middle">서부</text>
+              <text class="sub" x="182" y="314" text-anchor="middle">THE WEST</text>
+            </g>
+            <g class="rg" data-region="east" tabindex="0" role="button" aria-label="동부 지역">
+              <path class="rg-shape" d="M508 206c52-16 118-4 156 38l26 72c-14 56-72 88-124 70-38-14-62-54-66-96-2-36-4-70 8-84Z"/>
+              <text x="596" y="284" text-anchor="middle">동부</text>
+              <text class="sub" x="596" y="306" text-anchor="middle">THE EAST</text>
+            </g>
+            <g class="rg" data-region="south" tabindex="0" role="button" aria-label="남부 지역">
+              <path class="rg-shape" d="M304 372c52-16 136-10 168 26l28 70c-30 44-108 58-170 38-42-14-68-48-64-82 4-26 18-44 38-52Z"/>
+              <text x="392" y="438" text-anchor="middle">남부</text>
+              <text class="sub" x="392" y="460" text-anchor="middle">THE SOUTH</text>
+            </g>
+
+            <g transform="translate(672,84)" opacity=".8">
+              <circle r="26" fill="none" stroke="rgba(146,106,50,.45)"/>
+              <circle r="18" fill="none" stroke="rgba(146,106,50,.25)"/>
+              <path d="M0 -21 5 0 0 21 -5 0Z" fill="rgba(110,31,51,.55)"/>
+              <text y="-30" text-anchor="middle" font-family="Georgia,serif" font-size="9" fill="#926A32">N</text>
+            </g>
+            <text x="34" y="512" font-family="Georgia,serif" font-size="8.5" letter-spacing="2" fill="#926A32">IMPERIAL MAP OF ASTERION · 760</text>
+          </svg>
+
+          <svg id="mapPalace" viewBox="0 0 760 500" class="hidden" role="group" aria-label="황궁 지도">
+            <rect x="36" y="40" width="688" height="420" rx="10" fill="rgba(146,106,50,.03)" stroke="rgba(146,106,50,.55)" stroke-width="1.6"/>
+            <rect x="48" y="52" width="664" height="396" rx="6" fill="none" stroke="rgba(146,106,50,.25)" stroke-dasharray="2 4"/>
+            <g fill="rgba(146,106,50,.5)">
+              <circle cx="36" cy="40" r="6"/><circle cx="724" cy="40" r="6"/><circle cx="36" cy="460" r="6"/><circle cx="724" cy="460" r="6"/>
+            </g>
+            <g stroke="rgba(110,31,51,.16)" stroke-width="1" stroke-dasharray="3 5" fill="none">
+              <path d="M380 146v44"/><path d="M230 233h120"/><path d="M430 233h130"/><path d="M355 300v20"/><path d="M200 280h180"/>
+            </g>
+
+            <g class="rg" data-place="training" tabindex="0" role="button" aria-label="근위대 훈련장">
+              <rect class="rg-shape" x="60" y="80" width="120" height="60" rx="2"/>
+              <text x="120" y="106" text-anchor="middle" font-size="12">근위대</text>
+              <text x="120" y="122" text-anchor="middle" font-size="12">훈련장</text>
+            </g>
+            <g class="rg" data-place="throne" tabindex="0" role="button" aria-label="황극전">
+              <rect class="rg-shape" x="300" y="80" width="160" height="66" rx="2"/>
+              <text x="380" y="108" text-anchor="middle" font-size="13">황극전</text>
+              <text class="tiny" x="380" y="126" text-anchor="middle">THRONE HALL</text>
+            </g>
+            <g class="rg" data-place="residence" tabindex="0" role="button" aria-label="황손녀의 거처">
+              <rect class="rg-shape" x="580" y="80" width="120" height="60" rx="2"/>
+              <text x="640" y="106" text-anchor="middle" font-size="12">황손녀의</text>
+              <text x="640" y="122" text-anchor="middle" font-size="12">거처</text>
+            </g>
+            <g class="rg" data-place="council" tabindex="0" role="button" aria-label="귀족원과 재상부">
+              <rect class="rg-shape" x="70" y="190" width="160" height="86" rx="2"/>
+              <text x="150" y="222" text-anchor="middle" font-size="12">귀족원</text>
+              <text x="150" y="239" text-anchor="middle" font-size="12">· 재상부</text>
+              <text class="tiny" x="150" y="256" text-anchor="middle">COUNCIL</text>
+            </g>
+            <g class="rg" data-place="corridor" tabindex="0" role="button" aria-label="겨울 회랑">
+              <rect class="rg-shape" x="350" y="190" width="84" height="96" rx="2"/>
+              <text x="392" y="226" text-anchor="middle" font-size="12">겨울</text>
+              <text x="392" y="242" text-anchor="middle" font-size="12">회랑</text>
+              <text class="tiny" x="392" y="260" text-anchor="middle">GLASS HALL</text>
+            </g>
+            <g class="rg" data-place="foreign" tabindex="0" role="button" aria-label="외교원과 마법원">
+              <rect class="rg-shape" x="560" y="190" width="140" height="86" rx="2"/>
+              <text x="630" y="222" text-anchor="middle" font-size="12">외교원</text>
+              <text x="630" y="239" text-anchor="middle" font-size="12">· 마법원</text>
+              <text class="tiny" x="630" y="256" text-anchor="middle">FOREIGN · MAGIC</text>
+            </g>
+            <g class="rg" data-place="garden" tabindex="0" role="button" aria-label="호수 정원과 정자">
+              <ellipse class="rg-shape" cx="150" cy="378" rx="66" ry="40"/>
+              <circle cx="150" cy="378" r="10" fill="rgba(110,31,51,.3)"/>
+              <text x="150" y="372" text-anchor="middle" font-size="12">호수 정원</text>
+              <text class="tiny" x="150" y="388" text-anchor="middle">LAKE GARDEN</text>
+            </g>
+            <g class="rg" data-place="medical" tabindex="0" role="button" aria-label="황실 의료국과 약초 온실">
+              <rect class="rg-shape" x="280" y="320" width="160" height="80" rx="2"/>
+              <text x="360" y="350" text-anchor="middle" font-size="12">황실 의료국</text>
+              <text x="360" y="368" text-anchor="middle" font-size="11">· 약초 온실</text>
+            </g>
+            <g class="rg" data-place="law" tabindex="0" role="button" aria-label="법제관실과 황실 문서고">
+              <rect class="rg-shape" x="520" y="320" width="160" height="80" rx="2"/>
+              <text x="600" y="350" text-anchor="middle" font-size="12">법제관실</text>
+              <text x="600" y="368" text-anchor="middle" font-size="11">· 황실 문서고</text>
+            </g>
+            <text x="382" y="474" text-anchor="middle" font-family="Georgia,serif" font-size="8" letter-spacing="2" fill="#926A32">PALACE GROUNDS</text>
+          </svg>
+
+          <div id="mapCity" class="hidden">
+            <div class="city-grid">
+              <article class="city-card"><b>강변 시장</b><p>물가와 소문이 함께 도는 곳. 지방의 사정과 장사꾼의 이야기가 궁정에 닿는 첫 길입니다.</p></article>
+              <article class="city-card"><b>극장가</b><p>사교계의 취향과 평판이 오가는 무대. 누구와 함께 앉았는지가 소문이 됩니다.</p></article>
+              <article class="city-card"><b>서점 골목</b><p>금서와 학문, 정보가 섞이는 골목. 라이제르나 에스텔라의 취향이 드러나는 자리입니다.</p></article>
+              <article class="city-card"><b>외국인 거리</b><p>사절과 상인의 언어가 섞이는 가리. 동부와 외교원의 소식이 이곳을 거쳐 들어옵니다.</p></article>
+            </div>
+            <div style="padding:16px 6px 4px;font-size:11px;color:var(--ink-3)">수도 시가지는 황궁 성벽 밖, 강을 따라 이어집니다. 이동에는 실제 시간과 일정이 필요합니다.</div>
+          </div>
+
+          <span class="map-caption" id="mapCaption">IMPERIAL MAP · ASTERION</span>
+        </div>
+
+        <aside class="map-side" id="mapSide" aria-live="polite">
+          <p class="eyebrow">The Imperial Center</p>
+          <h3>중앙 · 황궁과 수도</h3>
+          <span class="region-sub">IMPERIAL CENTER</span>
+          <p>제국의 심장. 황궁과 수도 시가지가 자리하며, 검증의 대부분이 이곳에서 시작되고 끝납니다. 귀족원 본회의장 앞 대기실에서 첫 장면이 열립니다.</p>
+          <div class="side-block">
+            <h4>주요 장소</h4>
+            <div class="place-list">
+              <span class="place">황극전</span><span class="place">귀족원 본회의장</span><span class="place">재상부</span>
+              <span class="place">겨울 회랑</span><span class="place">호수 정원</span><span class="place">황실 문서고</span>
+              <span class="place">황실 의료국</span><span class="place">외교원 · 마법원</span>
+            </div>
+          </div>
+          <div class="side-block">
+            <h4>마주칠 수 있는 인물</h4>
+            <div class="people">
+              <span>아우렐리안 4세 · 라이제르 · 바스티안</span>
+              <span>카르덴 · 에스텔라 · 마르타 · 프레데리카</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <p class="map-note">장소 선택은 이동 요청입니다. 실제 위치와 이동 시간, 인물의 일정에 따라 진행됩니다.</p>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-guide">
+  <div class="section">
+    <div class="shell">
+      <div class="chapter"><span class="ch-num">GUIDE</span><span class="ch-line"></span><span class="ch-en">Guide · 플레이 가이드</span></div>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">The Player's Handbook <span class="dot"></span> 기록첩 사용 안내</p>
+          <h2>당신의 기록첩</h2>
+          <p>현재 상황을 간결히 보여 주는 상단 정보창과, 필요할 때 펼쳐 보는 하단 황실 기록첩. 이 두 가지가 당신의 시야가 됩니다.</p>
+        </div>
+        <p class="aside">인연 · 약속 · 서신 · 궁정</p>
+      </div>
+
+      
+      <div class="guide-grid">
+        <div>
+          <div class="hud">
+            <div class="hud-top">
+              <span class="hud-chip"><b>계절</b> 여름 첫째달 12일 · 오후 4:30</span>
+              <span class="hud-chip"><b>장소</b> 황궁 · 호수 정원</span>
+              <span class="hud-chip"><b>검증</b> 2단계 · 탐색</span>
+              <span class="hud-chip"><b>동석</b> 카르덴 · 지몬</span>
+            </div>
+            <div class="hud-tabs" role="tablist" aria-label="황실 기록첩">
+              <button class="hud-tab is-active" type="button" data-hud="bond" role="tab" aria-selected="true">인연</button>
+              <button class="hud-tab" type="button" data-hud="promise" role="tab" aria-selected="false">약속</button>
+              <button class="hud-tab" type="button" data-hud="letter" role="tab" aria-selected="false">서신</button>
+              <button class="hud-tab" type="button" data-hud="court" role="tab" aria-selected="false">궁정</button>
+            </div>
+            <div class="hud-body">
+              <div class="hud-panel is-active" data-hud-panel="bond">
+                <p class="hud-section-title">주연 인연 · SD 초상화</p>
+                <div class="bond-row">
+                  <span class="sd">R</span>
+                  <div class="bond-main"><b>라이제르</b><span>서로의 판단을 존중하는 관계</span></div>
+                  <span class="stage">신뢰</span>
+                  <button class="bond-mail" type="button" data-compose="라이제르" aria-label="라이제르에게 서신 보내기">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">L</span>
+                  <div class="bond-main"><b>루시엔</b><span>쓸모 있는 견해를 주고받는 사이</span></div>
+                  <span class="stage">교류</span>
+                  <button class="bond-mail" type="button" data-compose="루시엔" aria-label="루시엔에게 서신 보내기">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">G</span>
+                  <div class="bond-main"><b>군터</b><span>북부의 소식을 전하는 편지</span></div>
+                  <span class="stage">자각</span>
+                  <button class="bond-mail" type="button" data-compose="군터" aria-label="군터에게 서신 보내기">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">K</span>
+                  <div class="bond-main"><b>카르덴</b><span>부탁한 거리를 기억하는 호위</span></div>
+                  <span class="stage">신뢰</span>
+                  <button class="bond-mail" type="button" data-compose="카르덴" aria-label="카르덴에게 서신 보내기">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">J</span>
+                  <div class="bond-main"><b>지몬</b><span>아무도 아프지 않은 날의 만남</span></div>
+                  <span class="stage">교류</span>
+                  <button class="bond-mail" type="button" data-compose="지몬" aria-label="지몬에게 서신 보내기">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">B</span>
+                  <div class="bond-main"><b>바스티안</b><span>정치와 사적인 마음이 겹치는 사이</span></div>
+                  <span class="stage">교류</span>
+                  <button class="bond-mail" type="button" data-compose="바스티안" aria-label="바스티안에게 서신 보내기">✉ 서신</button>
+                </div>
+                <p class="hud-section-title" style="margin-top:16px">그 밖의 인연 1</p>
+                <div class="bond-row">
+                  <span class="sd">E</span>
+                  <div class="bond-main"><b>에스텔라 로젠펠트</b><span>자격 검토의 자리에서 마주친 수석 법제관</span></div>
+                  <span class="stage">안면</span>
+                  <button class="bond-mail" type="button" disabled title="교류 기록이 있어야 서신을 보낼 수 있습니다">✉ 서신</button>
+                </div>
+
+                <div class="bond-detail">
+                  <div class="bd-head"><b>라이제르</b><span class="stage">신뢰</span></div>
+                  <p class="bd-relation">서로의 판단을 존중하는 관계</p>
+                  <button class="send-letter" type="button" data-compose="라이제르">✉ 서신 보내기</button>
+                </div>
+
+                
+
+                <div class="compose" id="composeBox">
+                  <div class="compose-head">
+                    <span>새 서신 · 받는 이 <b id="composeTo">라이제르</b></span>
+                    <button class="compose-close" id="composeClose" type="button">닫기</button>
+                  </div>
+                  <input id="composeSubject" type="text" placeholder="제목 — 차담에 초대합니다" />
+                  <textarea id="composeBody" placeholder="내용 — 편지의 첫 문장을 적어 보세요. 발송 요청하면 발신함에 기록됩니다."></textarea>
+                  <div class="send-row">
+                    <span class="hud-note" style="margin:0">발송과 전달, 회신은 각각의 과정입니다</span>
+                    <button class="send-btn" id="composeSend" type="button">발송 요청</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hud-panel" data-hud-panel="promise">
+                <p class="hud-section-title">답을 기다리는 제안</p>
+                <div class="appt">
+                  <span class="a-mark"></span>
+                  <div><b>바스티안 · 차담 초대</b><span>이번 주 안 · 겨울 회랑</span></div>
+                  <span class="a-tag">답변 대기</span>
+                </div>
+                <p class="hud-section-title" style="margin-top:16px">예정된 일정</p>
+                <div class="appt">
+                  <span class="a-mark"></span>
+                  <div><b>카르덴 · 호수 정원 산책</b><span>오늘 저녁 · 호수 정원</span></div>
+                  <span class="a-tag">수락</span>
+                </div>
+                <div class="appt">
+                  <span class="a-mark"></span>
+                  <div><b>귀족원 정무 현안 자문</b><span>여름 둘째달 · 귀족원</span></div>
+                  <span class="a-tag">예정</span>
+                </div>
+                
+              </div>
+
+              <div class="hud-panel" data-hud-panel="letter">
+                <div class="mail-tabs" role="tablist" aria-label="서신함">
+                  <button class="mail-tab is-active" type="button" data-mailbox="in" role="tab" aria-selected="true">수신함 <span class="mail-badge">3</span></button>
+                  <button class="mail-tab" type="button" data-mailbox="out" role="tab" aria-selected="false">발신함 <span class="mail-badge" id="outCount">2</span></button>
+                </div>
+                <div data-mailbox-panel="in">
+                  <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
+                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp" alt=""></span>
+                    <div><b>군터 — 북부의 여름</b><span>먼 지역에서 전하는 소식 · 답신 작성 가능</span></div>
+                    <span class="letter-time">도착</span>
+                  </div><div class="letter-preview hidden"><p>전하께. 북부에 무사히 도착했습니다. 이곳은 여름이라 해도 아침 공기가 차갑습니다. 부디 평안하시기를.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_gunter.webp?v=2"></div>
+                  <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
+                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/bastian.webp" alt=""></span>
+                    <div><b>바스티안 — 차담을 청합니다</b><span>사적인 초대 · 답신을 기다림</span></div>
+                    <span class="letter-time">도착</span>
+                  </div><div class="letter-preview hidden"><p>전하, 여유가 있으시다면 차 한잔 나누고 싶습니다. 편하신 때를 알려주십시오.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_bastian.webp?v=2"></div>
+                  <div class="letter-row letter-open" role="button" tabindex="0" aria-expanded="false">
+                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/raizer.webp" alt=""></span>
+                    <div><b>재상부 — 귀족원 자문 일정</b><span>업무 서신 · 여름 둘째달</span></div>
+                    <span class="letter-time">확인</span>
+                  </div><div class="letter-preview hidden"><p>황손녀 전하, 귀족원 자문 일정을 안내드립니다.</p><img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_raizer.webp?v=2"></div>
+                  
+                </div>
+                <div data-mailbox-panel="out" class="hidden">
+                  <div class="letter-row">
+                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp" alt=""></span>
+                    <div><b>받는 이 · 군터 — 북부의 여름</b><span>군터 · 여름 첫째달 10일 · 전달</span></div>
+                    <span class="letter-time">전달</span>
+                  </div>
+                  <div class="letter-row">
+                    <span class="letter-seal letter-portrait"><img src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/elios.webp" alt=""></span>
+                    <div><b>받는 이 · 엘리오스 — 별 관측에 관하여</b><span>엘리오스 · 여름 첫째달 11일 · 발송</span></div>
+                    <span class="letter-time">발송</span>
+                  </div>
+                  <div id="outboxList"></div>
+                  
+                </div>
+              </div>
+
+              <div class="hud-panel" data-hud-panel="court">
+                <div class="court-grid">
+                  <div class="court-block">
+                    <h5>계승 현황</h5>
+                    <p>직계 황손녀와 바스티안, 두 후보의 자격이 모두 확인됨. 검증 2단계 진행 중.</p>
+                    <div class="tags"><span class="tag ok">확인</span></div>
+                  </div>
+                  <div class="court-block">
+                    <h5>예정 일정</h5>
+                    <p>여름 수렵제 → 황실 별장 체류 → 가을 수확제.</p>
+                    <div class="tags"><span class="tag ok">확인</span></div>
+                  </div>
+                  <div class="court-block">
+                    <h5>궁정 소식</h5>
+                    <p>두 후보를 살피는 귀족들의 움직임. 공개 지지보다 관망이 우세.</p>
+                    <div class="tags"><span class="tag ok">확인</span><span class="tag rumor">소문</span></div>
+                  </div>
+                  <div class="court-block">
+                    <h5>사교계 풍문</h5>
+                    <p>“저녁 한 끼로 황손녀를 설득하려 했다”는 이야기가 회랑에 돌고 있음.</p>
+                    <div class="tags"><span class="tag doubt">의심</span></div>
+                  </div>
+                  <div class="court-block">
+                    <h5>주요 사건</h5>
+                    <p>유리궁의 밤 — 조사 종결. 접경 수송로 사건 — 3년 전, 조정 완료.</p>
+                    <div class="tags"><span class="tag ok">확인</span></div>
+                  </div>
+                  <div class="court-block">
+                    <h5>공적 행적</h5>
+                    <p>아직 기록 없음. 개인적인 행동은 자동으로 공적 행적이 되지 않습니다.</p>
+                    <div class="tags"><span class="tag">기록 전</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="hud-caption"><span>황실 기록첩 미리보기</span><b>황실 기록첩 · 접이식</b></div>
+        </div>
+
+        <aside class="guide-aside reveal"><h3>황실 기록첩</h3><ul class="mini-list"><li><b>인연</b><span>관계 확인 · 새 서신 작성</span></li><li><b>약속</b><span>미이행 약속과 초대</span></li><li><b>서신</b><span>수신함 · 발신함 · 답신</span></li><li><b>궁정</b><span>계승 현황 · 소식 · 풍문 · 사건</span></li></ul></aside>
+      </div>
+
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            <p class="eyebrow">The Correspondence <span class="dot"></span> 서신 시스템</p>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">직접 만나지 않아도, 곁에 있습니다</h2>
+          </div>
+          <p class="aside">작성 — 발송 — 도착 — 개봉 — 회신</p>
+        </div>
+        <p class="flow-note">인물은 먼저 편지를 보낼 수 있습니다. 발송·도착·회신은 별도로 진행되며 거리에 따라 시간이 걸립니다.</p><div class="mail-three reveal">
+          <div class="mail-card">
+            <h3>새 서신 작성</h3>
+            <p>인연 탭에서 교류한 인물을 골라 서신을 작성합니다.</p>
+            <small>인연 탭 → 인물 기록 → ✉ 서신 보내기</small>
+          </div>
+          <div class="mail-card">
+            <h3>수신함 · 받은 편지</h3>
+            <p>받은 편지를 펼쳐 답신할 수 있습니다. 열람만으로 초대를 수락하지 않습니다.</p>
+            <small>도착 알림은 황실 기록첩에 표시됩니다.</small>
+          </div>
+          <div class="mail-card">
+            <h3>발신함 · 보낸 편지</h3>
+            <p>발송·전달·회신 상태를 확인합니다.</p>
+            
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            <p class="eyebrow">Commands <span class="dot"></span> 부가 명령어</p>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">망설여질 때 여는 네 개의 문</h2>
+          </div>
+          <p class="aside">정보 열람은 시간을 바꾸지 않습니다</p>
+        </div>
+        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure>
+      </div>
+
+      <div style="margin-top:56px">
+        <div class="section-head" style="margin-bottom:22px">
+          <div>
+            <p class="eyebrow">Core Principles <span class="dot"></span> 핵심 플레이 원칙</p>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">이 이야기의 주인은 당신입니다</h2>
+          </div>
+        </div>
+        <div class="principles reveal">
+          <div class="principle"><span class="pn">一</span><p>당신의 행동과 대사, 감정, 선택은 당신이 결정합니다.</p></div>
+          <div class="principle"><span class="pn">二</span><p>정치 참여, 업무 위임, 거절, 여행, 사교, 연애 등 다양한 선택이 가능합니다.</p></div>
+          <div class="principle"><span class="pn">三</span><p>정해진 과제나 점수로 성공과 실패를 판정하지 않습니다.</p></div>
+          <div class="principle"><span class="pn">四</span><p>인물은 자신의 일정과 이해관계에 따라 행동하며, 연애 관계가 정치적 지지를 보장하지 않습니다.</p></div>
+          <div class="principle"><span class="pn">五</span><p>확인된 행동과 실제 결과, 접근 가능한 정보가 이야기의 변화를 결정합니다.</p></div>
+          <div class="principle"><span class="pn">六</span><p>후보 사퇴, 지명, 즉위, 혼인은 서로 별개의 선택과 절차입니다.</p></div>
+          <div class="principle"><span class="pn">七</span><p>후계 지명 이후에도 정치와 관계, 일상은 계속됩니다.</p></div>
+        </div>
+      </div>
+
+      <div class="guide-quote">
+        <p>왕관을 원할 권리와,<br />왕관을 원하지 않을 권리.<br />그 선택은 모두 당신에게 있습니다.</p>
+        <span>THE RIGHT TO COVET THE CROWN</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalName" aria-hidden="true">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button" aria-label="닫기">×</button>
+    <div class="modal-top">
+      <div class="modal-portrait">
+        <span class="mono" id="modalMono">R</span>
+        <span class="modal-seal" id="modalSeal">기록</span>
+      </div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modalGroup">왕관의 인연</p>
+        <h2 id="modalName">라이제르 <small id="modalEn">RAIZER</small></h2>
+        <p class="modal-role" id="modalRole">제국 재상</p>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="detail-list" id="modalDetails"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="맨 위로">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer class="site-foot">
+  <div class="shell foot-top">
+    <div class="foot-brand">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M32 3 37 11 46 8 44 17 53 20 48 28 56 32 48 36 53 44 44 47 46 56 37 53 32 61 27 53 18 56 20 47 11 44 16 36 8 32 16 28 11 20 20 17 18 8 27 11Z" stroke-width="1" opacity=".4"/>
+        <path d="M20 27h24l-2-10-6 5-4-8-4 8-6-5z" fill="currentColor" stroke="none"/>
+        <path d="M25 31h14v10c0 4.4-3.1 7-7 7s-7-2.6-7-7z" stroke-width="1.4"/>
+      </svg>
+      <div>
+        <b>《왕관을 탐낼 권리》</b>
+        <span>THE RIGHT TO COVET THE CROWN</span>
+        <p>아스테리온 제국 황실 기록국이 발행한 공식 연대기. 두 명의 적법한 후보와 단 하나의 왕관, 그리고 열두 달의 검증.</p>
+      </div>
+    </div>
+    <div class="foot-links">
+      <button type="button" data-tab="home"><small>HOME</small>메인</button>
+      <button type="button" data-tab="world"><small>WORLD</small>세계관</button>
+      <button type="button" data-tab="characters"><small>CHARACTERS</small>등장인물</button>
+      <button type="button" data-tab="chronicle"><small>CHRONICLE</small>열두 달의 검증</button>
+      <button type="button" data-tab="map"><small>MAP</small>제국 지도</button>
+      <button type="button" data-tab="guide"><small>GUIDE</small>플레이 가이드</button>
+    </div>
+  </div>
+  <div class="shell foot-bottom">
+    <span>© ASTERION · 왕관을 탐낼 권리</span>
+    <span>궁정 로맨스 판타지 · 제국 공식 안내</span>
+  </div>
+</footer>
+<script>
+(function () {
+  'use strict';
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.prototype.slice.call((r || document).querySelectorAll(s));
+  const atlasArt = {"empire": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/empire.webp", "palace": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/palace.webp", "city": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/city.webp", "north": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/north.webp", "west": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/west.webp", "east": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/east.webp", "south": "https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/maps/south.webp"};
+  $$(".atlas-choice").forEach(b=>b.addEventListener("click",()=>{const img=$("#atlasArt");img.src=atlasArt[b.dataset.atlas];img.alt=b.textContent+" 지도";$$(".atlas-choice").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));}));
+
+
+  const toastEl = $('#toast');
+  let toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 4200);
+  }
+
+
+  const heroVisual = document.getElementById('mainVisual');
+  if (heroVisual) {
+    const videoSrc = heroVisual.dataset.video;
+    const imageSrc = heroVisual.dataset.src;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if ((videoSrc && !reduced) || imageSrc) {
+      const media = document.createElement(videoSrc && !reduced ? 'video' : 'img');
+      media.className = 'hero-media';
+      if (media.tagName === 'VIDEO') {
+        media.muted = true; media.loop = true; media.autoplay = true; media.playsInline = true;
+        media.preload = 'metadata'; media.src = videoSrc;
+      } else {media.alt = ''; media.src = imageSrc;}
+      media.addEventListener('error', () => media.remove(), {once:true});
+      heroVisual.appendChild(media);
+    }
+  }
+  const gate = $('#gate');
+  function makeParticles(box, count, petal) {
+    if (!box) return;
+    for (let i = 0; i < count; i++) {
+      const p = document.createElement('i');
+      if (petal && i % 3 === 0) p.className = 'petal';
+      p.style.left = (Math.random() * 100) + '%';
+      p.style.animationDuration = (8 + Math.random() * 9).toFixed(1) + 's';
+      p.style.animationDelay = (-Math.random() * 12).toFixed(1) + 's';
+      p.style.setProperty('--dx', (Math.random() * 80 - 40).toFixed(0) + 'px');
+      if (!petal) {
+        const size = (2 + Math.random() * 3).toFixed(1);
+        p.style.width = size + 'px';
+        p.style.height = size + 'px';
+      }
+      box.appendChild(p);
+    }
+  }
+  makeParticles($('#gateParticles'), 22, true);
+  makeParticles($('#homeAmbient'), 16, true);
+
+  function openGate(instant) {
+    gate.classList.remove('opened');
+    gate.classList.remove('breaking');
+    gate.style.pointerEvents = '';
+    gate.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('gate-locked');
+    if (instant) {
+      gate.classList.add('opened');
+      gate.style.pointerEvents = 'none';
+      document.body.classList.remove('gate-locked');
+      setTimeout(() => gate.setAttribute('aria-hidden', 'true'), 600);
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
+  }
+  function enterPalace() {
+    gate.classList.add('breaking');
+    gate.style.pointerEvents = 'none';
+    setTimeout(() => {
+      gate.classList.add('opened');
+      gate.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('gate-locked');
+    }, 860);
+  }
+  $('#openSeal').addEventListener('click', enterPalace);
+
+
+  const initialTab = (location.hash || '').replace('#', '');
+  if (initialTab && document.getElementById('panel-' + initialTab)) {
+    gate.classList.add('opened');
+    gate.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('gate-locked');
+  }
+
+
+  const TABS = ['home', 'world', 'characters', 'chronicle', 'map', 'guide'];
+  function goTab(name, updateHash) {
+    if (TABS.indexOf(name) === -1) name = 'home';
+    $$('.panel').forEach(p => p.classList.toggle('is-active', p.id === 'panel-' + name));
+    $$('.navlink').forEach(b => {
+      const on = b.dataset.tab === name;
+      b.classList.toggle('is-active', on);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+    $$('#mobileMenu button').forEach(b => b.classList.toggle('is-active', b.dataset.tab === name));
+    $('#mobileMenu').classList.remove('open');
+    $('#menuBtn').setAttribute('aria-expanded', 'false');
+    if (updateHash !== false && location.hash !== '#' + name) {
+      history.replaceState(null, '', '#' + name);
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setTimeout(revealActive, 260);
+  }
+  document.addEventListener('click', function (e) {
+    const btn = e.target.closest('[data-tab]');
+    if (!btn) return;
+    e.preventDefault();
+    goTab(btn.dataset.tab);
+  });
+  window.addEventListener('hashchange', function () {
+    goTab((location.hash || '#home').replace('#', ''), false);
+  });
+
+
+  const menuBtn = $('#menuBtn');
+  menuBtn.addEventListener('click', function () {
+    const menu = $('#mobileMenu');
+    const open = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+
+  const GROUPS = { lead: '왕관의 인연', support: '제국의 인물', npc: '궁정 사람들' };
+  const characters = [
+    {
+      key: 'raizer', g: 'lead', mono: 'R', name: '라이제르', en: 'RAIZER',
+      role: '제국 재상', age: '32세', height: '190cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/raizer.webp',
+      desc: '냉정하고 완벽주의적인 행정가. 국정의 안정과 책임을 먼저 살핍니다.',
+      summary: '제국의 분열을 경계하는 재상. 당신이 어떤 근거로 판단했는지 직접 듣고 싶어 하며, 자격을 시험하거나 황제를 대리하지 않습니다.',
+      details: [
+        ['직위', '제국 재상. 중앙 행정과 기관 조율, 공지와 황명 전달을 맡습니다.'],
+        ['나이 · 신장', '32세 · 190cm'],
+        ['말투', '건조하고 정중한 존댓말. 감정보다 근거를 먼저 꺼냅니다.'],
+        ['외형', '검은 머리를 뒤로 넘겨 이마를 드러낸 장신. 회색빛이 도는 보랏빛 눈과 반쯤 감긴 날카로운 눈매. 검은 하이칼라 궁정 예복에 금 자수 견장, 사파이어 크라바트 브로치, 검은 장갑.'],
+        ['관계의 방향', '가까워지면 공적으로 반대한 뒤에도 그 판단 뒤에 있던 개인적인 걱정을 말할 수 있습니다.'],
+        ['기록 메모', '황제의 지명문을 대독할 수는 있지만 지명권자는 황제입니다. 당신의 자격을 시험하거나 황제를 대리하지 않습니다.']
+      ]
+    },
+    {
+      key: 'luc', g: 'lead', mono: 'L', name: '루시엔', en: 'LUCIEN',
+      role: '후작 · 외교원 수장', age: '26세', height: '184cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/luc.webp',
+      desc: '사교적이고 계산적인 외교가. 이해와 진심 사이에서 움직입니다.',
+      summary: '서로에게 쓸모 있는 관찰과 견해를 주고받으려는 외교원 수장. 약속한 정보를 전한 뒤에도 머물고 싶은 순간, 계산과 진심의 경계가 드러납니다.',
+      details: [
+        ['직위', '후작이자 외교원 수장. 제국의 대외 교섭을 맡습니다.'],
+        ['나이 · 신장', '26세 · 184cm'],
+        ['말투', '세련되고 장난기 어린 존댓말. 한쪽 눈썹을 올리는 버릇.'],
+        ['외형', '샴페인빛 금발을 층지게 다듬어 부드럽게 넘긴 머리. 에메랄드빛 눈. 아이보리 셔츠에 샴페인 실크 크라바트와 에메랄드 핀, 검은 장갑.'],
+        ['관계의 방향', '정치적 이해와 사적인 진심 사이에서 움직입니다. 약속한 정보를 전한 뒤에도 곁에 머물고 싶은 순간이 생깁니다.'],
+        ['기록 메모', '외교 기밀은 사적인 관계에서도 계속 지킵니다.']
+      ]
+    },
+    {
+      key: 'gunter', g: 'lead', mono: 'G', name: '군터', en: 'GUNTHER',
+      role: '북부대공', age: '30세', height: '193cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/gunter.webp',
+      desc: '과묵하고 기사적인 북부의 군주. 수도에 상주하지 않습니다.',
+      summary: '북부의 통치와 방위를 책임지는 대공. 수도의 결정이 북부에 미치는 사정을 직접 전하고, 돌아간 뒤에는 편지로 북부의 작은 소식을 전합니다.',
+      details: [
+        ['직위', '북부대공. 국경 방어와 보급, 주민 생활, 영주 관계를 책임집니다.'],
+        ['나이 · 신장', '30세 · 193cm'],
+        ['말투', '짧고 단정한 존댓말. 필요한 말만 골라 합니다.'],
+        ['외형', '어깨 아래로 흐르는 은백색 장발, 이마가 드러나게 넘긴 머리. 에메랄드색 눈과 짙은 눈썹. 미드나잇 네이비 코트에 은색 기하 자수, 숯빛 모피 숄 망토와 은 망토 걸쇠.'],
+        ['관계의 방향', '가까운 사이가 되어도 북부로 돌아갑니다. 공무가 없는 날에도 먼저 편지를 쓸 수 있습니다.'],
+        ['기록 메모', '북부 업무로 상경이 성립한 기간에만 황궁의 객관·회랑·연무장에 나타납니다. 겨울에는 이동과 서신에 더 오래 걸립니다.']
+      ]
+    },
+    {
+      key: 'karden', g: 'lead', mono: 'K', name: '카르덴', en: 'KARDEN',
+      role: '황실 근위대 소속 호위기사', age: '40대 초반', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/karden.webp',
+      desc: '노련하고 현실적인 호위기사. 책임과 자율성 사이의 균형을 잡습니다.',
+      summary: '황실 근위대 소속 호위기사. 당신이 편하게 여기는 호위 방식을 알고 싶어 하고, 다음 호위에서 부탁한 거리를 기억합니다.',
+      details: [
+        ['직위', '황실 근위대 소속 호위기사. 제국군 총사령관이나 근위대장이 아닙니다.'],
+        ['나이', '40대 초반'],
+        ['말투', '침착한 현장 판단과 자연스러운 경어, 건조한 유머.'],
+        ['외형', '짧은 다크 초콜릿 브라운 머리, 단정하게 정돈한 관자놀이. 앰버빛 갈색 눈의 차분한 시선. 검은 근위대 제복에 금색 칼라·소매 장식과 어깨 금장, 허리의 의장검.'],
+        ['관계의 방향', '근무가 끝난 뒤에도 남기로 한 순간에 개인적인 뜻이 보입니다.'],
+        ['기록 메모', '근무와 비번을 구분합니다. 실제 배정 때만 수렵제 호위를 맡습니다.']
+      ]
+    },
+    {
+      key: 'jimon', g: 'lead', mono: 'J', name: '지몬', en: 'JIMON',
+      role: '황제 전담 주치의', age: '28세', height: '181cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/jimon.webp',
+      desc: '따뜻하고 솔직한 평민 출신 의사. 환자의 안전과 비밀을 지킵니다.',
+      summary: '황제 전담 주치의. 비번에는 커피와 온실, 잘 자라지 않는 약초 이야기로 먼저 말을 겁니다. 아무도 아프지 않은 날의 만남이 이어집니다.',
+      details: [
+        ['직위', '평민 출신 황제 전담 주치의.'],
+        ['나이 · 신장', '28세 · 181cm'],
+        ['말투', '따뜻하고 솔직하며 장난기가 있습니다.'],
+        ['외형', '두툼한 밤색 머리를 어깨까지 층지게, 흐트러진 앞머리. 헤이즐색 눈과 나른한 눈꺼풀. 아이보리 의사 코트에 앤티크 브라스 단추, 가죽 의료 가방.'],
+        ['관계의 방향', '낮은 일상의 화제로 먼저 다가옵니다. 의료 정보나 정치 안건 없이도 관계를 이어 갈 수 있습니다.'],
+        ['기록 메모', '황제의 의료 기록과 직무상 접근권은 사적 관계에 이용하지 않습니다.']
+      ]
+    },
+    {
+      key: 'bastian', g: 'lead', mono: 'B', name: '바스티안', en: 'BASTIAN',
+      role: '방계 황족 · 계승 후보', age: '36세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/bastian.webp',
+      desc: '온화하고 조정에 능한 경쟁자. 야망과 사적인 마음을 함께 품습니다.',
+      summary: '방계 황족이자 계승 후보. 왕위를 원하면서도, 오래 알고 지낸 당신과 경쟁한 뒤에도 사적으로 가까워질 수 있을지 궁금해합니다.',
+      details: [
+        ['직위', '방계 황족 · 계승 후보. 아우렐리안 4세의 형의 손자이자 당신의 육촌.'],
+        ['나이', '36세'],
+        ['말투', '온화하고 부드러운 존댓말.'],
+        ['외형', '구리빛 적갈색의 굵은 웨이브 머리, 이마가 부분적으로 드러남. 옅은 하늘빛 눈과 편안한 미소. 짙은 포레스트 그린 궁정 코트에 은색 기하 자수와 은 휘장, 옅은 청색 보석 브로치.'],
+        ['관계의 방향', '정치적 제안을 거절당한 다음 날 사적인 약속을 어떻게 대하는지가 변화를 보여 줍니다.'],
+        ['기록 메모', '배려한다는 이유로 상대의 몫까지 정하는 것이 결점입니다. 정치적 지지와 사적인 약속은 서로를 대신하지 않습니다.']
+      ]
+    },
+    {
+      key: 'aurelian', g: 'support', mono: 'A', name: '아우렐리안 4세', en: 'AURELIAN IV',
+      role: '현 황제 · 당신의 친조부', age: '73세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/aurelian.webp',
+      desc: '건강하게 친정하는 황제이자 당신의 친조부.',
+      summary: '73세에도 건강하게 제국을 통치하는 황제. 느리고 간결한 말투로, 가족으로서의 온정과 정치적 판단을 구분합니다.',
+      details: [
+        ['직위', '재위 중인 황제. 계승 검증을 개시하고 최종 후계를 지명하는 사람입니다.'],
+        ['나이', '73세 · 건강하게 친정'],
+        ['말투', '느리고 간결한 말투.'],
+        ['외형', '은회색 머리를 단정하게 넘긴 장신. 옅은 금회색 눈, 눈가의 잔주름과 곧은 자세. 백색과 금색의 황실 의례복에 금 월계수 자수, 진홍 새시와 대형 훈장.'],
+        ['관계의 방향', '가족으로서의 온정과 정치적 판단은 구분합니다. 라이제르와의 정기 체스에서도 계승 문제는 논의하지 않습니다.'],
+        ['기록 메모', '후계 지명권은 황제에게 전속합니다. 지명과 즉위, 대관식은 서로 다른 절차입니다.']
+      ]
+    },
+    {
+      key: 'heinrich', g: 'support', mono: 'H', name: '하인리히', en: 'HEINRICH',
+      role: '서부 공작 · 재정회의 의장', age: '35세', height: '189cm', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/heinrich.webp',
+      desc: '숫자와 조건으로 말하는 서부 공작, 재정회의 의장.',
+      summary: '서부를 다스리고 재정회의를 주재합니다. 보증 부담과 국가 채무, 지역별 재정 책임에 관심이 있으며, 과거 자신이 설계한 구제책이 남긴 손실도 비용으로 계산합니다.',
+      details: [
+        ['직위', '서부 공작 · 재정회의 의장.'],
+        ['나이 · 신장', '35세 · 189cm'],
+        ['말투', '숫자와 조건으로 말합니다.'],
+        ['외형', '허리까지 오는 흑발을 낮게 묶은 장신. 스틸 블루그레이 눈에 은테 안경, 계산하는 시선. 짙은 버건디 벨벳 코트에 앤티크 금 자수, 다크 레드 보석 핀.'],
+        ['관계의 방향', '서부의 금융 자본과 주민 전체의 이익을 구분해야 합니다.'],
+        ['기록 메모', '과거 자신이 설계한 구제책이 일부 도시와 상단에 남긴 손실도 비용으로 계산했습니다.']
+      ]
+    },
+    {
+      key: 'elios', g: 'support', mono: 'E', name: '엘리오스', en: 'ELIOS',
+      role: '마법원 수석 마법사', age: '36세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/elios.webp',
+      desc: '도전하듯 말하는 오만한 천재, 마법원 수석 마법사.',
+      summary: '마법 연구와 황실 의례, 별 관측에 관심이 있는 수석 마법사. 친분이 생겨도 마법원의 권한은 그대로입니다.',
+      details: [
+        ['직위', '마법원 수석 마법사.'],
+        ['나이', '36세'],
+        ['말투', '도전하듯 말하는 오만한 천재.'],
+        ['외형', '잿빛이 도는 버건디색 장발을 반쯤 올려 묶음. 옅은 보라회색 눈과 도전적인 미소. 다크 슬레이트 블루 롱 코트에 은색 아케인 문양 자수, 보라 보석 브로치.'],
+        ['관계의 방향', '마법 연구와 황실 의례, 별 관측에 관심이 있습니다.'],
+        ['기록 메모', '친분이 생겨도 마법원의 권한은 그대로입니다.']
+      ]
+    },
+    {
+      key: 'frederica', g: 'support', mono: 'F', name: '프레데리카', en: 'FREDERICA',
+      role: '방계 황족 · 사교계 전략가', age: '43세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/frederica.webp',
+      desc: '칭찬과 경고를 한 문장에 담는 사교계의 전략가.',
+      summary: '별개 방계의 황족이자 사교계 전략가. 개인 재산과 인맥으로 귀족들에게 영향력을 미치지만, 각자의 결정을 대신하지 않습니다.',
+      details: [
+        ['직위', '별개 방계의 황족 · 사교계 전략가. 후보는 아닙니다.'],
+        ['나이', '43세'],
+        ['말투', '칭찬과 경고를 한 문장에 담습니다.'],
+        ['외형', '자두빛이 감도는 흑발을 풍성한 웨이브로 반묶음. 황금빛 갈색 눈과 짐작하는 미소. 짙은 자두색 실크 드레스에 아이보리 레이스, 자수정 펜던트.'],
+        ['관계의 방향', '개인 재산과 인맥으로 영향력을 미치지만, 각자의 결정을 대신하지 않습니다.'],
+        ['기록 메모', '개인 공적 요건을 충족하지 못해 후보 자격은 없습니다.']
+      ]
+    },
+    {
+      key: 'estella', g: 'npc', mono: 'S', name: '에스텔라 로젠펠트', en: 'ESTELLA ROSENFELT',
+      role: '수석 법제관', age: '35세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/estella.webp',
+      desc: '법문과 확인된 사실을 구분하는 수석 법제관.',
+      summary: '바스티안의 자격을 공인한 수석 법제관. 양측의 자의적인 법 해석에 반대하며, 법문과 확인된 사실을 구분하는 정밀한 말투로 말합니다.',
+      details: [
+        ['직위', '수석 법제관. 법률 해석과 계승 자격 검토를 맡습니다.'],
+        ['나이', '35세'],
+        ['말투', '법문과 확인된 사실을 구분하는 정밀한 말투.'],
+        ['외형', '애시 브라운 머리를 턱 아래로 곧게 자른 보브, 한쪽은 귀 뒤로. 스틸 블루그레이 눈의 정밀한 시선. 짙은 인디고 궁정 드레스에 은색 단추 행과 저울 브로치.'],
+        ['관계의 방향', '양측에 동일한 법적 기준을 적용합니다.'],
+        ['기록 메모', '한시법 만료와 국정 공적 요건 충족을 확인하고 바스티안의 자격을 공표했습니다.']
+      ]
+    },
+    {
+      key: 'marta', g: 'npc', mono: 'M', name: '마르타 벨리엔', en: 'MARTA BELIEN',
+      role: '황궁 시녀장', age: '52세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/marta.webp',
+      desc: '황궁의 인력과 생활을 책임지는 시녀장.',
+      summary: '황궁 내명부의 업무와 인력, 안전을 책임집니다. 구체적인 위험이 있으면 방문을 잠시 보류하고 그 이유를 보고할 수 있습니다.',
+      details: [
+        ['직위', '황궁 시녀장. 내명부의 업무와 인력·안전을 책임집니다.'],
+        ['나이', '52세'],
+        ['말투', '차분하고 단정한 말투.'],
+        ['외형', '은발이 섞인 밤색 머리를 낮게 단정히 올린 모습. 차분한 다크 브라운 눈. 네이비·차콜 궁정 드레스에 아이보리 레이스 커프, 허리의 은 열쇠고리.'],
+        ['관계의 방향', '황궁의 생활과 안전을 살피는 자리에서 조용히 마주칩니다.'],
+        ['기록 메모', '구체적인 위험이 있으면 방문을 잠시 보류하고 이유를 보고할 수 있습니다.']
+      ]
+    },
+    {
+      key: 'therese', g: 'npc', mono: 'T', name: '테레즈 르베르', en: 'THERESE LEBER',
+      role: '바스티안의 수석 참모', age: '38세', height: '', img: 'https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/portraits/therese.webp',
+      desc: '가능성과 위험을 짧고 건조하게 말하는 수석 참모.',
+      summary: '바스티안의 수석 참모. 그를 더 적합한 군주로 평가하지만, 그의 양보나 배려에도 정치적 비용이 있다고 지적합니다.',
+      details: [
+        ['직위', '바스티안의 수석 참모.'],
+        ['나이', '38세'],
+        ['말투', '가능성과 위험을 짧고 건조하게 말합니다.'],
+        ['외형', '광택 있는 칠흑 머리를 턱 길이로 자른 보브. 황금빛 앰버 눈과 옅은 미소. 짙은 포레스트 틸과 검정의 궁정 드레스에 은색 자수, 검은 장갑.'],
+        ['관계의 방향', '바스티안의 양보나 배려에도 정치적 비용이 있다고 지적합니다.'],
+        ['기록 메모', '바스티안과 루시엔의 접촉은 발견 경로가 생겼을 때만 드러납니다.']
+      ]
+    }
+  ];
+
+  const grid = $('#characterGrid');
+  let currentFilter = 'all';
+  function charCard(c) {
+    const img = c.img ? '<img src="' + c.img + '" alt="' + c.name + ' 초상화" loading="lazy" />' : '';
+    return '<article class="char-card" tabindex="0" role="button" aria-label="' + c.name + ' 상세 기록 열기" data-key="' + c.key + '">' +
+      '<span class="card-seal" aria-hidden="true">' + (c.g === 'lead' ? '✦' : c.g === 'support' ? '✧' : '◇') + '</span>' +
+      '<div class="portrait">' + img +
+        '<span class="mono" aria-hidden="true">' + c.mono + '</span>' +
+        '<span class="group-chip">' + GROUPS[c.g] + '</span>' +
+      '</div>' +
+      '<div class="char-body">' +
+        '<span class="char-role">' + c.role + '</span>' +
+        '<div class="char-name">' + c.name + ' <small>' + c.en + '</small></div>' +
+        '<p class="char-line">' + c.desc + '</p>' +
+        '<div class="char-foot"><span class="char-age">' + c.age + (c.height ? ' · ' + c.height : '') + '</span>' +
+        '<span class="char-more">기록 열람 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></span></div>' +
+      '</div>' +
+    '</article>';
+  }
+  function renderCharacters(filter) {
+    currentFilter = filter || 'all';
+    grid.innerHTML = characters
+      .filter(c => currentFilter === 'all' || c.g === currentFilter)
+      .map(charCard).join('');
+  }
+  renderCharacters('all');
+  const homeCastGrid=$('#homeCastGrid');
+  if(homeCastGrid){
+    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<button type="button" class="home-cast-card" data-home-cast="'+c.key+'" aria-label="'+c.name+' 상세 정보">'+(c.img?'<img src="'+c.img+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></button>').join('');
+    homeCastGrid.addEventListener('click',e=>{const b=e.target.closest('[data-home-cast]');if(!b)return;const c=characters.find(x=>x.key===b.dataset.homeCast);if(c)openModal(c);});
+  }
+  $$('.bond-row .sd').forEach(sd=>{
+    const name=sd.closest('.bond-row')?.querySelector('.bond-main b')?.textContent.trim();
+    const c=characters.find(x=>x.name===name);
+    if(!c?.img)return;
+    const im=document.createElement('img');im.src=c.img;im.alt='';im.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%';
+    sd.replaceChildren(im);
+  });
+  $$('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      $$('.filter-btn').forEach(b => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+      renderCharacters(btn.dataset.filter);
+    });
+  });
+
+
+  const modal = $('#modal');
+  let lastFocus = null;
+  function openModal(c) {
+    lastFocus = document.activeElement;
+    $('#modalMono').textContent = c.mono;
+    $('#modalEn').textContent = c.en;
+    $('#modalName').childNodes[0].nodeValue = c.name + ' ';
+    $('#modalRole').textContent = c.role + ' · ' + c.age;
+    $('#modalGroup').textContent = GROUPS[c.g] + ' · 인물 기록';
+    $('#modalSummary').textContent = c.summary;
+    const seal=$('#modalSeal'); const hasSeal=['aurelian','raizer','lucien','gunter','carden','simon','bastian'].includes(c.key); seal.style.display=hasSeal?'':'none'; seal.innerHTML=hasSeal?'<img alt="" src="https://raw.githubusercontent.com/asiran961-ops/crownclaim/main/assets/images/seals/seal_'+c.key+'.webp?v=2">':'';seal.classList.add('actual-seal');
+    $('#modalDetails').innerHTML = c.details.map(d =>
+      '<div class="detail"><b>' + d[0] + '</b><span>' + d[1] + '</span></div>'
+    ).join('');
+    const portrait = $('.modal-portrait');
+    const old = portrait.querySelector(':scope > img');
+    if (old) old.remove();
+    if (c.img) {
+      const im = document.createElement('img');
+      im.src = c.img; im.alt = c.name + ' 초상화';
+      portrait.appendChild(im);
+    }
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    $('#modalClose').focus();
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  grid.addEventListener('click', function (e) {
+    const card = e.target.closest('.char-card');
+    if (!card) return;
+    const c = characters.find(x => x.key === card.dataset.key);
+    if (c) openModal(c);
+  });
+  grid.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const card = e.target.closest('.char-card');
+    if (!card) return;
+    e.preventDefault();
+    const c = characters.find(x => x.key === card.dataset.key);
+    if (c) openModal(c);
+  });
+  $('#modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+
+  const tlStages = {
+    1: { chips: ['검증 선포', '재상부 공식 안내', '봄 사교계 개막 무도회', '초도 알현'], relation: '한 사람과 대화를 더 나눌 이유를 만듭니다. 초대에 답하거나, 다른 화제로 옮기거나, 자리를 떠날 수 있습니다. 여섯 주연을 차례로 소개할 의무는 없습니다.' },
+    2: { chips: ['귀족원 정무 현안', '귀족원 자문', '여름 수렵제', '황실 별장 체류'], relation: '이전의 말이나 거절이 다음 행동에 반영됩니다. 카르덴은 실제 배정 때만 수렵제 호위를 맡고, 별장에서의 시간도 장면이 됩니다.' },
+    3: { chips: ['지방 순방', '민생 현안', '가을 수확제', '귀족원 회기 개막 연회'], relation: '가까운 사람과 공개적으로 협력하거나 반대할 수 있습니다. 순방지가 북부와 무관하면 군터를 억지로 합류시키지 않습니다.' },
+    4: { chips: ['외교·군 현안', '국경·사절 문제', '예산 갈등', '겨울 동지제'], relation: '실제 이견이 쌓였다면 이를 다루는 방식이 관계를 드러냅니다. 바스티안의 준비나 루시엔·테레즈의 접촉은 발견 경로가 생겼을 때만 드러납니다.' },
+    5: { chips: ['예산·정책 종합 심의', '귀족원 최종 심의', '추대 결의', '황제의 후계 지명'], relation: '공적 결과와 사적인 약속을 각각 이어갑니다. 한 사람의 지명이 다른 관계의 단절이나 결혼을 자동 결정하지 않습니다.' }
+  };
+  $$('.tl-node').forEach(node => {
+    node.addEventListener('click', function () {
+      const stage = node.dataset.stage;
+      $$('.tl-node').forEach(n => {
+        const on = n === node;
+        n.classList.toggle('is-active', on);
+        n.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      $$('.tl-stage').forEach(p => p.classList.toggle('hidden', p.dataset.stage !== stage));
+      const data = tlStages[stage];
+      $('#tlChips').innerHTML = data.chips.map((c, i) => '<span class="chip' + (i === 0 ? ' wine' : '') + '">' + c + '</span>').join('');
+      $('#tlRelation').textContent = data.relation;
+    });
+  });
+
+
+  const regions = {
+    central: {
+      eyebrow: 'The Imperial Center', name: '중앙 · 황궁과 수도', sub: 'IMPERIAL CENTER',
+      desc: '제국의 심장. 황궁과 수도 시가지가 자리하며, 검증의 대부분이 이곳에서 시작되고 끝납니다. 귀족원 본회의장 앞 대기실에서 첫 장면이 열립니다.',
+      places: ['황극전', '귀족원 본회의장', '재상부', '겨울 회랑', '호수 정원', '황실 문서고', '황실 의료국', '외교원 · 마법원'],
+      people: ['아우렐리안 4세 · 라이제르 · 바스티안', '카르덴 · 에스텔라 · 마르타 · 프레데리카']
+    },
+    north: {
+      eyebrow: 'The North', name: '북부 · 대공령', sub: 'THE NORTH',
+      desc: '국경과 맞닿은 방어의 땅. 북부대공 군터가 병력과 물자, 방어, 영주 관계를 독립적으로 책임집니다. 겨울에는 이동과 서신에 더 오랜 시간이 걸립니다.',
+      places: ['북부대공성', '북부 시장', '접경 수송로', '북부 수렵지', '북부 호수'],
+      people: ['군터 · 북부의 영주들', '국경을 오가는 상인과 순찰대']
+    },
+    west: {
+      eyebrow: 'The West', name: '서부 · 공작령', sub: 'THE WEST',
+      desc: '금융과 포도주의 땅. 서부 공작 하인리히가 재정회의를 주재하며 보증 부담과 국가 채무, 지역별 재정 책임에 관심을 둡니다.',
+      places: ['서부 공작성', '운하 시장', '서부 행정구역', '서부 포도원', '서부 교역소'],
+      people: ['하인리히 · 재정회의', '서부의 상단과 금융가']
+    },
+    east: {
+      eyebrow: 'The East', name: '동부 · 해안', sub: 'THE EAST',
+      desc: '바다로 열린 관문. 해안 도시와 무역항을 통해 외국 사절과 소식이 들어옵니다. 외교원 수장 루시엔의 업무가 이곳에서 구체적인 사건이 됩니다.',
+      places: ['해안 도시', '항구 시장', '동부 등대', '해안 정원', '동부 무역항'],
+      people: ['루시엔 · 외교원', '외국 사절과 항구의 선원들']
+    },
+    south: {
+      eyebrow: 'The South', name: '남부 · 전원', sub: 'THE SOUTH',
+      desc: '곡창과 전원의 땅. 대규모 사건보다 민생 현안과 지방 순방의 목적지로 등장합니다. 강변 여관은 먼 길의 쉼터가 됩니다.',
+      places: ['전원 영지', '마을 광장', '남부 농경지', '남부 과수원', '강변 여관'],
+      people: ['지방 영주 · 농민 · 여관 주인']
+    }
+  };
+  const palaces = {
+    throne: {
+      eyebrow: 'The Throne Hall', name: '황극전 · 내전 회랑', sub: 'THRONE HALL',
+      desc: '알현과 칙령의 자리. 황제의 등장에는 실제 알현이나 이동 사유가 필요합니다. 복도에서의 짧은 귀띔과 정식 알현은 다릅니다.',
+      places: ['황극전', '내전 회랑', '알현 대기실', '칙령 게시랑'],
+      people: ['아우렐리안 4세 · 라이제르 · 카르덴']
+    },
+    residence: {
+      eyebrow: 'Your Residence', name: '황손녀의 거처', sub: 'PRIVATE WING',
+      desc: '당신의 사적인 공간. 초대와 방문은 별개의 허가이며, 이곳에서의 대화는 궁정의 공적 기록과 구분됩니다.',
+      places: ['당신의 응접실', '서재', '작은 정원', '시녀실'],
+      people: ['배정된 시녀와 시종 · 마르타의 관리 아래']
+    },
+    training: {
+      eyebrow: 'Guard Quarters', name: '근위대 훈련장', sub: 'GUARD YARD',
+      desc: '교대와 훈련이 이루어지는 현장. 근무 중인 호위기사를 마주칠 수 있지만, 근무와 비번은 구분됩니다.',
+      places: ['훈련장', '근위대 당직실', '무기고', '회랑 초입'],
+      people: ['카르덴 · 근위대원들']
+    },
+    council: {
+      eyebrow: 'The Council', name: '귀족원 · 재상부', sub: 'COUNCIL & CHANCELLERY',
+      desc: '본회의장과 대기실, 그리고 재상부. 검증 선포는 본회의장 안에서, 첫 장면은 본회의장 앞 대기실에서 열립니다.',
+      places: ['귀족원 본회의장', '본회의장 앞 대기실', '재상부 집무실', '안건 준비실'],
+      people: ['라이제르 · 바스티안 · 하인리히']
+    },
+    corridor: {
+      eyebrow: 'The Glass Hall', name: '겨울 회랑', sub: 'WINTER CORRIDOR',
+      desc: '유리 지붕 아래의 공용 통로. 초대와 사교계 소식이 오가며, 누가 어느 대화를 들을 수 있었는지 구분해야 합니다.',
+      places: ['유리 회랑', '회랑 정자', '차실', '성벽 쪽 창가'],
+      people: ['바스티안 · 루시엔 · 프레데리카']
+    },
+    foreign: {
+      eyebrow: 'Foreign & Magic', name: '외교원 · 마법원', sub: 'FOREIGN OFFICE · MAGIC INSTITUTE',
+      desc: '한 거점에 두 기관이 있습니다. 실제로 방문한 기관에 따라 사절 이야기나 천문·마법 연구 이야기가 열립니다.',
+      places: ['외교원 청사', '접견실', '마법원 연구실', '별 관측실'],
+      people: ['루시엔 · 엘리오스']
+    },
+    garden: {
+      eyebrow: 'The Lake Garden', name: '호수 정원 · 정자', sub: 'LAKE GARDEN',
+      desc: '호위가 거리를 두는 산책로. 근무와 비번을 구분하고, 휴식 중인 사람과 자연스럽게 마주칠 수 있습니다.',
+      places: ['호수 산책로', '정자', '수변 테라스', '온실 옆 화단'],
+      people: ['카르덴 · 마르타 · 바스티안']
+    },
+    medical: {
+      eyebrow: 'The Medical Wing', name: '황실 의료국 · 약초 온실', sub: 'MEDICAL WING',
+      desc: '야간 당직 뒤 흙을 만지거나 차를 마시는 시간. 방문은 진찰 동의나 황제의 의료 정보 접근을 뜻하지 않습니다.',
+      places: ['진료실', '약초 온실', '휴게실', '기록 보관실'],
+      people: ['지몬']
+    },
+    law: {
+      eyebrow: 'Law & Archives', name: '법제관실 · 황실 문서고', sub: 'JURIST & ARCHIVE',
+      desc: '판례를 읽는 수석 법제관과 자료를 확인하는 재상. 복도에서 말을 거는 것과 기록을 열람하는 것은 별개입니다.',
+      places: ['법제관실', '황실 문서고', '판례 열람실', '문서 접수창'],
+      people: ['에스텔라 · 라이제르']
+    }
+  };
+
+  function renderSide(data) {
+    const places = data.places.map(p => '<span class="place">' + p + '</span>').join('');
+    const people = data.people.map(p => '<span>' + p + '</span>').join('');
+    $('#mapSide').innerHTML =
+      '<p class="eyebrow">' + data.eyebrow + '</p>' +
+      '<h3>' + data.name + '</h3>' +
+      '<span class="region-sub">' + data.sub + '</span>' +
+      '<p>' + data.desc + '</p>' +
+      '<div class="side-block"><h4>주요 장소</h4><div class="place-list">' + places + '</div></div>' +
+      '<div class="side-block"><h4>마주칠 수 있는 인물</h4><div class="people">' + people + '</div></div>';
+  }
+
+  function clearMapActive() {
+    $$('#mapStage .rg').forEach(g => g.classList.remove('is-active'));
+  }
+
+  $$('.map-tab').forEach(tab => {
+    tab.addEventListener('click', function () {
+      const view = tab.dataset.map;
+      const atlasChoice = document.querySelector('[data-atlas="'+view+'"]');
+      if(atlasChoice) atlasChoice.click();
+      $('.atlas-gallery').open=false;
+      $$('.map-tab').forEach(t => {
+        const on = t === tab;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      $('#mapEmpire').classList.toggle('hidden', view !== 'empire');
+      $('#mapPalace').classList.toggle('hidden', view !== 'palace');
+      $('#mapCity').classList.toggle('hidden', view !== 'city');
+      clearMapActive();
+      if (view === 'empire') {
+        $('#mapCaption').textContent = 'IMPERIAL MAP · ASTERION';
+        const first = $('#mapEmpire .rg[data-region="central"]');
+        if (first) first.classList.add('is-active');
+        renderSide(regions.central);
+      } else if (view === 'palace') {
+        $('#mapCaption').textContent = 'THE IMPERIAL PALACE · 황궁';
+        const first = $('#mapPalace .rg[data-place="throne"]');
+        if (first) first.classList.add('is-active');
+        renderSide(palaces.throne);
+      } else {
+        $('#mapCaption').textContent = 'THE CAPITAL · 수도 시가지';
+        renderSide({
+          eyebrow: 'The Capital', name: '수도 시가지', sub: 'CAPITAL OF ASTERION',
+          desc: '황궁 성벽 밖, 강을 따라 이어지는 거리. 시장과 극장, 서점 골목과 외국인 거리가 황궁의 소문과 소식을 맞바꿉니다.',
+          places: ['강변 시장', '극장가', '서점 골목', '외국인 거리'],
+          people: ['상인 · 예술가 · 서점 주인 · 외국 상인']
+        });
+      }
+    });
+  });
+
+  $('#mapStage').addEventListener('click', function (e) {
+    const g = e.target.closest('.rg');
+    if (!g) return;
+    clearMapActive();
+    g.classList.add('is-active');
+    if (g.dataset.region && regions[g.dataset.region]) renderSide(regions[g.dataset.region]);
+    if (g.dataset.place && palaces[g.dataset.place]) renderSide(palaces[g.dataset.place]);
+  });
+  $('#mapStage').addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const g = e.target.closest('.rg');
+    if (!g) return;
+    e.preventDefault();
+    g.click();
+  });
+
+
+  $$('.command-tabs [data-command]').forEach(b=>b.addEventListener('click',()=>{$$('.command-tabs [data-command]').forEach(x=>{x.classList.toggle('is-active',x===b);x.setAttribute('aria-selected',String(x===b));});$$('[data-command-panel]').forEach(p=>p.classList.toggle('hidden',p.dataset.commandPanel!==b.dataset.command));}));
+  $$('.letter-open').forEach(row=>{const toggle=()=>{const panel=row.nextElementSibling;const open=panel.classList.toggle('hidden')===false;row.setAttribute('aria-expanded',String(open));};row.addEventListener('click',toggle);row.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});});
+  $$('.hud-tab').forEach(tab => {
+    tab.addEventListener('click', function () {
+      const key = tab.dataset.hud;
+      $$('.hud-tab').forEach(t => {
+        const on = t === tab;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      $$('.hud-panel').forEach(p => p.classList.toggle('is-active', p.dataset.hudPanel === key));
+    });
+  });
+
+
+  const audio = $('#themeAudio');
+  const themeState = $('#themeState');
+  // 음원(src)이 연결되기 전에는 테마 음악 UI를 숨깁니다. audio에 src를 넣으면 자동으로 나타납니다.
+  if (!audio.getAttribute('src')) {
+    const musicCard = $('.music-card');
+    if (musicCard) musicCard.classList.add('is-empty');
+    const bgmBtn = $('#bgmBtn');
+    if (bgmBtn) bgmBtn.style.display = 'none';
+  }
+  async function toggleTheme() {
+    if (!audio.getAttribute('src')) {
+      themeState.textContent = '테마 음악 준비 중';
+      toast('테마 음악은 아직 준비 중입니다.');
+      return;
+    }
+    try {
+      if (audio.paused) {
+        audio.volume = 0.35;
+        await audio.play();
+        themeState.textContent = '재생 중 · 언제든 다시 눌러 멈출 수 있습니다';
+      } else {
+        audio.pause();
+        themeState.textContent = '일시 정지';
+      }
+    } catch (err) {
+      themeState.textContent = '음원을 재생할 수 없습니다';
+      toast('음원을 재생할 수 없습니다. 파일 경로와 형식을 확인해 주세요.');
+    }
+  }
+  $('#themePlay').addEventListener('click', toggleTheme);
+  $('#bgmBtn').addEventListener('click', function () {
+    if (!$('#panel-home').classList.contains('is-active')) goTab('home');
+    setTimeout(function () {
+      const card = $('.music-card');
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      toggleTheme();
+    }, 220);
+  });
+
+
+  let revealObserver = null;
+  if ('IntersectionObserver' in window) {
+    revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          revealObserver.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+    $$('.reveal').forEach(el => revealObserver.observe(el));
+  } else {
+    $$('.reveal').forEach(el => el.classList.add('in'));
+  }
+  function revealActive() {
+    $$('.panel.is-active .reveal:not(.in)').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.92) el.classList.add('in');
+    });
+  }
+
+  const backTop = $('#backTop');
+  window.addEventListener('scroll', function () {
+    backTop.classList.toggle('show', window.scrollY > 640);
+  }, { passive: true });
+  backTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      if (modal.classList.contains('open')) closeModal();
+      else if ($('#mobileMenu').classList.contains('open')) {
+        $('#mobileMenu').classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+
+
+  $$('.mail-tab').forEach(tab => {
+    tab.addEventListener('click', function () {
+      const box = tab.dataset.mailbox;
+      $$('.mail-tab').forEach(t => {
+        const on = t === tab;
+        t.classList.toggle('is-active', on);
+        t.setAttribute('aria-selected', on ? 'true' : 'false');
+      });
+      $$('[data-mailbox-panel]').forEach(p => p.classList.toggle('hidden', p.dataset.mailboxPanel !== box));
+    });
+  });
+
+  let composeTo = '라이제르';
+  $$('.bond-mail, .send-letter').forEach(btn => {
+    btn.addEventListener('click', function () {
+      if (btn.disabled) {
+        toast('교류 기록이 있는 인물에게만 서신을 보낼 수 있습니다.');
+        return;
+      }
+      composeTo = btn.dataset.compose;
+      $('#composeTo').textContent = composeTo;
+      const box = $('#composeBox');
+      box.classList.add('open');
+      $('#composeSubject').focus();
+      box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+  $('#composeClose').addEventListener('click', () => $('#composeBox').classList.remove('open'));
+  $('#composeSend').addEventListener('click', function () {
+    const subject = $('#composeSubject').value.trim() || '짧은 안부';
+    const body = $('#composeBody').value.trim();
+    if (!body) {
+      toast('편지의 첫 문장을 적어 주세요. 빈 봉인은 보낼 수 없습니다.');
+      $('#composeBody').focus();
+      return;
+    }
+    const row = document.createElement('div');
+    row.className = 'letter-row';
+    row.innerHTML = '<span class="letter-seal">✉</span><div><b></b><span></span></div><span class="letter-time">방금</span>';
+    const recipient = characters.find(c=>c.name===composeTo);
+    if(recipient?.img){const portrait=row.querySelector('.letter-seal');portrait.classList.add('letter-portrait');const img=document.createElement('img');img.src=recipient.img;img.alt='';portrait.replaceChildren(img);}
+    row.querySelector('b').textContent = composeTo + ' 앞 — ' + subject;
+    row.querySelector('div > span').textContent = '발송 · 전달 대기';
+    $('#outboxList').prepend(row);
+    const count = $('#outCount');
+    count.textContent = String(parseInt(count.textContent, 10) + 1);
+    $('#composeSubject').value = '';
+    $('#composeBody').value = '';
+    $('#composeBox').classList.remove('open');
+    $('.hud-tab[data-hud="letter"]').click();
+    $('.mail-tab[data-mailbox="out"]').click();
+    toast(composeTo + ' 앞으로 서신을 봉인했습니다. 발신함에 기록되었습니다.');
+  });
+
+
+  const fxCanvas = $('#fxCanvas');
+  const fxCtx = fxCanvas && fxCanvas.getContext ? fxCanvas.getContext('2d') : null;
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const FX = {
+    dust: { count: 46, colors: ['rgba(205,175,116,.85)', 'rgba(176,138,78,.65)', 'rgba(234,223,196,.75)'], size: [0.7, 2.1], speed: [0.12, 0.4], sway: 0.45, shape: 'dot', dir: -1, glow: 5 },
+    spring: { count: 52, colors: ['rgba(214,148,164,.85)', 'rgba(232,182,192,.8)', 'rgba(205,175,116,.5)'], size: [2.6, 5.4], speed: [0.35, 0.95], sway: 1.5, shape: 'petal', dir: 1, glow: 0 },
+    summer: { count: 48, colors: ['rgba(227,194,126,.9)', 'rgba(255,236,190,.9)', 'rgba(205,175,116,.7)'], size: [1.2, 3.2], speed: [0.22, 0.6], sway: 0.8, shape: 'spark', dir: -1, glow: 8 },
+    autumn: { count: 44, colors: ['rgba(185,120,63,.85)', 'rgba(160,88,42,.8)', 'rgba(205,175,116,.6)'], size: [3, 6], speed: [0.5, 1.15], sway: 1.8, shape: 'leaf', dir: 1, glow: 0 },
+    winter: { count: 64, colors: ['rgba(250,252,255,.95)', 'rgba(232,238,243,.85)', 'rgba(205,175,116,.35)'], size: [1, 3], speed: [0.4, 1.1], sway: 1.1, shape: 'snow', dir: 1, glow: 3 }
+  };
+  let fxMode = 'dust';
+  let fxParticles = [];
+  let fxW = 0, fxH = 0, fxRaf = 0;
+
+  function fxInitParticles(mode) {
+    const conf = FX[mode] || FX.dust;
+    const density = fxW < 720 ? 0.55 : 1;
+    const n = Math.round(conf.count * density);
+    fxParticles = [];
+    for (let i = 0; i < n; i++) {
+      fxParticles.push({
+        x: Math.random() * fxW,
+        y: Math.random() * fxH,
+        r: conf.size[0] + Math.random() * (conf.size[1] - conf.size[0]),
+        vy: (conf.speed[0] + Math.random() * (conf.speed[1] - conf.speed[0])) * conf.dir,
+        sway: conf.sway * (0.5 + Math.random()),
+        phase: Math.random() * Math.PI * 2,
+        rot: Math.random() * Math.PI,
+        vr: (Math.random() - 0.5) * 0.035,
+        color: conf.colors[Math.floor(Math.random() * conf.colors.length)]
+      });
+    }
+  }
+
+  function fxResize() {
+    if (!fxCanvas) return;
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    fxW = window.innerWidth; fxH = window.innerHeight;
+    fxCanvas.width = Math.floor(fxW * dpr);
+    fxCanvas.height = Math.floor(fxH * dpr);
+    fxCanvas.style.width = fxW + 'px';
+    fxCanvas.style.height = fxH + 'px';
+    fxCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    fxInitParticles(fxMode);
+  }
+
+  function fxDraw() {
+    if (!fxCtx || document.hidden) { fxRaf = requestAnimationFrame(fxDraw); return; }
+    fxCtx.clearRect(0, 0, fxW, fxH);
+    const conf = FX[fxMode] || FX.dust;
+    for (let i = 0; i < fxParticles.length; i++) {
+      const p = fxParticles[i];
+      p.phase += 0.008;
+      p.x += Math.sin(p.phase) * p.sway * 0.35;
+      p.y += p.vy;
+      p.rot += p.vr;
+      if (p.vy < 0 && p.y < -20) { p.y = fxH + 20; p.x = Math.random() * fxW; }
+      if (p.vy > 0 && p.y > fxH + 20) { p.y = -20; p.x = Math.random() * fxW; }
+      if (p.x < -30) p.x = fxW + 30;
+      if (p.x > fxW + 30) p.x = -30;
+      fxCtx.save();
+      fxCtx.translate(p.x, p.y);
+      fxCtx.rotate(p.rot);
+      fxCtx.fillStyle = p.color;
+      if (conf.glow) { fxCtx.shadowColor = p.color; fxCtx.shadowBlur = conf.glow; }
+      if (conf.shape === 'petal') {
+        fxCtx.beginPath();
+        fxCtx.ellipse(0, 0, p.r, p.r * 0.55, 0, 0, Math.PI * 2);
+        fxCtx.fill();
+      } else if (conf.shape === 'leaf') {
+        fxCtx.beginPath();
+        fxCtx.ellipse(0, 0, p.r, p.r * 0.4, 0, 0, Math.PI * 2);
+        fxCtx.fill();
+      } else {
+        fxCtx.beginPath();
+        fxCtx.arc(0, 0, p.r, 0, Math.PI * 2);
+        fxCtx.fill();
+      }
+      fxCtx.restore();
+    }
+    fxRaf = requestAnimationFrame(fxDraw);
+  }
+
+  function setFxMode(mode) {
+    fxMode = FX[mode] ? mode : 'dust';
+    document.body.dataset.fx = fxMode;
+    if (!fxCtx) return;
+    fxInitParticles(fxMode);
+  }
+  if (fxCtx && !reduceMotion) {
+    fxResize();
+    fxDraw();
+    window.addEventListener('resize', function () {
+      clearTimeout(window.__fxT);
+      window.__fxT = setTimeout(fxResize, 180);
+    });
+  }
+
+  const seasonMsg = {
+    spring: '봄의 연출 — 꽃잎과 따뜻한 빛이 흩날립니다.',
+    summer: '여름의 연출 — 금빛 입자가 떠오릅니다.',
+    autumn: '가을의 연출 — 낙엽이 천천히 내려앉습니다.',
+    winter: '겨울의 연출 — 눈발이 내리고 은빛이 감돕니다.'
+  };
+  $$('.season').forEach(card => {
+    const pick = function () {
+      const mode = card.dataset.season;
+      setFxMode(mode);
+      $$('.season').forEach(c => {
+        const on = c === card;
+        c.classList.toggle('is-picked', on);
+        c.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      toast(seasonMsg[mode] || '계절 연출을 적용했습니다.');
+    };
+    card.addEventListener('click', pick);
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(); }
+    });
+  });
+
+
+  document.addEventListener('pointerdown', function (e) {
+    const el = e.target.closest('.btn,.filter-btn,.map-tab,.send-btn,.hud-tab,.navlink,.record-card,.char-card,.season,.open-seal,.tl-node');
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const size = Math.max(rect.width, rect.height) * 0.95;
+    const span = document.createElement('span');
+    span.className = 'ripple';
+    span.style.width = size + 'px';
+    span.style.height = size + 'px';
+    span.style.left = (e.clientX - rect.left - size / 2) + 'px';
+    span.style.top = (e.clientY - rect.top - size / 2) + 'px';
+    el.appendChild(span);
+    setTimeout(function () { if (span.parentNode) span.parentNode.removeChild(span); }, 780);
+  });
+
+
+  const progress = $('#scrollProgress');
+  function updateProgress() {
+    const h = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + '%';
+  }
+  updateProgress();
+  window.addEventListener('scroll', updateProgress, { passive: true });
+  window.addEventListener('resize', updateProgress);
+
+
+  if (initialTab && TABS.indexOf(initialTab) !== -1) goTab(initialTab, false);
+  revealActive();
+})();
+</script>
+</body>
+</html>
