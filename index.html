@@ -1667,14 +1667,23 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                   <span class="stage">교류</span>
                   <button class="bond-mail" type="button" data-compose="바스티안" aria-label="바스티안에게 서신 보내기">✉ 서신</button>
                 </div>
-                <p class="hud-section-title" style="margin-top:16px">그 밖의 인연 1</p>
+                <p class="hud-section-title" style="margin-top:16px">그 밖의 인연</p>
                 <div class="bond-row">
                   <span class="sd">E</span>
                   <div class="bond-main"><b>에스텔라 로젠펠트</b><span>자격 검토의 자리에서 마주친 수석 법제관</span></div>
-                  <span class="stage">안면</span>
-                  <button class="bond-mail" type="button" disabled title="교류 기록이 있어야 서신을 보낼 수 있습니다">✉ 서신</button>
+                  <button class="bond-mail" type="button" data-compose="에스텔라 로젠펠트">✉ 서신</button>
                 </div>
 
+                <div class="bond-row">
+                  <span class="sd">H</span>
+                  <div class="bond-main"><b>하인리히</b><span>연인 관계</span></div>
+                  <button class="bond-mail" type="button" data-compose="하인리히">✉ 서신</button>
+                </div>
+                <div class="bond-row">
+                  <span class="sd">A</span>
+                  <div class="bond-main"><b>아우렐리안 4세</b><span>조부 · 제국 황제</span></div>
+                  <button class="bond-mail" type="button" data-compose="아우렐리안 4세">✉ 서신</button>
+                </div>
                 <div class="bond-detail">
                   <div class="bd-head"><b>라이제르</b><span class="stage">신뢰</span></div>
                   <p class="bd-relation">서로의 판단을 존중하는 관계</p>
@@ -1742,12 +1751,12 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                   
                 </div>
                 <div data-mailbox-panel="out" class="hidden">
-                  <div class="letter-row">
+                  <div class="letter-row" data-recipient="군터">
                     <span class="letter-seal letter-portrait"><img src="./portraits/gunter.webp" alt=""></span>
                     <div><b>받는 이 · 군터 — 북부의 여름</b><span>군터 · 여름 첫째달 10일 · 전달</span></div>
                     <span class="letter-time">전달</span>
                   </div>
-                  <div class="letter-row">
+                  <div class="letter-row" data-recipient="엘리오스">
                     <span class="letter-seal letter-portrait"><img src="./portraits/elios.webp" alt=""></span>
                     <div><b>받는 이 · 엘리오스 — 별 관측에 관하여</b><span>엘리오스 · 여름 첫째달 11일 · 발송</span></div>
                     <span class="letter-time">발송</span>
@@ -1796,19 +1805,19 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           <div class="hud-caption"><span>황실 기록첩 미리보기</span><b>황실 기록첩 · 접이식</b></div>
         </div>
 
-        <aside class="guide-aside reveal"><h3>황실 기록첩</h3><ul class="mini-list"><li><b>인연</b><span>관계 확인 · 새 서신 작성</span></li><li><b>약속</b><span>미이행 약속과 초대</span></li><li><b>서신</b><span>수신함 · 발신함 · 답신</span></li><li><b>궁정</b><span>계승 현황 · 소식 · 풍문 · 사건</span></li></ul></aside>
+        <aside class="guide-aside reveal"><h3>황실 기록첩</h3><p>주연 6인만 안면 → 교류 → 신뢰 → 자각 → 교제 단계가 표시됩니다. 그 밖의 인연은 실제 관계만 기록합니다.</p><ul class="mini-list"><li><b>인연</b><span>관계 확인 · 새 서신 작성</span></li><li><b>약속</b><span>미이행 약속과 초대</span></li><li><b>서신</b><span>수신함 · 발신함 · 답신</span></li><li><b>궁정</b><span>계승 현황 · 소식 · 풍문 · 사건</span></li></ul></aside>
       </div>
 
-      <section class="mail-guide compact-world"><h2>서신</h2><p>인연 탭에서 새 편지를 쓰고, 서신 탭에서 수신·답신과 발송 상태를 확인합니다. 인물도 먼저 편지를 보낼 수 있으며, 전달에는 시간이 걸립니다. 편지를 읽는 것만으로 초대를 수락하지 않습니다.</p></section>
+      <section class="mail-guide compact-world"><h2>서신</h2><p>교류한 인물에게 인연 탭 또는 /서신함에서 편지를 보낼 수 있습니다. 기록첩에는 인물별 최근 수신 2건, 발신 1건의 제목과 요약을 표시합니다. 발송·전달·회신·종결은 별개이며, 답신이 반드시 오는 것은 아닙니다.</p></section>
 <div style="margin-top:56px">
         <div class="section-head" style="margin-bottom:22px">
           <div>
             <p class="eyebrow">Commands <span class="dot"></span> 부가 명령어</p>
-            <h2 style="font-size:clamp(23px,2.8vw,29px)">망설여질 때 여는 네 개의 문</h2>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">망설여질 때 여는 다섯 개의 문</h2>
           </div>
           <p class="aside">정보 열람은 시간을 바꾸지 않습니다</p>
         </div>
-        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure>
+        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button><button class="filter-btn" role="tab" type="button" aria-selected="false" data-command="mail">/서신함</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="mail"><figcaption>서신함 · 수신·발신 및 새 서신 작성</figcaption><div class="mail-command-demo hud" style="padding:16px"><p>교류한 인물에게 편지를 보내고, 수신·발신 기록을 확인합니다.</p><button type="button" class="send-btn" id="openMailboxDemo" style="margin-top:12px">서신함 미리보기 열기</button><p class="hud-note">이 화면은 홈페이지 예시입니다. 실제 채팅에는 영향을 주지 않습니다.</p></div></figure>
       </div>
 
       <div style="margin-top:56px">
@@ -1819,6 +1828,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           </div>
         </div>
         <div class="principles reveal"><div class="principle"><b class="principle-label">선택</b><p>행동·대사·감정은 당신이 결정합니다. 강제 과제나 점수는 없습니다.</p></div><div class="principle"><b class="principle-label">시간</b><p>세계의 일정과 인물의 행동은 독립적으로 진행됩니다. 시간 이동 중 당신의 행적은 임의로 확정되지 않습니다.</p></div><div class="principle"><b class="principle-label">관계</b><p>정치적 입장과 사적인 감정은 별개입니다. 부재나 거절만으로 관계나 자격이 하락하지 않습니다.</p></div><div class="principle"><b class="principle-label">정보</b><p>확인된 행동과 실제 결과, 접근 가능한 정보에 따라 이야기가 달라집니다.</p></div><div class="principle"><b class="principle-label">이후의 삶</b><p>후계 지명과 즉위 이후에도 정치·관계·일상을 이어 갈 수 있습니다.</p></div></div></div>
+      <section class="mail-guide compact-world"><h2>추천 모델</h2><p>Gemini 3.8 Flash · 전체 플레이 및 집중 재검증에 사용한 모델입니다.</p></section>
     </div>
   </div>
 </section>
@@ -2042,19 +2052,19 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         ['직위', '북부대공. 국경 방어와 보급, 주민 생활, 영주 관계를 책임집니다.'],
         ['나이 · 신장', '30세 · 193cm'],
         ['말투', '짧고 단정한 존댓말. 필요한 말만 골라 합니다.'],
-        ['외형', '어깨 아래로 흐르는 은백색 장발, 이마가 드러나게 넘긴 머리. 에메랄드색 눈과 짙은 눈썹. 미드나잇 네이비 코트에 은색 기하 자수, 숯빛 모피 숄 망토와 은 망토 걸쇠.'],
+        ['외형', '은백색 장발을 목덜미에서 낮게 묶고 이마를 드러낸 머리. 볕에 탄 피부. 에메랄드색 눈과 짙은 눈썹. 미드나잇 네이비 코트에 은색 기하 자수, 숯빛 모피 숄 망토와 은 망토 걸쇠.'],
         ['관계의 방향', '가까운 사이가 되어도 북부로 돌아갑니다. 공무가 없는 날에도 먼저 편지를 쓸 수 있습니다.'],
         ['기록 메모', '북부 업무로 상경이 성립한 기간에만 황궁의 객관·회랑·연무장에 나타납니다. 겨울에는 이동과 서신에 더 오래 걸립니다.']
       ]
     },
     {
       key: 'carden', g: 'lead', mono: 'K', name: '카르덴', en: 'KARDEN',
-      role: '황실 근위대 소속 호위기사', age: '40대 초반', height: '', img: './portraits/carden.webp',
+      role: '황실 근위대 소속 호위기사', age: '41세', height: '', img: './portraits/carden.webp',
       desc: '노련하고 현실적인 호위기사. 책임과 자율성 사이의 균형을 잡습니다.',
       summary: '황실 근위대 소속 호위기사. 당신이 편하게 여기는 호위 방식을 알고 싶어 하고, 다음 호위에서 부탁한 거리를 기억합니다.',
       details: [
         ['직위', '황실 근위대 소속 호위기사. 제국군 총사령관이나 근위대장이 아닙니다.'],
-        ['나이', '40대 초반'],
+        ['나이', '41세'],
         ['말투', '침착한 현장 판단과 자연스러운 경어, 건조한 유머.'],
         ['외형', '짧은 다크 초콜릿 브라운 머리, 단정하게 정돈한 관자놀이. 앰버빛 갈색 눈의 차분한 시선. 검은 근위대 제복에 금색 칼라·소매 장식과 어깨 금장, 허리의 의장검.'],
         ['관계의 방향', '근무가 끝난 뒤에도 남기로 한 순간에 개인적인 뜻이 보입니다.'],
@@ -2140,7 +2150,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         ['직위', '별개 방계의 황족 · 사교계 전략가. 후보는 아닙니다.'],
         ['나이', '43세'],
         ['말투', '칭찬과 경고를 한 문장에 담습니다.'],
-        ['외형', '자두빛이 감도는 흑발을 풍성한 웨이브로 반묶음. 황금빛 갈색 눈과 짐작하는 미소. 짙은 자두색 실크 드레스에 아이보리 레이스, 자수정 펜던트.'],
+        ['외형', '자두빛이 감도는 흑발을 우아하게 올리고 양옆으로 웨이브를 늘어뜨린 머리. 황금빛 갈색 눈과 짐작하는 미소. 짙은 자두색 실크 드레스에 아이보리 레이스, 자수정 펜던트.'],
         ['관계의 방향', '개인 재산과 인맥으로 영향력을 미치지만, 각자의 결정을 대신하지 않습니다.'],
         ['기록 메모', '개인 공적 요건을 충족하지 못해 후보 자격은 없습니다.']
       ]
@@ -2189,10 +2199,13 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     }
   ];
 
+  // Intro artwork is separate from detailed-profile and SD artwork.
+  const introKeys = new Set(['raizer','lucien','gunter','carden','simon','bastian']);
+  const introImage = c => introKeys.has(c.key) ? './profiles/'+c.key+'.webp' : c.img;
   const grid = $('#characterGrid');
   let currentFilter = 'all';
   function charCard(c) {
-    const img = c.img ? '<img src="' + c.img + '" alt="' + c.name + ' 초상화" loading="lazy" />' : '';
+    const img = c.img ? '<img src="' + introImage(c) + '" alt="' + c.name + ' 초상화" loading="lazy" />' : '';
     return '<article class="char-card" tabindex="0" role="button" aria-label="' + c.name + ' 상세 기록 열기" data-key="' + c.key + '">' +
       '<span class="card-seal" aria-hidden="true">' + (c.g === 'lead' ? '✦' : c.g === 'support' ? '✧' : '◇') + '</span>' +
       '<div class="portrait">' + img +
@@ -2217,7 +2230,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   renderCharacters('all');
   const homeCastGrid=$('#homeCastGrid');
   if(homeCastGrid){
-    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<article class="home-cast-card">'+(c.img?'<img src="'+c.img+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></article>').join('');
+    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<article class="home-cast-card">'+(c.img?'<img src="'+introImage(c)+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></article>').join('');
   }
   $$('.bond-row .sd').forEach(sd=>{
     const name=sd.closest('.bond-row')?.querySelector('.bond-main b')?.textContent.trim();
@@ -2226,9 +2239,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     const im=document.createElement('img');im.src=c.img;im.alt='';im.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%';
     sd.replaceChildren(im);
   });
-  $$('.filter-btn').forEach(btn => {
+  $('.filter-btn[data-filter]').forEach(btn => {
     btn.addEventListener('click', function () {
-      $$('.filter-btn').forEach(b => b.classList.remove('is-active'));
+      $('.filter-btn[data-filter]').forEach(b => b.classList.remove('is-active'));
       btn.classList.add('is-active');
       renderCharacters(btn.dataset.filter);
     });
@@ -2558,6 +2571,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     });
   });
 
+  $('#openMailboxDemo')?.addEventListener('click',()=>{ $('.hud-tab[data-hud="letter"]').click(); $('.mail-tab[data-mailbox="in"]').click(); $('.hud').scrollIntoView({behavior:'smooth',block:'center'}); });
   let composeTo = '라이제르';
   $$('.bond-mail, .send-letter').forEach(btn => {
     btn.addEventListener('click', function () {
@@ -2588,16 +2602,18 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     const recipient = characters.find(c=>c.name===composeTo);
     if(recipient?.img){const portrait=row.querySelector('.letter-seal');portrait.classList.add('letter-portrait');const img=document.createElement('img');img.src=recipient.img;img.alt='';portrait.replaceChildren(img);}
     row.querySelector('b').textContent = composeTo + ' 앞 — ' + subject;
-    row.querySelector('div > span').textContent = '발송 · 전달 대기';
+    row.querySelector('div > span').textContent = '발송 · '+Array.from(body.replace(/\s+/g,' ')).slice(0,40).join('');
+    row.dataset.recipient=composeTo;
+    $('.letter-row[data-recipient]').filter(x=>x.dataset.recipient===composeTo).forEach(x=>x.remove());
     $('#outboxList').prepend(row);
     const count = $('#outCount');
-    count.textContent = String(parseInt(count.textContent, 10) + 1);
+    count.textContent = String($('[data-mailbox-panel="out"] .letter-row').length);
     $('#composeSubject').value = '';
     $('#composeBody').value = '';
     $('#composeBox').classList.remove('open');
     $('.hud-tab[data-hud="letter"]').click();
     $('.mail-tab[data-mailbox="out"]').click();
-    toast(composeTo + ' 앞으로 서신을 봉인했습니다. 발신함에 기록되었습니다.');
+    toast(composeTo + ' 앞으로 작성한 예시 서신을 기록했습니다. 실제 발송은 채팅에서 진행됩니다.');
   });
 
 
