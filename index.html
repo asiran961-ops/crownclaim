@@ -1273,6 +1273,26 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 .annual-overview p,.annual-note{font-size:14px;line-height:1.65;color:var(--ink-2)}
 .annual-note{margin:10px 0 22px}.annual-detail-heading{font-size:17px;color:#6e1f33;margin:18px 0 10px}
 @media(max-width:600px){.annual-overview article{grid-template-columns:25px minmax(0,1fr);gap:4px 9px;padding:11px}.annual-overview p{grid-column:2;font-size:13px}.annual-note{font-size:13px}}
+</style><style>
+/* Character-specific crop; original art stays untouched. */
+.home-portrait{position:relative;width:100%;max-width:150px;aspect-ratio:1;overflow:hidden;border-radius:50%;background:#e9d8c3;flex:none}
+.home-cast-card{cursor:pointer}
+.home-cast-card:focus-visible{outline:2px solid #9b6547;outline-offset:3px}
+.char-card .portrait>img,.home-cast-card .home-portrait>img{position:absolute;inset:auto;left:var(--crop-left,0%);top:var(--crop-top,0%);width:var(--crop-width,100%);height:auto;max-width:none;aspect-ratio:auto;border-radius:0;object-fit:initial;background:none}
+[data-key="raizer"]{--crop-width:112.0%;--crop-left:-4.88%;--crop-top:0.00%}
+[data-key="lucien"]{--crop-width:100.0%;--crop-left:0.00%;--crop-top:-5.40%}
+[data-key="gunter"]{--crop-width:136.0%;--crop-left:-16.64%;--crop-top:0.00%}
+[data-key="carden"]{--crop-width:123.0%;--crop-left:-12.73%;--crop-top:0.00%}
+[data-key="simon"]{--crop-width:142.0%;--crop-left:-22.42%;--crop-top:-0.90%}
+[data-key="bastian"]{--crop-width:129.0%;--crop-left:-18.37%;--crop-top:0.00%}
+[data-key="aurelian"]{--crop-width:100.0%;--crop-left:0.00%;--crop-top:-0.40%}
+[data-key="heinrich"]{--crop-width:112.0%;--crop-left:-6.00%;--crop-top:-0.32%}
+[data-key="elios"]{--crop-width:132.0%;--crop-left:-17.32%;--crop-top:0.00%}
+[data-key="frederica"]{--crop-width:124.0%;--crop-left:-13.24%;--crop-top:-4.64%}
+[data-key="estella"]{--crop-width:124.0%;--crop-left:-13.24%;--crop-top:-4.02%}
+[data-key="marta"]{--crop-width:132.0%;--crop-left:-16.00%;--crop-top:-2.90%}
+[data-key="therese"]{--crop-width:123.0%;--crop-left:-12.73%;--crop-top:-5.14%}
+.reveal{opacity:1;transform:none}
 </style></head>
 <body class="gate-locked">
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
@@ -1842,8 +1862,8 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
             <h2 style="font-size:clamp(23px,2.8vw,29px)">이 이야기의 주인은 당신입니다</h2>
           </div>
         </div>
-        <div class="principles reveal"><div class="principle"><b class="principle-label">선택</b><p>행동·대사·감정은 당신이 결정합니다. 강제 과제나 점수는 없습니다.</p></div><div class="principle"><b class="principle-label">시간</b><p>세계의 일정과 인물의 행동은 독립적으로 진행됩니다. 시간 이동 중 당신의 행적은 임의로 확정되지 않습니다.</p></div><div class="principle"><b class="principle-label">관계</b><p>정치적 입장과 사적인 감정은 별개입니다. 부재나 거절만으로 관계나 자격이 하락하지 않습니다.</p></div><div class="principle"><b class="principle-label">정보</b><p>확인된 행동과 실제 결과, 접근 가능한 정보에 따라 이야기가 달라집니다.</p></div><div class="principle"><b class="principle-label">이후의 삶</b><p>후계 지명과 즉위 이후에도 정치·관계·일상을 이어 갈 수 있습니다.</p></div></div></div>
-      <section class="mail-guide compact-world"><h2>추천 모델</h2><p>Gemini 3.8 Flash · 전체 플레이 및 집중 재검증에 사용한 모델입니다.</p></section>
+        <div class="principles"><div class="principle"><b class="principle-label">선택</b><p>행동·대사·감정은 당신이 결정합니다. 강제 과제나 점수는 없습니다.</p></div><div class="principle"><b class="principle-label">시간</b><p>세계의 일정과 인물의 행동은 독립적으로 진행됩니다. 시간 이동 중 당신의 행적은 임의로 확정되지 않습니다.</p></div><div class="principle"><b class="principle-label">관계</b><p>정치적 입장과 사적인 감정은 별개입니다. 부재나 거절만으로 관계나 자격이 하락하지 않습니다.</p></div><div class="principle"><b class="principle-label">정보</b><p>확인된 행동과 실제 결과, 접근 가능한 정보에 따라 이야기가 달라집니다.</p></div><div class="principle"><b class="principle-label">이후의 삶</b><p>후계 지명과 즉위 이후에도 정치·관계·일상을 이어 갈 수 있습니다.</p></div></div></div>
+      
     </div>
   </div>
 </section>
@@ -2244,7 +2264,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   renderCharacters('all');
   const homeCastGrid=$('#homeCastGrid');
   if(homeCastGrid){
-    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<article class="home-cast-card">'+(c.img?'<img src="'+introImage(c)+'" alt="" loading="lazy" />':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></article>').join('');
+    homeCastGrid.innerHTML=characters.filter(c=>c.g==='lead').map(c=>'<article class="home-cast-card" data-key="'+c.key+'" tabindex="0" role="button" aria-label="'+c.name+' 상세 기록 열기">'+(c.img?'<div class="home-portrait"><img src="'+introImage(c)+'" alt="" loading="lazy" /></div>':'')+'<strong>'+c.name+'</strong><span>'+c.role+'</span></article>').join('');
   }
   $$('.bond-row .sd').forEach(sd=>{
     const name=sd.closest('.bond-row')?.querySelector('.bond-main b')?.textContent.trim();
@@ -2253,15 +2273,16 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     const im=document.createElement('img');im.src=c.img;im.alt='';im.style.cssText='width:100%;height:100%;object-fit:cover;border-radius:50%';
     sd.replaceChildren(im);
   });
-  $('.filter-btn[data-filter]').forEach(btn => {
+  $$('.filter-btn[data-filter]').forEach(btn => {
     btn.addEventListener('click', function () {
-      $('.filter-btn[data-filter]').forEach(b => b.classList.remove('is-active'));
+      $$('.filter-btn[data-filter]').forEach(b => b.classList.remove('is-active'));
       btn.classList.add('is-active');
       renderCharacters(btn.dataset.filter);
     });
   });
 
 
+  if(homeCastGrid){const openHome=e=>{const card=e.target.closest('.home-cast-card');if(!card)return;const c=characters.find(x=>x.key===card.dataset.key);if(c)openModal(c);};homeCastGrid.addEventListener('click',openHome);homeCastGrid.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openHome(e);}});}
   const modal = $('#modal');
   let lastFocus = null;
   function openModal(c) {
@@ -2618,10 +2639,10 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     row.querySelector('b').textContent = composeTo + ' 앞 — ' + subject;
     row.querySelector('div > span').textContent = '발송 · '+Array.from(body.replace(/\s+/g,' ')).slice(0,40).join('');
     row.dataset.recipient=composeTo;
-    $('.letter-row[data-recipient]').filter(x=>x.dataset.recipient===composeTo).forEach(x=>x.remove());
+    $$('.letter-row[data-recipient]').filter(x=>x.dataset.recipient===composeTo).forEach(x=>x.remove());
     $('#outboxList').prepend(row);
     const count = $('#outCount');
-    count.textContent = String($('[data-mailbox-panel="out"] .letter-row').length);
+    count.textContent = String($$('[data-mailbox-panel="out"] .letter-row').length);
     $('#composeSubject').value = '';
     $('#composeBody').value = '';
     $('#composeBox').classList.remove('open');
