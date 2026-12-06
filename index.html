@@ -1258,6 +1258,21 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   #modal .modal-top{grid-template-columns:minmax(0,1fr)}
   #modal .modal-portrait{margin:44px auto 0}
 }
+</style><style>
+/* Final portrait assets: same square crop on all screens; full portrait in details. */
+.char-card .portrait img,.home-cast-card img{object-fit:cover;object-position:50% 0%}
+#modal .modal-portrait{aspect-ratio:832/1216;background:#e9d8c3}
+#modal .modal-portrait>img{object-fit:contain;object-position:center}
+.command-preview .mail-capture{width:100%;height:auto;max-height:none;object-fit:contain;margin-bottom:12px}
+.annual-overview{display:grid;gap:7px;margin:16px 0 10px}
+.annual-overview article{display:grid;grid-template-columns:32px minmax(145px,0.8fr) minmax(0,1.4fr);align-items:center;gap:10px;padding:12px 15px;background:#fffdf8;border:1px solid var(--line);border-radius:8px}
+.annual-num{color:#926a32;font-size:13px;font-weight:700}
+.annual-overview small,.annual-overview b{display:block;line-height:1.5}
+.annual-overview small{font-size:12px;color:#846449}
+.annual-overview b{font-size:15px;color:#6e1f33}
+.annual-overview p,.annual-note{font-size:14px;line-height:1.65;color:var(--ink-2)}
+.annual-note{margin:10px 0 22px}.annual-detail-heading{font-size:17px;color:#6e1f33;margin:18px 0 10px}
+@media(max-width:600px){.annual-overview article{grid-template-columns:25px minmax(0,1fr);gap:4px 9px;padding:11px}.annual-overview p{grid-column:2;font-size:13px}.annual-note{font-size:13px}}
 </style></head>
 <body class="gate-locked">
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
@@ -1448,7 +1463,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 <div class="world-facts"><div class="wfact"><small>황제</small><b>아우렐리안 4세 · 73세</b><span>건강한 재위 · 최종 지명권</span></div><div class="wfact"><small>당신</small><b>직계 황손녀</b><span>유일한 직계 계승 후보</span></div><div class="wfact"><small>바스티안</small><b>방계 황족 · 36세</b><span>당신의 육촌 · 동등한 후보</span></div><div class="wfact"><small>검증</small><b>열두 달</b><span>정무 · 지방·민생 · 외교·군</span></div></div>
 <div class="events3 compact-world"><article class="evcard"><span class="year">300년 전</span><h3>계승 내전</h3><p>황제의 전속 후계 지명권 확립.</p></article><article class="evcard"><span class="year">70년 전</span><h3>한시법</h3><p>특정 방계의 후보 자격 행사만 70년간 제한. 현재 자연 만료.</p></article><article class="evcard"><span class="year">12년 전</span><h3>유리궁의 밤</h3><p>황제의 자녀와 당신의 부친이 사망한 사고. 조사 종결.</p></article></div>
 <div class="law-box compact-world"><h3>바스티안의 자격</h3><p>한시법 만료와 국정 공적으로 적법한 후보가 되었습니다. 3년 전 접경 수송로 분쟁과 홍수 피해를 조정했지만, 일부 주민의 의견을 충분히 반영하지 못해 손실을 남겼습니다.</p></div>
-<section class="world-chronicle compact-world" id="worldChronicle" aria-label="열두 달의 검증"><h2>열두 달의 검증</h2><p class="world-summary">정무 · 지방·민생 · 외교·군을 중심으로 실제 판단과 행적을 살핍니다.</p><div class="timeline">
+<section class="world-chronicle compact-world" id="worldChronicle" aria-label="열두 달의 검증"><h2>열두 달의 검증</h2><p class="world-summary">정무 · 지방·민생 · 외교·군을 중심으로 실제 판단과 행적을 살핍니다.</p><div class="annual-overview" aria-label="연간 일정 요약"><article><span class="annual-num">01</span><div><small>봄 첫째–둘째달</small><b>개시</b></div><p>검증 선포 · 재상부 공식 안내 · 개막 무도회 · 초도 알현</p></article><article><span class="annual-num">02</span><div><small>봄 셋째–여름 둘째달</small><b>탐색</b></div><p>귀족원 자문 · 여름 수렵제 · 황실 별장 체류</p></article><article><span class="annual-num">03</span><div><small>여름 셋째–가을 둘째달</small><b>입장 표명</b></div><p>지방 순방 · 민생 현안 · 가을 수확제 · 회기 개막 연회</p></article><article><span class="annual-num">04</span><div><small>가을 셋째–겨울 첫째달</small><b>균열</b></div><p>외교·군 현안 · 예산 논의 · 겨울 동지제</p></article><article><span class="annual-num">05</span><div><small>겨울 둘째–셋째달</small><b>심의와 지명</b></div><p>귀족원 최종 심의 · 추대 권고 · 황제의 후계 지명</p></article></div><p class="annual-note">각 계절은 세 달, 총 열두 달입니다. 예정된 행사는 필수 과제가 아니며 실제 참석과 일정은 이야기의 흐름에 따라 달라집니다. 후계 지명 이후에도 일상과 관계를 이어갈 수 있습니다.</p><h3 class="annual-detail-heading">단계별 자세한 일정</h3><div class="timeline">
         <div class="tl-track" role="tablist" aria-label="검증 5단계">
           <button class="tl-node is-active" type="button" role="tab" aria-selected="true" data-stage="1">
             <span class="tl-dot">一</span><b>개시</b><small>봄 첫째–둘째달</small>
@@ -1817,7 +1832,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           </div>
           <p class="aside">정보 열람은 시간을 바꾸지 않습니다</p>
         </div>
-        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button><button class="filter-btn" role="tab" type="button" aria-selected="false" data-command="mail">/서신함</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="mail"><figcaption>서신함 · 수신·발신 및 새 서신 작성</figcaption><div class="mail-command-demo hud" style="padding:16px"><p>교류한 인물에게 편지를 보내고, 수신·발신 기록을 확인합니다.</p><button type="button" class="send-btn" id="openMailboxDemo" style="margin-top:12px">서신함 미리보기 열기</button><p class="hud-note">이 화면은 홈페이지 예시입니다. 실제 채팅에는 영향을 주지 않습니다.</p></div></figure>
+        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button><button class="filter-btn" role="tab" type="button" aria-selected="false" data-command="mail">/서신함</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp?v=20261206" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="mail"><figcaption>서신함 · 수신·발신 및 새 서신 작성</figcaption><img class="mail-capture" loading="lazy" src="./assets/website/20_mail.webp?v=20261206" alt="실제 서신함 JSX 수신함·발신함·새 서신 작성 화면"><div class="mail-command-demo hud" style="padding:16px"><p>교류한 인물에게 편지를 보내고, 수신·발신 기록을 확인합니다.</p><button type="button" class="send-btn" id="openMailboxDemo" style="margin-top:12px">서신함 미리보기 열기</button><p class="hud-note">이 화면은 홈페이지 예시입니다. 실제 채팅에는 영향을 주지 않습니다.</p></div></figure>
       </div>
 
       <div style="margin-top:56px">
@@ -2200,8 +2215,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   ];
 
   // Intro artwork is separate from detailed-profile and SD artwork.
-  const introKeys = new Set(['raizer','lucien','gunter','carden','simon','bastian']);
-  const introImage = c => introKeys.has(c.key) ? './profiles/'+c.key+'.webp' : c.img;
+  const introImage = c => './profiles/'+c.key+'.webp?v=20261206';
   const grid = $('#characterGrid');
   let currentFilter = 'all';
   function charCard(c) {
@@ -2267,7 +2281,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     if (old) old.remove();
     if (c.img) {
       const im = document.createElement('img');
-      im.src = c.img; im.alt = c.name + ' 초상화';
+      im.src = introImage(c); im.alt = c.name + ' 초상화';
       portrait.appendChild(im);
     }
     modal.classList.add('open');
