@@ -143,13 +143,7 @@ p:last-child{margin-bottom:0}
 .navlink.is-active small{color:var(--gold)}
 .navlink.is-active::after{transform:scaleX(1)}
 .head-actions{display:flex;align-items:center;gap:8px;flex:none}
-.bgm-btn{
-  width:38px;height:38px;border-radius:50%;border:1px solid var(--line-strong);
-  background:transparent;color:var(--gold);cursor:pointer;display:grid;place-items:center;
-  transition:background .2s ease,color .2s ease,transform .2s ease;
-}
-.bgm-btn:hover{background:rgba(110,31,51,.06);color:var(--burgundy)}
-.bgm-btn svg{width:15px;height:15px}
+
 .menu-btn{display:none;width:40px;height:38px;border:1px solid var(--line-strong);background:transparent;cursor:pointer;place-items:center}
 .menu-btn span{display:block;width:16px;height:1px;background:var(--burgundy);position:relative}
 .menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0;width:16px;height:1px;background:var(--burgundy)}
@@ -258,23 +252,7 @@ p:last-child{margin-bottom:0}
 .pillar::after{content:"";position:absolute;left:28px;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s ease}
 .pillar:hover::after{width:44px}
 
-.music-card{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;padding:26px 30px;margin-top:28px}
-.music-card.is-empty{display:none}
-.music-left{display:flex;align-items:center;gap:18px;min-width:0}
-.play-btn{
-  width:52px;height:52px;border-radius:50%;border:1px solid var(--line-strong);background:rgba(110,31,51,.05);
-  color:var(--burgundy);display:grid;place-items:center;cursor:pointer;flex:none;transition:.25s ease;
-}
-.play-btn:hover{background:var(--burgundy);color:var(--gold-pale);border-color:var(--burgundy)}
-.play-btn svg{width:16px;height:16px;margin-left:2px}
-.music-meta{min-width:0}
-.music-meta small{display:block;font-size:9.5px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
-.music-meta b{font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);display:block;margin-top:2px}
-.music-meta span{font-size:11.5px;color:var(--ink-3)}
-.wave{display:flex;align-items:center;gap:3px;height:30px;margin-top:6px}
-.wave i{display:block;width:2px;background:rgba(146,106,50,.45);border-radius:2px;height:30%}
-.wave i:nth-child(2n){height:60%}.wave i:nth-child(3n){height:85%}.wave i:nth-child(4n){height:45%}.wave i:nth-child(5n){height:70%}
-.music-note{font-size:11px;color:var(--ink-3);text-align:right;max-width:24ch;line-height:1.7}
+
 
 .world-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:44px}
 .wfact{padding:22px 22px 20px;border:1px solid var(--line);background:var(--paper);position:relative}
@@ -820,8 +798,7 @@ table.gov td:first-child{font-family:var(--serif);font-size:14.5px;color:var(--b
   .fact:first-child{border-top:0}
   .seasons{grid-template-columns:1fr}
   .brand-text small{display:none}
-  .music-card{grid-template-columns:1fr;gap:14px}
-  .music-note{text-align:left;max-width:none}
+
 }
 
 body.gate-locked{overflow:hidden}
@@ -1171,7 +1148,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 .main-visual{border-radius:120px 120px 12px 12px;padding:10px;box-shadow:0 20px 45px -25px #8c4c53;background:#fff7ed}.main-visual .inner{background:var(--gate-art) 80% center/cover no-repeat;border-radius:110px 110px 5px 5px;min-height:360px}.main-visual .crest-large,.main-visual .slot-label,.main-visual .wax{display:none}.main-visual .inner::after{display:none}.main-visual .corner{display:none}
 .btn{border-radius:4px;box-shadow:0 4px 13px #6e1f3317}.btn.ghost{background:#fffaf7}.btn .arrow,.char-more svg{display:none}
 .fact-strip,.section.parchment{background:linear-gradient(180deg,#fffaf7,#f9eeeb)}.section-head h2,.char-hero h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.045em;color:#6e1f33}.section-head p,.char-hero .lead{font-size:16px;line-height:1.85}.chapter{padding:12px 0;border-bottom:1px solid #e2c7b3;margin-bottom:24px}.chapter .ch-num{display:none}.chapter .ch-line{display:none}.chapter .ch-en{font-size:13px;letter-spacing:.13em;color:#97643b}.section-index{font-size:13px}.section-head .aside{font-size:13px}
-.record-index{gap:16px;background:transparent;border:0}.record-card,.char-card,.path,.event-card,.season,.cmd,.city-card,.map-side,.map-stage,.tl-panel,.intro-quote,.prologue,.music-card,.wfact{border:1px solid #e5c9b5;border-radius:12px;background:#fffdfb;box-shadow:var(--shadow)}.record-card{padding:24px}.record-card .r-num{display:none}.record-card .r-en{font-size:12px;color:#9b6d4d}.record-card h3{font-size:21px}.record-card p,.path p,.event-card p,.season-body p,.cmd p,.map-side p,.tl-panel p,.char-line{font-size:16px;line-height:1.8}.record-card .r-go{font-size:13px}.record-card::after{display:none}
+.record-index{gap:16px;background:transparent;border:0}.record-card,.char-card,.path,.event-card,.season,.cmd,.city-card,.map-side,.map-stage,.tl-panel,.intro-quote,.prologue,.wfact{border:1px solid #e5c9b5;border-radius:12px;background:#fffdfb;box-shadow:var(--shadow)}.record-card{padding:24px}.record-card .r-num{display:none}.record-card .r-en{font-size:12px;color:#9b6d4d}.record-card h3{font-size:21px}.record-card p,.path p,.event-card p,.season-body p,.cmd p,.map-side p,.tl-panel p,.char-line{font-size:16px;line-height:1.8}.record-card .r-go{font-size:13px}.record-card::after{display:none}
 .prologue{background:linear-gradient(120deg,#fffaf6,#f7e5e5);border-left:3px solid #b77c87}.prologue p{font-size:16px}.seal-mark{box-shadow:none}.world-facts .wfact{background:linear-gradient(150deg,#fffaf6,#fff)}.law-box{border-radius:15px;background:linear-gradient(135deg,#6b233a,#823a51);box-shadow:0 16px 34px -24px #6b233a}.law-item span{font-size:15px}.law-item small,.law-note{font-size:13px}.law-box .law-sub{font-size:15px}
 .filter-btn,.map-tab{border-radius:20px;font-size:14px;padding:9px 17px}.char-card .portrait{aspect-ratio:1/1;background:radial-gradient(ellipse,#fff8f5,#f2dce1);border-radius:12px 12px 0 0}.char-card .portrait img,.modal-portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}.portrait:has(img) .mono,.portrait:has(img) .slot-label,.modal-portrait:has(img) .mono,.modal-portrait:has(img) .slot-label{display:none}.portrait:has(img)::after{display:none}.char-card .card-seal{display:none}.char-role,.char-age,.char-more,.char-name small{font-size:13px;letter-spacing:0}.char-name{font-size:24px}.portrait .group-chip{font-size:12px;border-radius:20px;background:#fff9f4}.modal-dialog,.modal-card{border-radius:14px}.modal-portrait{background:radial-gradient(ellipse,#fff8f5,#f2dce1)}.modal-portrait .modal-seal{display:none}.modal-body .detail span,.detail span{font-size:15px}
 .tl-track{gap:10px}.tl-node b{font-size:16px}.tl-node small{font-size:12px}.tl-panel::before{border-radius:12px 0 0 12px;background:#b77782}.tl-panel .period,.tl-panel .stage-kicker{font-size:14px}.event-card .when,.season-body small{font-size:12px}.season-art{height:145px}.season-body h3{font-size:21px}
@@ -1354,9 +1331,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       <button class="navlink" type="button" data-tab="guide"><small>GUIDE</small><span>플레이 가이드</span></button>
     </nav>
     <div class="head-actions">
-      <button class="bgm-btn" id="bgmBtn" type="button" aria-label="테마 음악 안내">
-        <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6 2.2v8.1a2.2 2.2 0 1 1-1.2-2V3.9l7-1.7v7.3a2.2 2.2 0 1 1-1.2-2V1z"/></svg>
-      </button>
+      
       <button class="menu-btn" id="menuBtn" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileMenu"><span></span></button>
     </div>
   </div>
@@ -1389,7 +1364,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       <div>
         <h1>왕관을 탐낼 권리<span class="hero-sub">THE RIGHT TO COVET THE CROWN</span></h1>
         <p class="tagline">왕관은 둘을 허락하지 않는다.</p>
-        <dl class="succession-summary"><div><dt>두 후보</dt><dd>직계 황손녀인 당신과 방계 황족 바스티안.</dd></div><div><dt>검증 기간</dt><dd>봄부터 겨울까지 열두 달. 후계자는 황제가 지명합니다.</dd></div></dl><div class="hero-actions">
+        <dl class="succession-summary"><div><dt>두 후보</dt><dd>직계 황손인 당신과 방계 황족 바스티안.</dd></div><div><dt>검증 기간</dt><dd>봄부터 겨울까지 열두 달. 후계자는 황제가 지명합니다.</dd></div></dl><div class="hero-actions">
           <button class="btn" type="button" data-tab="characters">궁정의 인물들 <span class="arrow">→</span></button>
           <button class="btn ghost" type="button" data-tab="world">제국 둘러보기</button>
           
@@ -1404,23 +1379,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
     </div>
   </div>
 
-  <div class="shell">
-    <div class="music-card frame">
-      <div class="music-left">
-        <button class="play-btn" id="themePlay" type="button" aria-label="테마 음악 재생">
-          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.4v11.2l9.4-5.6z"/></svg>
-        </button>
-        <div class="music-meta">
-          <small>Imperial Theme</small>
-          <b>왕관을 탐낼 권리 · 메인 테마</b>
-          <span id="themeState">재생 버튼을 눌러 주세요</span>
-          <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        </div>
-      </div>
-      
-      <audio id="themeAudio" preload="none"></audio>
-    </div>
-  </div>
+  
 
   <section class="home-cast" aria-labelledby="homeCastTitle">
     <div class="shell">
@@ -1480,10 +1439,10 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
 </section>
 <section class="panel" id="panel-world"><div class="section"><div class="shell">
 <div class="section-head"><div><h2>아스테리온 제국</h2></div></div>
-<div class="world-facts"><div class="wfact"><small>황제</small><b>아우렐리안 4세 · 73세</b><span>건강한 재위 · 최종 지명권</span></div><div class="wfact"><small>당신</small><b>직계 황손녀</b><span>유일한 직계 계승 후보</span></div><div class="wfact"><small>바스티안</small><b>방계 황족 · 36세</b><span>당신의 육촌 · 동등한 후보</span></div><div class="wfact"><small>검증</small><b>열두 달</b><span>정무 · 지방·민생 · 외교·군</span></div></div>
+<div class="world-facts"><div class="wfact"><small>황제</small><b>아우렐리안 4세 · 73세</b><span>건강한 재위 · 최종 지명권</span></div><div class="wfact"><small>당신</small><b>직계 황손</b><span>유일한 직계 계승 후보</span></div><div class="wfact"><small>바스티안</small><b>방계 황족 · 36세</b><span>당신의 육촌 · 동등한 후보</span></div><div class="wfact"><small>검증</small><b>열두 달</b><span>정무 · 지방·민생 · 외교·군</span></div></div>
 <div class="events3 compact-world"><article class="evcard"><span class="year">300년 전</span><h3>계승 내전</h3><p>황제의 전속 후계 지명권 확립.</p></article><article class="evcard"><span class="year">70년 전</span><h3>한시법</h3><p>특정 방계의 후보 자격 행사만 70년간 제한. 현재 자연 만료.</p></article><article class="evcard"><span class="year">12년 전</span><h3>유리궁의 밤</h3><p>황제의 자녀와 당신의 부친이 사망한 사고. 조사 종결.</p></article></div>
 <div class="law-box compact-world"><h3>바스티안의 자격</h3><p>한시법 만료와 국정 공적으로 적법한 후보가 되었습니다. 3년 전 접경 수송로 분쟁과 홍수 피해를 조정했지만, 일부 주민의 의견을 충분히 반영하지 못해 손실을 남겼습니다.</p></div>
-<section class="world-chronicle compact-world" id="worldChronicle" aria-label="열두 달의 검증"><h2>열두 달의 검증</h2><p class="world-summary">정무 · 지방·민생 · 외교·군을 중심으로 실제 판단과 행적을 살핍니다.</p><div class="annual-overview" aria-label="연간 일정 요약"><article><span class="annual-num">01</span><div><small>봄 첫째–둘째달</small><b>개시</b></div><p>첫째달 1일 · 검증 선포<br>첫째달 4일 오전 · 재상부 공식 안내<br>첫째달 11~14일 · 개막 무도회<br>둘째달 · 초도 알현</p></article><article><span class="annual-num">02</span><div><small>봄 셋째–여름 둘째달</small><b>탐색</b></div><p>귀족원 자문 · 여름 수렵제 · 황실 별장 체류</p></article><article><span class="annual-num">03</span><div><small>여름 셋째–가을 둘째달</small><b>입장 표명</b></div><p>지방 순방 · 민생 현안 · 가을 수확제 · 회기 개막 연회</p></article><article><span class="annual-num">04</span><div><small>가을 셋째–겨울 첫째달</small><b>균열</b></div><p>외교·군 현안 · 예산 논의 · 겨울 동지제</p></article><article><span class="annual-num">05</span><div><small>겨울 둘째–셋째달</small><b>심의와 지명</b></div><p>귀족원 최종 심의 · 추대 권고<br>겨울 셋째달 · 황제의 후계 지명(통상 일정)</p></article></div><p class="annual-note">각 계절은 세 달, 총 열두 달이며 한 달은 30일입니다. 날짜가 확정된 일정을 제외한 공식 행사는 예정된 기간 내에서 이야기의 흐름에 따라 구체적인 날짜가 결정됩니다. 예정된 일정은 황실 기록첩에서 확인할 수 있습니다. 모든 행사에 참석해야 하는 것은 아니며, 후계 지명 이후에도 일상과 관계를 이어갈 수 있습니다.</p><h3 class="annual-detail-heading">단계별 자세한 일정</h3><div class="timeline">
+<section class="world-chronicle compact-world" id="worldChronicle" aria-label="열두 달의 검증"><h2>열두 달의 검증</h2><p class="world-summary">정무 · 지방·민생 · 외교·군을 중심으로 실제 판단과 행적을 살핍니다.</p><div class="annual-overview" aria-label="연간 일정 요약"><article><span class="annual-num">01</span><div><small>봄 첫째–둘째달</small><b>개시</b></div><p>첫째달 1일 · 검증 선포<br>첫째달 4일 오전 · 재상부 공식 안내<br>첫째달 11~14일 · 개막 무도회<br>둘째달 · 초도 알현</p></article><article><span class="annual-num">02</span><div><small>봄 셋째–여름 둘째달</small><b>탐색</b></div><p>귀족원 자문 · 여름 수렵제 · 황실 별장 체류</p></article><article><span class="annual-num">03</span><div><small>여름 셋째–가을 둘째달</small><b>입장 표명</b></div><p>지방 순방 · 민생 현안 · 가을 수확제 · 회기 개막 연회</p></article><article><span class="annual-num">04</span><div><small>가을 셋째–겨울 첫째달</small><b>균열</b></div><p>외교·군 현안 · 예산 논의 · 겨울 동지제</p></article><article><span class="annual-num">05</span><div><small>겨울 둘째–셋째달</small><b>심의와 지명</b></div><p>귀족원 최종 심의 · 추대 권고<br>겨울 셋째달 · 황제의 후계 지명(통상 일정)</p></article></div><p class="annual-note">각 계절은 세 달, 총 열두 달이며 한 달은 30일입니다. 날짜가 확정된 일정을 제외한 공식 행사는 예정된 기간 내에서 이야기의 흐름에 따라 구체적인 날짜가 결정됩니다. 예정된 일정은 황실 안내의 궁정 길잡이에서 확인할 수 있습니다. 모든 행사에 참석해야 하는 것은 아니며, 후계 지명 이후에도 일상과 관계를 이어갈 수 있습니다.</p><h3 class="annual-detail-heading">단계별 자세한 일정</h3><div class="timeline">
         <div class="tl-track" role="tablist" aria-label="검증 5단계">
           <button class="tl-node is-active" type="button" role="tab" aria-selected="true" data-stage="1">
             <span class="tl-dot">一</span><b>개시</b><small>봄 첫째–둘째달</small>
@@ -1594,7 +1553,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <div class="player-banner reveal">
           <span class="pb-mark" aria-hidden="true">YOU</span>
           <div>
-            <b>당신 — 아우렐리안 4세의 유일한 직계 황손녀</b>
+            <b>당신 — 아우렐리안 4세의 유일한 직계 황손</b>
             <p>이름·외모·성격·개인사는 자유롭게 설정할 수 있습니다.</p>
           </div>
         </div>
@@ -1622,7 +1581,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
           <h2>당신이 걸어갈 땅</h2>
           <p>지도에서 지역과 장소를 선택해 제국을 둘러보세요.</p>
         </div>
-        <p class="aside">/지도 · 이동 요청</p>
+        <p class="aside">황실 안내 · 제국 지도</p>
       </div>
 
       <div class="map-tabs" role="tablist" aria-label="지도 종류"><button class="map-tab is-active" type="button" data-map="empire" role="tab" aria-selected="true">제국 전체</button><button class="map-tab" type="button" data-map="palace" role="tab" aria-selected="false">황궁</button><button class="map-tab" type="button" data-map="city" role="tab" aria-selected="false">수도 시가지</button><button class="map-tab" type="button" data-map="north" role="tab" aria-selected="false">북부 지역</button><button class="map-tab" type="button" data-map="west" role="tab" aria-selected="false">서부 지역</button><button class="map-tab" type="button" data-map="east" role="tab" aria-selected="false">동부 지역</button><button class="map-tab" type="button" data-map="south" role="tab" aria-selected="false">남부 지역</button></div>
@@ -1630,7 +1589,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <div class="map-stage" id="mapStage"><div class="illustrated-map" id="mapIllustration"><img id="atlasArt" src="./assets/maps/empire.webp" alt="아스테리온 제국 전체 지도"><div id="mapMarkers"></div></div><p class="map-caption" id="mapCaption">아스테리온 제국</p></div>
         <aside class="map-side" id="mapSide" aria-live="polite"></aside>
       </div>
-      <p class="map-note">실제 플레이에서는 /지도 명령어로 이동을 요청할 수 있습니다.</p>
+      <p class="map-note">실제 플레이에서는 하단 황실 안내의 제국 지도에서 장소를 선택하고 이동을 요청할 수 있습니다. 이 홈페이지의 지도는 세계관 열람용입니다.</p>
     </div>
   </div>
 </section>
@@ -1642,9 +1601,9 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <div>
           <p class="eyebrow">The Player's Handbook <span class="dot"></span> 기록첩 사용 안내</p>
           <h2>당신의 기록첩</h2>
-          <p>현재 상황을 간결히 보여 주는 상단 정보창과, 필요할 때 펼쳐 보는 하단 황실 기록첩. 이 두 가지가 당신의 시야가 됩니다.</p>
+          <p>상단 정보창과 왕관의 논평, 하단의 황실 기록첩과 황실 안내로 궁정 생활을 살펴보세요.</p>
         </div>
-        <p class="aside">인연 · 약속 · 서신 · 궁정</p>
+        <p class="aside">기록첩 · 궁정 길잡이 · 제국 지도</p>
       </div>
 
       
@@ -1655,7 +1614,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
               <span class="hud-chip"><b>계절</b> 여름 첫째달 12일 · 오후 4:30</span>
               <span class="hud-chip"><b>장소</b> 황궁 · 호수 정원</span>
               <span class="hud-chip"><b>검증</b> 2단계 · 탐색</span>
-              <span class="hud-chip"><b>동석</b> 카르덴 · 지몬</span>
+              <span class="hud-chip"><b>동석</b> 카르덴 · 지몬</span><div style="flex-basis:100%;border-top:1px solid var(--line);padding-top:8px;color:var(--burgundy);font-size:13px"><b>♛ 왕관의 논평</b> · 꽃도 좋지만 짐만큼 빛나지는 않는구나!</div>
             </div>
             <div class="hud-tabs" role="tablist" aria-label="황실 기록첩">
               <button class="hud-tab is-active" type="button" data-hud="bond" role="tab" aria-selected="true">인연</button>
@@ -1782,7 +1741,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                     <span class="letter-seal letter-portrait"><img src="./portraits/raizer.webp" alt=""></span>
                     <div><b>재상부 — 귀족원 자문 일정</b><span>업무 서신 · 여름 둘째달</span></div>
                     <span class="letter-time">확인</span>
-                  </div><div class="letter-preview hidden"><p>황손녀 전하, 귀족원 자문 일정을 안내드립니다.</p><img alt="" src="./assets/images/seals/seal_raizer.webp?v=2"></div>
+                  </div><div class="letter-preview hidden"><p>전하, 귀족원 자문 일정을 안내드립니다.</p><img alt="" src="./assets/images/seals/seal_raizer.webp?v=2"></div>
                   
                 </div>
                 <div data-mailbox-panel="out" class="hidden">
@@ -1805,7 +1764,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                 <div class="court-grid">
                   <div class="court-block">
                     <h5>계승 현황</h5>
-                    <p>직계 황손녀와 바스티안, 두 후보의 자격이 모두 확인됨. 검증 2단계 진행 중.</p>
+                    <p>직계 황손와 바스티안, 두 후보의 자격이 모두 확인됨. 검증 2단계 진행 중.</p>
                     <div class="tags"><span class="tag ok">확인</span></div>
                   </div>
                   <div class="court-block">
@@ -1820,7 +1779,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
                   </div>
                   <div class="court-block">
                     <h5>사교계 풍문</h5>
-                    <p>“저녁 한 끼로 황손녀를 설득하려 했다”는 이야기가 회랑에 돌고 있음.</p>
+                    <p>“저녁 한 끼로 전하를 설득하려 했다”는 이야기가 회랑에 돌고 있음.</p>
                     <div class="tags"><span class="tag doubt">의심</span></div>
                   </div>
                   <div class="court-block">
@@ -1837,22 +1796,23 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
               </div>
             </div>
           </div>
-          <div class="hud-caption"><span>황실 기록첩 미리보기</span><b>황실 기록첩 · 접이식</b></div>
+          <div class="hud-caption"><span>황실 기록첩 미리보기</span><b>황실 기록첩 · 접이식</b></div><details class="hud" style="margin-top:8px;padding:12px"><summary style="cursor:pointer;font-weight:700;color:var(--burgundy)">❦ 황실 안내</summary><div style="padding-top:10px"><p><b>궁정 길잡이</b> · 현재 검증 단계, 주요 일정 및 계승 절차</p><p><b>제국 지도</b> · 장소, 조우 가능 인물, 동행 제안 및 이동 확인</p><p class="hud-note">열람과 선택만으로는 RP가 진행되지 않습니다.</p></div></details>
         </div>
 
         <aside class="guide-aside reveal"><h3>황실 기록첩</h3><p>주연 6인만 안면 → 교류 → 신뢰 → 자각 → 교제 단계가 표시됩니다. 그 밖의 인연은 실제 관계만 기록합니다.</p><ul class="mini-list"><li><b>인연</b><span>관계 확인 · 새 서신 작성</span></li><li><b>약속</b><span>미이행 약속과 초대</span></li><li><b>서신</b><span>수신함 · 발신함 · 답신</span></li><li><b>궁정</b><span>계승 현황 · 소식 · 풍문 · 사건</span></li></ul></aside>
       </div>
 
+      <section class="mail-guide compact-world"><h2>황실 안내</h2><p>궁정 길잡이에서 검증 단계와 주요 일정, 계승 절차를 확인합니다. 제국 지도에서는 평소 활동 범위에 따른 조우 가능 인물을 살펴보고 현재 동석 인물에게 동행을 제안할 수 있습니다. 수락한 인물만 동행하며, 모두 거절하면 혼자 이동합니다. 이동은 최종 전송 시에만 요청됩니다.</p><p>조우 정보는 실제 위치나 만남을 보장하지 않습니다. 현재 동석 인물은 조우 목록에서 제외됩니다.</p><details style="margin-top:12px"><summary style="cursor:pointer;color:var(--burgundy)">화면 예시 보기</summary><figure class="command-preview"><figcaption>궁정 길잡이</figcaption><img loading="lazy" src="./assets/website/17_guide_v6.webp" alt="궁정 길잡이와 계승 절차 화면" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><p hidden class="hud-note">최신 화면 이미지 준비 중</p></figure><figure class="command-preview"><figcaption>지도 · 조우와 동행</figcaption><img loading="lazy" src="./assets/website/10_empire_map_v6.webp" alt="지도 장소 선택 및 동행 화면" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><p hidden class="hud-note">최신 화면 이미지 준비 중</p></figure><figure class="command-preview"><figcaption>이동 요청 확인</figcaption><img loading="lazy" src="./assets/website/21_travel_confirm.webp" alt="이동 요청 확인 팝업" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><p hidden class="hud-note">최신 화면 이미지 준비 중</p></figure></details></section>
       <section class="mail-guide compact-world"><h2>서신</h2><p>교류한 인물에게 인연 탭 또는 /서신함에서 편지를 보낼 수 있습니다. 기록첩에는 인물별 최근 수신 2건, 발신 1건의 제목과 요약을 표시합니다. 발송·전달·회신·종결은 별개이며, 답신이 반드시 오는 것은 아닙니다.</p></section>
 <div style="margin-top:56px">
         <div class="section-head" style="margin-bottom:22px">
           <div>
             <p class="eyebrow">Commands <span class="dot"></span> 부가 명령어</p>
-            <h2 style="font-size:clamp(23px,2.8vw,29px)">망설여질 때 여는 다섯 개의 문</h2>
+            <h2 style="font-size:clamp(23px,2.8vw,29px)">필요할 때 여는 두 가지 명령어</h2>
           </div>
           <p class="aside">정보 열람은 시간을 바꾸지 않습니다</p>
         </div>
-        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="map">/지도</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="guide">/검증안내</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="outlook">/판세</button><button class="filter-btn " role="tab" type="button" aria-selected="false" data-command="law">/계승절차</button><button class="filter-btn" role="tab" type="button" aria-selected="false" data-command="mail">/서신함</button></div><figure class="command-preview " data-command-panel="map"><figcaption>제국 지도</figcaption><img loading="lazy" src="./assets/website/10_empire_map.webp" alt="/지도 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="guide"><figcaption>현재 가능한 활동</figcaption><img loading="lazy" src="./assets/website/17_guide.webp" alt="/검증안내 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="outlook"><figcaption>계승 판세</figcaption><img loading="lazy" src="./assets/website/18_outlook.webp?v=20261206" alt="/판세 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="law"><figcaption>황위 계승법</figcaption><img loading="lazy" src="./assets/website/19_law.webp" alt="/계승절차 실행 화면"></figure><figure class="command-preview hidden" data-command-panel="mail"><figcaption>서신함 · 수신·발신 및 새 서신 작성</figcaption><img class="mail-capture" loading="lazy" src="./assets/website/20_mail.webp?v=20261206" alt="실제 서신함 JSX 수신함·발신함·새 서신 작성 화면"><div class="mail-command-demo hud" style="padding:16px"><p>교류한 인물에게 편지를 보내고, 수신·발신 기록을 확인합니다.</p><button type="button" class="send-btn" id="openMailboxDemo" style="margin-top:12px">서신함 미리보기 열기</button><p class="hud-note">이 화면은 홈페이지 예시입니다. 실제 채팅에는 영향을 주지 않습니다.</p></div></figure>
+        <div class="command-tabs" role="tablist" aria-label="명령어 예시"><button class="filter-btn is-active" role="tab" type="button" aria-selected="true" data-command="outlook">/판세</button><button class="filter-btn" role="tab" type="button" aria-selected="false" data-command="mail">/서신함</button></div><figure class="command-preview" data-command-panel="outlook"><figcaption>황실 정세 · 맞춤형 이야기 추천</figcaption><p>두 후보의 현황, 궁정의 움직임과 쟁점, 현재 상황에 어울리는 이야기를 확인합니다.</p><img loading="lazy" src="./assets/website/18_outlook_v6.webp" alt="판세 및 맞춤형 이야기 추천 화면" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><p hidden class="hud-note">최신 화면 이미지 준비 중</p></figure><figure class="command-preview hidden" data-command-panel="mail"><figcaption>서신함 · 수신·발신 및 새 서신 작성</figcaption><img class="mail-capture" loading="lazy" src="./assets/website/20_mail.webp?v=20261206" alt="실제 서신함 JSX 수신함·발신함·새 서신 작성 화면"><div class="mail-command-demo hud" style="padding:16px"><p>교류한 인물에게 편지를 보내고, 수신·발신 기록을 확인합니다.</p><button type="button" class="send-btn" id="openMailboxDemo" style="margin-top:12px">서신함 미리보기 열기</button><p class="hud-note">이 화면은 홈페이지 예시입니다. 실제 채팅에는 영향을 주지 않습니다.</p></div></figure>
       </div>
 
       <div style="margin-top:56px">
@@ -2397,7 +2357,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       people: ['아우렐리안 4세 · 라이제르 · 카르덴']
     },
     residence: {
-      eyebrow: 'Your Residence', name: '황손녀의 거처', sub: 'PRIVATE WING',
+      eyebrow: 'Your Residence', name: '나의 거처', sub: 'PRIVATE WING',
       desc: '당신의 사적인 공간. 초대와 방문은 별개의 허가이며, 이곳에서의 대화는 궁정의 공적 기록과 구분됩니다.',
       places: ['당신의 응접실', '서재', '작은 정원', '시녀실'],
       people: ['배정된 시녀와 시종 · 마르타의 관리 아래']
@@ -2447,14 +2407,14 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   };
 
   const mapTitles = {"empire": "제국 전체", "palace": "황궁", "city": "수도 시가지", "north": "북부 지역", "west": "서부 지역", "east": "동부 지역", "south": "남부 지역"};
-  const mapPlaces = {"palace": [["throne", "황극전", 50, 16], ["council", "귀족원 본회의장", 22, 18], ["waiting", "귀족원 본회의장 앞 대기실", 22, 27], ["chancery", "재상부", 22, 36], ["diplomacy", "외교원 청사", 78, 24], ["magic", "마법원 청사", 78, 35], ["residence", "황손녀의 거처", 19, 49], ["gallery", "겨울 회랑", 50, 45], ["archive", "황실 문서고", 81, 50], ["law", "법제관실", 81, 59], ["medical", "황실 의료국", 21, 72], ["greenhouse", "약초 온실", 21, 83], ["garden", "호수 정원", 50, 82], ["training", "근위대 훈련장", 80, 77]], "city": [["river", "강변 시장", 27, 27], ["theatre", "극장가", 73, 27], ["bookshop", "서점 골목", 25, 77], ["foreign", "외국인 거리", 76, 77]], "north": [["n_castle", "북부대공성", 51, 24], ["n_market", "북부 시장", 23, 47], ["n_road", "접경 수송로", 76, 47], ["n_forest", "북부 수렵지", 24, 78], ["n_lake", "북부 호수", 78, 80]], "west": [["w_castle", "서부 공작성", 52, 23], ["w_market", "운하 시장", 23, 47], ["w_hall", "서부 행정구역", 77, 47], ["w_vineyard", "서부 포도원", 25, 78], ["w_trade", "서부 교역소", 77, 77]], "east": [["e_town", "해안 도시", 53, 23], ["e_market", "항구 시장", 24, 47], ["e_port", "동부 등대", 78, 43], ["e_garden", "해안 정원", 25, 78], ["e_wharf", "동부 무역항", 77, 80]], "south": [["s_estate", "전원 영지", 52, 24], ["s_market", "마을 광장", 24, 47], ["s_field", "남부 농경지", 78, 47], ["s_orchard", "남부 과수원", 24, 78], ["s_inn", "강변 여관", 76, 77]]};
+  const mapPlaces = {"palace": [["throne", "황극전", 50, 16], ["council", "귀족원 본회의장", 22, 18], ["waiting", "귀족원 본회의장 앞 대기실", 22, 27], ["chancery", "재상부", 22, 36], ["diplomacy", "외교원 청사", 78, 24], ["magic", "마법원 청사", 78, 35], ["residence", "나의 거처", 19, 49], ["gallery", "겨울 회랑", 50, 45], ["archive", "황실 문서고", 81, 50], ["law", "법제관실", 81, 59], ["medical", "황실 의료국", 21, 72], ["greenhouse", "약초 온실", 21, 83], ["garden", "호수 정원", 50, 82], ["training", "근위대 훈련장", 80, 77]], "city": [["river", "강변 시장", 27, 27], ["theatre", "극장가", 73, 27], ["bookshop", "서점 골목", 25, 77], ["foreign", "외국인 거리", 76, 77]], "north": [["n_castle", "북부대공성", 51, 24], ["n_market", "북부 시장", 23, 47], ["n_road", "접경 수송로", 76, 47], ["n_forest", "북부 수렵지", 24, 78], ["n_lake", "북부 호수", 78, 80]], "west": [["w_castle", "서부 공작성", 52, 23], ["w_market", "운하 시장", 23, 47], ["w_hall", "서부 행정구역", 77, 47], ["w_vineyard", "서부 포도원", 25, 78], ["w_trade", "서부 교역소", 77, 77]], "east": [["e_town", "해안 도시", 53, 23], ["e_market", "항구 시장", 24, 47], ["e_port", "동부 등대", 78, 43], ["e_garden", "해안 정원", 25, 78], ["e_wharf", "동부 무역항", 77, 80]], "south": [["s_estate", "전원 영지", 52, 24], ["s_market", "마을 광장", 24, 47], ["s_field", "남부 농경지", 78, 47], ["s_orchard", "남부 과수원", 24, 78], ["s_inn", "강변 여관", 76, 77]]};
   const empireRegions = [
     ['north','북부 지역',54,22],['west','서부 지역',20,48],
     ['palace','중앙 지역',50,49],['east','동부 지역',81,49],
     ['south','남부 지역',51,79]
   ];
   const palaceGroups = {throne:'throne',council:'council',waiting:'council',chancery:'council',diplomacy:'foreign',magic:'foreign',residence:'residence',gallery:'corridor',archive:'law',law:'law',medical:'medical',greenhouse:'medical',garden:'garden',training:'training'};
-  const palaceShort = {council:'귀족원',waiting:'대기실',diplomacy:'외교원',magic:'마법원',residence:'황손녀 거처',gallery:'겨울 회랑',archive:'문서고',medical:'의료국',greenhouse:'약초 온실',training:'훈련장'};
+  const palaceShort = {council:'귀족원',waiting:'대기실',diplomacy:'외교원',magic:'마법원',residence:'나의 거처',gallery:'겨울 회랑',archive:'문서고',medical:'의료국',greenhouse:'약초 온실',training:'훈련장'};
   const placeArt = {throne:'imperial_throne_hall',waiting:'council_anteroom',chancery:'chancery_office',diplomacy:'diplomatic_office',magic:'magic_institute',residence:'princess_salon',gallery:'winter_gallery',archive:'imperial_archive',medical:'medical_bureau',greenhouse:'herb_greenhouse',garden:'lake_garden',training:'carden_training_yard'};
   const cityInfo = {
     river:{desc:'상인과 장사꾼의 이야기가 모이는 강변 시장.',people:['상인 · 수도 주민']},
@@ -2510,46 +2470,6 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
       });
       $$('.hud-panel').forEach(p => p.classList.toggle('is-active', p.dataset.hudPanel === key));
     });
-  });
-
-
-  const audio = $('#themeAudio');
-  const themeState = $('#themeState');
-  // 음원(src)이 연결되기 전에는 테마 음악 UI를 숨깁니다. audio에 src를 넣으면 자동으로 나타납니다.
-  if (!audio.getAttribute('src')) {
-    const musicCard = $('.music-card');
-    if (musicCard) musicCard.classList.add('is-empty');
-    const bgmBtn = $('#bgmBtn');
-    if (bgmBtn) bgmBtn.style.display = 'none';
-  }
-  async function toggleTheme() {
-    if (!audio.getAttribute('src')) {
-      themeState.textContent = '테마 음악 준비 중';
-      toast('테마 음악은 아직 준비 중입니다.');
-      return;
-    }
-    try {
-      if (audio.paused) {
-        audio.volume = 0.35;
-        await audio.play();
-        themeState.textContent = '재생 중 · 언제든 다시 눌러 멈출 수 있습니다';
-      } else {
-        audio.pause();
-        themeState.textContent = '일시 정지';
-      }
-    } catch (err) {
-      themeState.textContent = '음원을 재생할 수 없습니다';
-      toast('음원을 재생할 수 없습니다. 파일 경로와 형식을 확인해 주세요.');
-    }
-  }
-  $('#themePlay').addEventListener('click', toggleTheme);
-  $('#bgmBtn').addEventListener('click', function () {
-    if (!$('#panel-home').classList.contains('is-active')) goTab('home');
-    setTimeout(function () {
-      const card = $('.music-card');
-      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      toggleTheme();
-    }, 220);
   });
 
 
