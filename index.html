@@ -1580,7 +1580,7 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
         <div>
           <p class="eyebrow">Atlas of the Empire <span class="dot"></span> 제국 지도</p>
           <h2>당신이 걸어갈 땅</h2>
-          <p>지도에서 지역과 장소를 선택해 제국을 둘러보세요.</p>
+          <p>본편과 동일한 주요 장소 마커를 선택해 제국을 둘러보세요.</p>
         </div>
         <p class="aside">황실 안내 · 제국 지도</p>
       </div>
@@ -2409,15 +2409,15 @@ body::before{background:radial-gradient(ellipse at 6% 0%,#f6dce1 0,transparent 3
   };
 
   const mapTitles = {"empire": "제국 전체", "palace": "황궁", "city": "수도 시가지", "north": "북부 지역", "west": "서부 지역", "east": "동부 지역", "south": "남부 지역"};
-  const mapPlaces = {"palace": [["throne", "황극전", 50, 16], ["council", "귀족원 본회의장", 22, 18], ["waiting", "귀족원 본회의장 앞 대기실", 22, 27], ["chancery", "재상부", 22, 36], ["diplomacy", "외교원 청사", 78, 24], ["magic", "마법원 청사", 78, 35], ["residence", "나의 거처", 19, 49], ["gallery", "겨울 회랑", 50, 45], ["archive", "황실 문서고", 81, 50], ["law", "법제관실", 81, 59], ["medical", "황실 의료국", 21, 72], ["greenhouse", "약초 온실", 21, 83], ["garden", "호수 정원", 50, 82], ["training", "근위대 훈련장", 80, 77]], "city": [["river", "강변 시장", 27, 27], ["theatre", "극장가", 73, 27], ["bookshop", "서점 골목", 25, 77], ["foreign", "외국인 거리", 76, 77]], "north": [["n_castle", "북부대공성", 51, 24], ["n_market", "북부 시장", 23, 47], ["n_road", "접경 수송로", 76, 47], ["n_forest", "북부 수렵지", 24, 78], ["n_lake", "북부 호수", 78, 80]], "west": [["w_castle", "서부 공작성", 52, 23], ["w_market", "운하 시장", 23, 47], ["w_hall", "서부 행정구역", 77, 47], ["w_vineyard", "서부 포도원", 25, 78], ["w_trade", "서부 교역소", 77, 77]], "east": [["e_town", "해안 도시", 53, 23], ["e_market", "항구 시장", 24, 47], ["e_port", "동부 등대", 78, 43], ["e_garden", "해안 정원", 25, 78], ["e_wharf", "동부 무역항", 77, 80]], "south": [["s_estate", "전원 영지", 52, 24], ["s_market", "마을 광장", 24, 47], ["s_field", "남부 농경지", 78, 47], ["s_orchard", "남부 과수원", 24, 78], ["s_inn", "강변 여관", 76, 77]]};
+  const mapPlaces = {"palace":[["throne","황극전",50,16],["council","귀족원·재상부",22,27],["residence","나의 거처",19,49],["institutions","외교원·마법원",77,29],["archive","황실 문서고",79,54],["medical","황실 의료국",21,77],["garden","황실 정원",50,79],["training","근위대 훈련장",80,79]],"city":[["river","강변 시장",27,27],["theatre","극장가",73,27],["bookshop","서점 골목",25,77],["foreign","외국인 거리",76,77]],"north":[["n_castle","북부대공성",51,24],["n_road","접경 수송로",76,47],["n_forest","북부 수렵지",24,78]],"west":[["w_castle","서부 공작성",52,23],["w_market","운하 시장",23,47],["w_vineyard","서부 포도원",25,78]],"east":[["e_town","해안 도시",53,23],["e_garden","해안 정원",25,78],["e_wharf","동부 무역항",77,80]],"south":[["s_estate","전원 영지",52,24],["s_market","마을 광장",24,47],["s_orchard","남부 과수원",24,78]]};
   const empireRegions = [
     ['north','북부 지역',54,22],['west','서부 지역',20,48],
     ['palace','중앙 지역',50,49],['east','동부 지역',81,49],
     ['south','남부 지역',51,79]
   ];
-  const palaceGroups = {throne:'throne',council:'council',waiting:'council',chancery:'council',diplomacy:'foreign',magic:'foreign',residence:'residence',gallery:'corridor',archive:'law',law:'law',medical:'medical',greenhouse:'medical',garden:'garden',training:'training'};
-  const palaceShort = {council:'귀족원',waiting:'대기실',diplomacy:'외교원',magic:'마법원',residence:'나의 거처',gallery:'겨울 회랑',archive:'문서고',medical:'의료국',greenhouse:'약초 온실',training:'훈련장'};
-  const placeArt = {throne:'imperial_throne_hall',waiting:'council_anteroom',chancery:'chancery_office',diplomacy:'diplomatic_office',magic:'magic_institute',residence:'princess_salon',gallery:'winter_gallery',archive:'imperial_archive',medical:'medical_bureau',greenhouse:'herb_greenhouse',garden:'lake_garden',training:'carden_training_yard'};
+  const palaceGroups = {throne:'throne',council:'council',residence:'residence',institutions:'foreign',archive:'law',medical:'medical',garden:'garden',training:'training'};
+  const palaceShort = {};
+  const placeArt = {institutions:'diplomatic_office',throne:'imperial_throne_hall',waiting:'council_anteroom',chancery:'chancery_office',diplomacy:'diplomatic_office',magic:'magic_institute',residence:'princess_salon',gallery:'winter_gallery',archive:'imperial_archive',medical:'medical_bureau',greenhouse:'herb_greenhouse',garden:'lake_garden',training:'carden_training_yard'};
   const cityInfo = {
     river:{desc:'상인과 장사꾼의 이야기가 모이는 강변 시장.',people:['상인 · 수도 주민']},
     theatre:{desc:'공연과 사교를 즐기는 극장가.',people:['예술가 · 관람객']},
